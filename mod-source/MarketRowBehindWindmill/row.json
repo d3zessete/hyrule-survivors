@@ -1,0 +1,854 @@
+{
+  "source_anchor_hash": 12072649224213006102,
+  "target_entrance_xy": [18.0, 116.3],
+  "yaw_degrees": -90.0,
+  "upper_complex_shift_world": [0.0, 0.8, -4.0],
+  "wall_shift": {"hash": 15259324129472834094, "delta": [0.0, 0.0, -50.0]},
+  "placement_basis": "Shift the upper wall 50 m north; align the row's north model bound with the shifted wall's south model bound. Entrance X/Y remain an estimate requiring in-game validation",
+  "interior_sensor": true,
+  "encounters": {
+    "volvagia": {
+      "flight_height_m": 13.0,
+      "orbit_radius_m": 9.0,
+      "rock_height_below_ceiling_m": 1.8,
+      "rock_radius_m": 13.0
+    },
+    "big_octo": {
+      "orbit_radius_m": 7.75,
+      "adult_entrance_xyz": [94.35, 115.55, -28.44],
+      "boss_door_landing": {"distance_m": 9.5, "rise_m": 0.08}
+    },
+    "meg": {
+      "position_xyz": [6.5, 114.65, -64.1],
+      "second_appearance_xyz": [58.25, 123.7, 12.9],
+      "green_bubbles": [
+        {"hash": 18443251294527230194, "position_xyz": [-4.8, 116.49, -62.5]},
+        {"hash": 4487465733537122923, "position_xyz": [4.8, 116.49, -56.5]}
+      ]
+    },
+    "dark_link": {
+      "water_hash": 15474841465565943429,
+      "basin_floors": {
+        "other_pool_hashes": [5313983831070215676, 9274593767148681023, 744669893060207708],
+        "below_surface_m": 0.03
+      },
+      "arrival_xz": [14.85, -38.4],
+      "drop_m": 0.8,
+      "position_xyz": [9.6, 87.78, -33.7],
+      "battle_start_m": 8.0,
+      "shutter_hash": 6524865327852541260,
+      "barricade_offset_m": 0.85,
+      "barricade_floor_offset_m": -0.25
+    },
+    "king_dodongo": {
+      "southwest_runout_m": 33.0,
+      "northeast_runout_m": 33.5,
+      "half_width_m": 10.0,
+      "start_side_m": 8.0,
+      "start_from_near_end": 0.1,
+      "child_arrival_xyz": [151.0, 115.1, -48.0],
+      "bomb_flower_positions": [[117.9, 115.03, -1.8], [120.7, 115.03, -4.6], [123.8, 115.03, -7.7]],
+      "barricade": {"panels": 16, "overlap_m": 0.25, "approach_fraction": 0.36}
+    }
+  },
+  "temple_of_time_return": {
+    "arrival_anchor": 16561904742311902841
+  },
+  "shadow_ferry": {
+    "arrival_marker": 218904818484574108,
+    "arrival_room_area": 11662587175311385035,
+    "block": 3873385058732997992,
+    "room": 17,
+    "witches": {
+      "flank_distance_m": 6.5,
+      "flank_stagger_m": 3.5,
+      "koume_lead_m": 2.5,
+      "height_above_ship_m": 9.5,
+      "entry_distance_m": 20.0
+    },
+    "stern_barrier": {"stern_offset_m": 16.5, "width_m": 10.5, "height_m": 4.5, "thickness_m": 0.35},
+    "bubble_waves": {
+      "Red": {
+        "forward_m": [27.0, 24.75],
+        "lateral_m": 3.0,
+        "height_from_deck_m": 1.5,
+        "minimum_rise_m": 2.5,
+        "target_lead_m": 2.5,
+        "target_height_m": 0.6,
+        "attack_speed_mps": 15.0
+      },
+      "Blue": {
+        "forward_m": [18.0],
+        "lateral_m": 2.6,
+        "height_from_deck_m": 1.3,
+        "inner_lane_raise_m": 1.75,
+        "inner_lane_outward_m": 0.5
+      }
+    },
+    "fence": {
+      "source_scene": "KakarikoVillage_Child", "source_layer": "Static",
+      "source_actor": "Land_Kakariko_Fence_A_02", "source_hash": 10799040366617543504,
+      "position": [108.21, 41.96, -43.60], "yaw": 90, "scale": [1.4, 1.4, 1.0]
+    },
+    "ladder": {
+      "source_scene": "DodongoCavern", "source_layer": "Dynamic",
+      "source_actor": "Land_DodongoCave_Ladder_A_03", "source_hash": 6793595534642614182,
+      "position": [123.23, 41.96, -44.95], "yaw": -90, "scale": [1.0, 1.02, 1.0],
+      "bridge_height": 46.22, "boarding_anchor": 17980518286956155362
+    }
+  },
+  "spirit_pit_ladder": {
+    "pit_anchor": 5936764203066463565,
+    "offset": [2.17, 0.01, 0.0],
+    "scale": [0.75, 1.075, 0.75]
+  },
+  "fortress_owl": {
+    "source_scene": "DeathMountainTrail_Child",
+    "source_actor": "Npc_Kaepora_DeathMountainTrail",
+    "source_hash": 12462382357514187119,
+    "perch": {
+      "source_actor": "Land_DeathMtTrail_Cliff_A_22",
+      "source_hash": 5410984486238228405,
+      "position": [44.05, 114.91, 20.37],
+      "scale": [0.52, 0.72, 0.52]
+    },
+    "speech_pages": [
+      "The Gerudos seem to know\nhow to build stable fences.",
+      "You've found quite a curious way\nto trick time and space!",
+      "There are two well-hidden chests."
+    ]
+  },
+  "forest_courtyard": {
+    "arrival": [30.95, 99.04, -9.35, 171.0],
+    "room_id": 14,
+    "room_anchor_hash": 6975184246512901327,
+    "dekubaba_hash": 11142415368853910316,
+    "perch": {
+      "position": [33.85, 98.93, -13.8], "arrival_right_m": 1.0,
+      "scale": [0.46, 0.68, 0.46]
+    },
+    "speech_pages": [
+      "Hoo! The woods remember more than\none version of this place.",
+      "In this time, there are two more\nwell-hidden chests."
+    ]
+  },
+  "forest_waypoint_chests": {
+    "Well": {"room_id": 15, "room_anchor_hash": 2160860666204099128, "transform": [-8.215, 88.025, -40.2, 180.0], "back_depths": 1.5},
+    "Shadow": {"room_id": 23, "room_anchor_hash": 5836708782271085394, "transform": [56.49, 124.574, -0.35, 180.0]}
+  },
+  "fortress_child_captain": {
+    "position": [2.7, 110.02, -63.3],
+    "yaw_degrees": -35.0
+  },
+  "fortress_child_dialogue": {
+    "Npc_Gerudo_001": [
+      "Welcome to the fortress, young\nswordsman. I'm in charge while\nour king is away.",
+      "You can look around. Just mind\nthe steps. Some of them are as\nbig as you are."
+    ],
+    "Npc_Gerudo_002_Adult": [
+      "You climbed all the way up here?\nI was beginning to think I'd\ncome up just to impress a vulture."
+    ],
+    "Npc_Gerudo_003_Adult": [
+      "Does whoever packed your lunch\nknow about that sword?",
+      "The horses can keep a secret.\nUnless you've brought apples.\nThen the whole yard will know."
+    ],
+    "Npc_Gerudo_004": [
+      "The training grounds are closed\nto young visitors, even if you\nhave a Gerudo pass.",
+      "Come back when you're older.\nI bet you'll be ready by then."
+    ],
+    "Npc_Gerudo_005": [
+      "I have to write down anything\nunusual that happens on watch.",
+      "I'll put you down as a visiting\nswordsman. It'll look better than\nthree pages about the weather."
+    ],
+    "Npc_Gerudo_006": [
+      "Our king is at the castle today.\nGanondorf even took the good cloak.",
+      "You didn't hear that from me.\nYou did hear me say your boots\nare splendid, which is also true."
+    ],
+    "Npc_Gerudo_007": [
+      "The first time I went to our\nsacred Colossus, I passed the\nsame flag three times.",
+      "I'd have sworn I was walking\nstraight. By then I'd emptied\nmy boots twice.",
+      "At the stone shelter, I let the\nghost take the lead. By the time\nI saw the Colossus, it was dark."
+    ],
+    "Npc_Gerudo_008": [
+      "Welcome to our archery range!\nYou're welcome to watch from here.",
+      "Come back when you're tall enough\nto aim from the saddle. I'll save\na target for you."
+    ],
+    "Npc_Gerudo_009": [
+      "Easy on that turn. Those stones\nhave tripped every sentry who\never thought she knew the route.",
+      "There you go. Quiet feet.\nI could use that on my patrol."
+    ],
+    "Npc_Gerudo_010": [
+      "I was meant to spend the whole\nshift looking stern. Then you\nwalked in like you owned the place.",
+      "If you tell anyone I smiled,\nI'll say the sun was in my eyes."
+    ],
+    "Npc_Gerudo_011": [
+      "My partner and I have a bet on\nwhich of us can spot trouble first.",
+      "You look like the sort that\nfinds trouble on purpose.\nAny tips for the working guard?"
+    ],
+    "Npc_Gerudo_012": [
+      "Someone taught you how to carry\nthat shield. A lot of people\ncarry theirs like an apology.",
+      "Keep it handy. It takes a steady\narm to be the one who goes first."
+    ],
+    "Npc_Gerudo_013": [
+      "Give your eyes a moment, little\nswordsman. It's dark in here.",
+      "I used to count the steps. Now\nI just listen. You'd be surprised\nwhat a fortress tells you at night."
+    ],
+    "Npc_Gerudo_014": [
+      "See that door? Yesterday the lock\nbroke. Three of us stood there\npretending it was a security drill.",
+      "You're very polite to believe me.\nAn excellent quality in a witness."
+    ],
+    "Npc_Gerudo_015": [
+      "If you get turned around, follow\nthe torches. We put them there\nfor visitors and for the captain.",
+      "Between us, the visitors usually\nfigure it out first."
+    ],
+    "Npc_Gerudo_016": [
+      "I heard your shield brush the\nwall two turns back.",
+      "Then you adjusted it and I heard\nnothing. Most people don't learn\nthat quickly."
+    ],
+    "Npc_Gerudo_017": [
+      "The trick to this watch is to\nlook as if you know exactly\nwhat's behind every door.",
+      "You've got the right expression.\nIf my relief is late, I'd like\nto borrow it."
+    ],
+    "Npc_Gerudo_018": [
+      "Nobody is supposed to get past me.",
+      "If anyone asks, tell them you\nslipped by. I have a reputation\nto keep, and so, I suspect, do you."
+    ],
+    "Npc_Gerudo_020": [
+      "Well, hello there, handsome shield.\nYour swordsman has excellent taste.",
+      "I know a good entrance when I\nsee one. Go on, let's see if\nyou can make a good exit too."
+    ]
+  },
+  "dungeon_blueprints": {
+    "A": {
+      "scene": "ShadowTemple", "age": "child", "room_id": 20,
+      "room_anchor_hash": 12521891597810032687, "transform": [-230.50, 47.78, -41.40, 90.0]
+    },
+    "B": {
+      "scenes": ["KakarikoVillage_Adult", "KakarikoVillage_Adult_Alternative"], "age": "adult",
+      "transform": [-10.55, 86.17, 43.4, 90.0]
+    }
+  },
+  "well_return_pad": [-7.55, 85.194, 45.25],
+  "test_pedestals": {
+    "Reset": [-2.35, 112.79, 34.80],
+    "display_arrival": [-3.65, 112.39, 37.80],
+    "display_rotation": [0.0, 3.03, 0.0],
+    "arrival": [-60.65, 98.58, 56.06],
+    "rotation": [0.0, 1.57, 0.0]
+  },
+  "fire_blueprint_chest": {"platform": 17925349113217830345, "local_offset": [0.0, 0.0, 1.45]},
+  "plant_inspection": {
+    "enabled": false,
+    "floor_y": 96.76,
+    "groups": {
+      "Flowers and pots": [
+        {"source_actor": "Land_GreatFairyFountain_Flower_A_01", "source_scene": "Banc/DeathMountainCrater/DeathMountainCrater_Adult_Dynamic.bcett.byml.zs", "source_hash": 13913797840876460644, "center": [-80.4, 38.6], "scale": 1.25},
+        {"source_actor": "Land_Kokiri_LampPlantPot_A_01", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 14184987648057754786, "center": [-78.25, 38.6], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_LampPlantPot_A_02", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 4243565622166675256, "center": [-76.1, 38.6], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_LampPlant_A_03", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 9827390732219442584, "center": [-73.95, 38.6], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_LampPlant_A_04", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 10906514228729698114, "center": [-71.8, 38.6], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_LampPlant_A_05", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 16031620025287948433, "center": [-69.65, 38.6], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_LampPlant_A_01", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 18283092516687628071, "center": [-67.5, 38.6], "scale": 1.0}
+      ],
+      "Dried flower bundles": [
+        {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersA", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 5889927327307967059, "center": [-81.0, 41.2], "scale": 1.0, "pitch": 180.0},
+        {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersB", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 18425368842160710214, "center": [-78.9, 41.2], "scale": 1.0, "pitch": 180.0},
+        {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersC", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 17445187726879528453, "center": [-76.8, 41.2], "scale": 1.0, "pitch": 180.0},
+        {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersD", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 16724714664972366318, "center": [-81.0, 43.65], "scale": 1.0, "pitch": 180.0},
+        {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersE", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 12184882312233276447, "center": [-78.9, 43.65], "scale": 1.0, "pitch": 180.0},
+        {"source_actor": "Land_HrlCastle_Plant_L_02", "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "source_hash": 5043278323516224553, "center": [-76.8, 43.65], "scale": 1.0, "pitch": 180.0}
+      ],
+      "Tall plants": [
+        {"source_actor": "Land_Kokiri_LampPlant_A_08", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 8856478289441456643, "center": [-81.0, 46.1], "scale": 0.85},
+        {"source_actor": "Land_Kokiri_LampPlant_A_09", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 13674182767492212030, "center": [-78.9, 46.1], "scale": 0.76},
+        {"source_actor": "Land_Kokiri_LampPlant_A_10", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 933543018751849934, "center": [-76.8, 46.1], "scale": 0.85},
+        {"source_actor": "Land_Kokiri_LampPlant_A_11", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 15681477845385204205, "center": [-70.85, 41.2], "scale": 0.56},
+        {"source_actor": "Land_Kokiri_Plant_G_01", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Dynamic.bcett.byml.zs", "source_hash": 4826126339495299992, "center": [-68.75, 41.2], "scale": 1.0},
+        {"source_actor": "Obj_WaterTemple_Plant_Tree_A_01", "source_scene": "Banc/DreamWorld/DarkLinkStage_Dynamic.bcett.byml.zs", "source_hash": 16486819374328673609, "center": [-66.7, 41.2], "scale": 0.25}
+      ],
+      "Ground plants": [
+        {"source_actor": "Obj_BombFlower_A_03", "source_scene": "Banc/DreamWorld/FlareDancerStage_Dynamic.bcett.byml.zs", "source_hash": 12935279398052335342, "center": [-70.9, 43.65], "scale": 1.0},
+        {"source_actor": "Obj_Plant_Grass_A_01", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Static.bcett.byml.zs", "source_hash": 15188778840589944684, "center": [-68.8, 43.65], "scale": 1.0},
+        {"source_actor": "Obj_Plant_Grass_A_04", "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Static.bcett.byml.zs", "source_hash": 14288597559615474671, "center": [-66.85, 43.65], "scale": 1.0},
+        {"source_actor": "Land_InsideJabu_Jabu_Grass_B_05", "source_scene": "Banc/DreamWorld/BigOctoStage_Dynamic.bcett.byml.zs", "source_hash": 12939042105526675158, "center": [-71.05, 46.1], "scale": 1.0},
+        {"source_actor": "Land_InsideJabu_Jabu_Grass_B_07", "source_scene": "Banc/DreamWorld/BarinadeStage_Dynamic.bcett.byml.zs", "source_hash": 15265409581446081421, "center": [-68.9, 46.1], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_Mushroom_A_06", "source_scene": "Banc/InsideTheDekuTree/InsideTheDekuTree_Dynamic.bcett.byml.zs", "source_hash": 7531071437719396026, "center": [-66.95, 46.1], "scale": 1.0},
+        {"source_actor": "Land_Kokiri_Mushroom_B_02", "source_scene": "Banc/ForestTemple/ForestTemple_Dynamic.bcett.byml.zs", "source_hash": 6140240683620525816, "center": [-74.8, 47.05], "scale": 1.0}
+      ],
+      "Shrubs and gardens": [
+        {"source_actor": "Land_HrlCastle_Hedge_A_07", "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "source_hash": 3776669466413018791, "center": [-81.95, 42.46], "scale": 0.67},
+        {"source_actor": "Land_HrlCity_Low_Tree_A_01", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 18379935610566578719, "center": [-78.8, 48.75], "scale": 0.75},
+        {"source_actor": "Land_HrlCity_Low_Tree_A_02", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 2935818806543924883, "center": [-76.65, 48.75], "scale": 1.0},
+        {"source_actor": "Land_HrlCastle_Hedge_A_08", "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "source_hash": 15023834861019812107, "center": [-74.65, 49.15], "scale": 0.82},
+        {"source_actor": "Land_Kakariko_Garden_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 11086917703839777963, "center": [-72.3, 49.2], "scale": 0.34},
+        {"source_actor": "Land_HrlCastle_Wisteria_Garden_A_01", "source_scene": "Banc/HyruleCastle/HyruleCastle_Static.bcett.byml.zs", "source_hash": 15925876317649602869, "center": [-78.16, 51.15], "scale": 0.066}
+      ]
+    }
+  },
+  "square_slab": {
+    "enabled": false,
+    "source_actor": "Land_ShadowTemple_Floor_C_02", "source_scene": "ShadowTemple",
+    "source_hash": 15559234777379318068, "transform": [-67.3, 96.66, 50.35, 0.0]
+  },
+  "adult_kakariko": {
+    "stone_walls": {"maximum_tile_span_m": 3.6, "north_end_top_y": 123.0},
+    "refresh": {
+      "carpenter_delta": [
+        -8.4,
+        0.27,
+        5.68
+      ],
+      "bonfire_delta": [
+        -12.07,
+        0.27,
+        5.05
+      ],
+      "fire_waypoint_chest": [-61.74963, 96.91, 50.299221, 180.0],
+      "landing_lamp_offsets": {"MiddleDoorLamp": [-1.04, 0.0, 0.23], "EastDoorLamp": [0.45, 0.0, -2.40]},
+      "backdrop_delta": [
+        0,
+        0,
+        -15
+      ],
+      "windmill_rock_steps_srt": 1285039001,
+      "bench_fill_offset": [
+        0.55,
+        1.55,
+        0
+      ],
+      "square_rocks": {}
+    },
+    "forest_temple_warp": {
+      "position": [-59.21, 96.65, 50.74],
+      "outbound_pad_rotation": [0.0, 1.5707963267948966, 0.0],
+      "pad_scale": 0.32,
+      "trigger_scale": [0.75, 1.0, 0.75],
+      "load_radius": 12.0,
+      "source_entrance_hash": 12111229406165987984,
+      "source_pad_hash": 17791530835048750624
+    },
+    "dance_height_delta_m": 0.45,
+    "balcony_height_delta_m": -0.10,
+    "middle_door_close_degrees": 65.0,
+    "mansion_garden": {
+      "zelda_guide": {
+        "Square": [[-62.5, 96.72, 47.3], -120.0],
+        "Well": [[-27.85, 99.31, 49.55], -109.0],
+        "Plateau": [[-5.15, 112.24, 56.65], 55.0],
+        "sheik_plateau": {
+          "fences": {
+            "KakarikoVillage_Adult": 14999015750841769187,
+            "KakarikoVillage_Adult_Alternative": 9351293332317321068
+          },
+          "edge_local": [-1.25, 0.04, 0.0]
+        }
+      },
+      "floor_anchor_hash": 1660139443378793495,
+      "fountain_hash": 11411626242759162165,
+      "portal_center_xz": [9.35, -83.05],
+      "portal_scale": 2.35,
+      "portal_rock_scale": 1.13,
+      "finale": {
+        "link_xz": [4.0, -82.4],
+        "zelda_xz": [-0.52, -82.09],
+        "standing_link_xz": [-4.1, -93.45],
+        "boss_xz": [8.57, -80.68],
+        "arena_xz": [1.35, -82.75]
+      },
+      "sage_positions_xz": {
+        "Impa": [24.1, -93.4],
+        "Nabooru": [-4.7, -76.4],
+        "Ruto": [-1.48, -81.05],
+        "Darunia": [18.6, -81.8],
+        "Saria": [13.2, -93.6],
+        "Rauru": [-3.4, -92.2]
+      },
+      "sage_light_height_m": 5.4,
+      "west_door_xz": [-21.5, -82.64],
+      "arrival_distance_m": 3.8,
+      "village_return_distance_m": 1.65,
+      "village_return_left_degrees": 45.0,
+      "village_door_camera_bounds": [[-1.45, -0.15, -1.05], [1.45, 3.9, -0.55]],
+      "village_backdrop_right_fraction": 0.5,
+      "village_backdrop_back_fraction": 0.5,
+      "mansion_center_xz": [34.4, -84.3],
+      "mansion_sink_m": 3.0,
+      "mansion_yaw_delta_degrees": -90.0,
+      "mansion_front_inset_m": 4.5,
+      "wall_x_span": [-23.0, 34.8],
+      "wall_z": [-95.0, -64.4],
+      "windmill_wall_gap_m": 0.10,
+      "windmill_wall_depth_m": 0.10,
+      "windmill_wall_sink_m": 4.0,
+      "windmill_wall_return_inset_m": 4.0,
+      "windmill_wall_return_left_overlap_m": 4.85,
+      "hedge_hashes": [13789889331039864713, 14754510204834566697, 4309656269537987212,
+                       5656438483329777781, 3558305163580917707, 8675190254134661561,
+                       8659914965919337337, 15240008346200431293],
+      "hedge_lod_level": 1,
+      "entrance_ivy_hash": 17099715170254215271,
+      "entrance_left_climb_wall_hashes": [13498203450448290264, 13601952925443288480],
+      "entrance_left_climb_shift_m": 1.5,
+      "reset_pot_xz": [-18.15, -75.7],
+      "fight_torch": {
+        "source_actor": "Land_Kakariko_Bonfire_A_01",
+        "source_hash": 9493416190969098691,
+        "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs",
+        "shape": "Land_Kakariko_Bonfire_A_01__Physical",
+        "xz": [-15.0, -92.5]
+      },
+      "reset_pot": {
+        "source_actor": "Land_Kokiri_LampPlantPot_A_02",
+        "source_hash": 17225779437036668126,
+        "source_scene": "Banc/KokiriForest/KokiriForest_Child_Dynamic.bcett.byml.zs",
+        "shape": "Land_Kokiri_LampPlantPot_A_02__Physical",
+        "scale": 1.45,
+        "check_radius_m": 2.2
+      },
+      "wall_panels": 14,
+      "camera_wall_depth_m": 0.42,
+      "side_camera_inset_m": 0.5,
+      "camera_wall_height_m": 14.0
+    },
+    "house_row_camera": {
+      "WestFront": {"x": [14.2, 14.65], "z": [null, 41.96]},
+      "WestReturn": {"x": [14.2, 17.46], "z": [41.68, 42.10]},
+      "MiddleFrontWest": {"x": [16.75, 17.46], "z": [41.82, 47.50]},
+      "MiddleLintel": {"x": [16.75, 17.46], "z": [47.50, 49.75], "bottom_y": 120.30},
+      "MiddleFrontEast": {"x": [16.75, 17.46], "z": [49.75, 55.8]},
+      "EastFront": {"x": [16.48, 16.93], "z": [55.55, null]}
+    },
+    "carpenter_prototype": {
+      "carpenter": [-54.7, 96.64, 44.7, 84.0],
+      "bonfire": [-52.9, 96.64, 44.9, 0.0],
+      "bonfire_scale": 0.65,
+      "chests": {
+        "A": [-55.1, 96.64, 46.4, 90.0],
+        "B": [-56.5, 96.64, 46.4, 90.0]
+      }
+    }
+  },
+  "square_samples": [
+    {"asset": "Ivy", "enabled": false, "center_xz": [-68.9, 41.8], "ground_anchor_hash": 2278681506405932597, "yaw_degrees": 0.0, "align": "bottom", "height_above_anchor": 0.22},
+    {"asset": "HouseSteps", "enabled": false, "center_xz": [-53.2, 44.4], "ground_anchor_hash": 7158667245415347351, "yaw_degrees": 0.0, "align": "top", "height_above_anchor": 0.18},
+    {"asset": "Interior", "enabled": false, "center_xz": [-60.9, 50.5], "ground_anchor_hash": 11128584407851092829, "yaw_degrees": 180.0, "align": "entrance", "height_above_anchor": 0.21}
+  ],
+  "market_inspection": {
+    "enabled": false,
+    "source_actor": "Land_HrlCity_Child_Middle_A_02",
+    "source_hash": 5660259515819589400,
+    "target_front_max_x": -40.0,
+    "target_center_z": 40.0,
+    "ground_anchor_hash": 4876542645989162643,
+    "street_height_offset": 0.0
+  },
+  "backdrop_house": {
+    "source_actor": "Land_HrlCity_House_C",
+    "source_hash": 9718751974309996804,
+    "center_xz": [44.5, 63.5],
+    "foundation_y": 118.4,
+    "yaw_delta_degrees": 180.0,
+    "point_light": {"color_temperature": 5700.0, "intensity": 4.0, "source_radius_m": 1.1},
+    "front_light_offsets": {
+      "North": [-13.3, 9.0, 7.5],
+      "Center": [-5.35, 10.4, 15.9],
+      "South": [3.4, 10.4, 9.05]
+    }
+  },
+  "hidden_rock_cluster": {"hash": 411440467413013558, "actor": "Land_Kakariko_Rock_A_01", "hidden": false},
+  "elevator": {
+    "source_hash": 17260829956752640064,
+    "center_xz": [-9.5, 76.0],
+    "graveyard_entrance_hash": 12773795670445106999,
+    "lower_floor_y": 101.6,
+    "boarding_clearance_m": 0.15,
+    "upper_floor_y": 115.0628428141276,
+    "speed_mps": 2.0,
+    "call_radius_m": 3.2,
+    "lower_call_offset": [-2.0, 0.0, 0.0],
+    "upper_call_offset": [3.0, 0.0, 0.0],
+    "placement_basis": "Place the shaft against the village-facing wall south (+Z) of the graveyard passage, near the guidepost. The landing first crosses east over the wall, then turns left/north into the grass toward the relocated house stairs. Ground/grass elevations are estimates from the adjacent guidepost and tree; verify terrain and shaft clearance in game."
+  },
+  "porch_lights": {
+    "source_lamp_hash": 8998336102818954081,
+    "door_parts": ["WestDoor", "MiddleDoor", "EastDoor"],
+    "fixture_offset_local": [0.0, 3.1, 0.7],
+    "emitter_offset_local": [0.0, -0.45, 0.15],
+    "landing_fixtures": {
+      "MiddleDoor": {"barrel_index": 1},
+      "EastDoor": {"bench_offset_xz": [0.05, 4.10]}
+    },
+    "point_template_scene": "DeathMountainTrail_Child",
+    "point_template_group": "GoronCityEntrance",
+    "point_template_name": "GoronCityEntrance_AS_A_06",
+    "point_setting_source": "System/GameGraphics/LocationalLightPointSetting/25110417_T24MPBE5.game__gfx__LocationalLightPointSetting.bgyml",
+    "color_temperature": 3000.0,
+    "intensity": 3.0
+  },
+  "pillar_lights": {"color_temperature": 5700.0, "intensity": 1.25, "source_radius_m": 1.65},
+  "interior_lights": {
+    "intensity": 8.0,
+    "source_radius_m": 0.85,
+    "color_temperature": 3500.0,
+    "positions_local": {
+      "FrontWest": [-3.75, -1.2, -2.7],
+      "FrontEast": [0.55, -1.2, -2.7],
+      "BackWest": [-3.75, -1.2, -6.8],
+      "BackEast": [0.55, -1.2, -6.8]
+    }
+  },
+  "shortcut_ladder": {"source_hash": 13381688342155873792},
+  "gate_torches": {
+    "enabled": true,
+    "source_hashes": [16394639636064016487, 2252812755487412215],
+    "placements": [
+      {"id": "North", "landing_pad": "North"},
+      {"id": "South", "landing_pad": "South"}
+    ]
+  },
+  "facade_lights": {
+    "x_offset_from_entrance": -2.0,
+    "z_offsets_from_entrance": [-20.0, -16.0, -12.0, -8.0, -4.0, 0.0, 4.0, 8.0, 12.0, 16.0, 20.0, 24.0],
+    "height_offsets_from_entrance": [2.65, 7.15],
+    "protruding_columns": [0, 1, 2, 3, 4],
+    "protruding_x_offset_from_entrance": -8.0,
+    "protruding_upper_height_offset": 11.65
+  },
+  "house_steps": {
+    "door_part": "EastDoor",
+    "ground_y": 115.0628428141276,
+    "source_actor": "Land_ShadowTemple_Floor_C_02",
+    "landing_columns": 2,
+    "landing_rows": 7,
+    "landing_back_offset_from_door_x": 0.5,
+    "landing_start_offset_from_door_z": -12.0,
+    "stair_center_offset_from_door_z": -10.0,
+    "stair_width": 4.0,
+    "steps": 6,
+    "tread_depth": 1.15,
+    "lower_flight_steps": 3,
+    "intermediate_landing_depth": 0.9,
+    "roof_pitch_degrees": [-1.0, 15.0],
+    "roof_vertical_scale": 0.65,
+    "support_rows": [0, 2, 4, 6],
+    "support_width": 0.18,
+    "log_support": {"enabled": false}
+  },
+  "end_closure": {
+    "source_actor": "Land_ShadowTemple_Floor_C_02",
+    "ground_y": 114.3,
+    "north_offset_from_row_bound": 1.87,
+    "west_x": 14.5,
+    "column_top_y": [125.0, 127.0, 129.0, 127.0, 125.0, 123.0, 121.0, 119.0],
+    "skirt_columns": 3,
+    "skirt_top_y": 119.4,
+    "back_face_gap_m": 0.005
+  },
+  "scene_experiments": {
+    "drawbridge": {
+      "source_actor": "Land_HrlField_DrawBridge_A_01",
+      "source_hash": 10233645194156655880,
+      "source_scene": "Banc/HyruleField/HyruleField_Child_Static.bcett.byml.zs",
+      "terrace_x_span": [8.9, 18.05],
+      "floor_y": 116.7,
+      "maximum_tile_width_m": 8.0
+    },
+    "characters": [
+      {"id": "TreasureOwner", "source_actor": "Npc_Hylia_022_Shop_Child", "source_hash": 9253920424194033746, "feet_offset_xz": [-7.5, 1.1796417236328125], "yaw_degrees": -90.0, "standing_shape": "Npc_Hylia_MX_cct_Standing", "animation_donor": "Npc_Hylia_MX_Default", "idle_command": "Act_Think_Wait", "speech_pages": ["Do you like your new piercing?", "The request by the old man was a bit weird,\nbut money was good.", "Do you... like it?"], "face_table": true, "table_clearance_m": 0.38},
+      {
+        "id": "BowlingOperator",
+        "source_actor": "Npc_Hylia_067_Shop_Child",
+        "source_hash": 10518385126464597403,
+        "feet_offset_xz": [-7.5, 3.7296417236328125],
+        "yaw_degrees": -90.0,
+        "standing_shape": "Npc_Hylia_WN_cct_Standing",
+        "animation_donor": "Npc_Hylia_WN_Default",
+        "idle_command": "Wait",
+        "speech_pages": ["Oh, it's you! I haven't seen you in years.", "Did you take a nap?"],
+        "face_table": true,
+        "patrol": {
+          "via_offsets_xz": [[-7.5, 7.3296417236328125], [-5.6, 5.7296417236328125]],
+          "speed_mps": 0.9
+        },
+        "adult_patrol": {
+          "via_offsets_xz": [[-7.95, 5.23], [-7.5, 7.3296417236328125], [-6.1, 7.08],
+                             [-5.6, 5.7296417236328125], [-6.1, 4.23]],
+          "home_x": 14.75,
+          "home_z": 70.54
+        }
+      }
+    ],
+    "shed": {
+      "source_actor": "Land_LonLon_Bench_A_01",
+      "source_hash": 18232028223840595105,
+      "source_scene": "Banc/HyruleField/HyruleField_Child_Dynamic.bcett.byml.zs"
+    },
+    "carpentry": {
+      "table": {"center_offset_xz": [-8.23, 1.1796417236328125], "scale": 0.5, "height": 1.03},
+      "stair_dressing": {
+        "barrel_centers_xz": [[11.71, 57.83], [12.75, 57.60]],
+        "bottle_table_center_xz": [11.1, 65.35],
+        "bottle_offsets_xz": [[0.0, 0.4], [0.04, 0.74]],
+        "bottle_surface_offset_m": 0.50
+      },
+      "balcony_ladder": {
+        "source_actor": "Land_Gerudo_Ladder_A_02",
+        "source_hash": 16821295623297322084,
+        "source_scene": "Banc/GerudoFortress/GerudoFortress_Adult_Dynamic.bcett.byml.zs",
+        "door_part": "WestDoor",
+        "offset_xz": [-3.55, -1.5],
+        "top_extension_m": 1.5
+      },
+      "alley_floor": {
+        "x_span": [16.55, 21.0],
+        "rope_clearance_m": 1.25,
+        "past_terrace_edge_m": 3.75,
+        "ground_y": 117.88,
+        "vertical_scale": 0.75,
+        "middle_house_floor": {"north_of_door_m": 3.0, "behind_door_m": 0.07, "below_threshold_m": 0.025}
+      },
+      "foundation_ground_y": 114.8,
+      "stair_wall_ground_y": 113.8,
+      "stair_rail_height": 0.22,
+      "approach": {
+        "width": 4.0,
+        "roof_run": 4.6,
+        "vertical_scale": 0.65,
+        "step_down": 0.12,
+        "bridge_width": 2.0,
+        "bridge_left_extension_m": 0.42,
+        "ending_depth_multiplier": 2.0,
+        "corner_step_height": 0.08,
+        "wall_ground_y": 109.8,
+        "house_corner": {"extra_depth": 1.6, "front_extension": 0.65, "slope_run": 3.0, "slope_width": 1.8, "slope_foot_y": 114.1}
+      },
+      "house_ramp": {
+        "x_span": [
+          13.4,
+          16.4
+        ],
+        "start_offset_z": 4.2,
+        "rail_height": 0.22,
+        "vertical_scale": 0.8
+      },
+      "rope_platform": {
+        "pillar_width": 1.1,
+        "cap_margin": 0.3,
+        "ladder_extension": 0.8,
+        "ladder_drop": 0.5,
+        "ladder_trim_fraction_per_end": 0.025,
+        "ladder_raise_m": 0.3,
+        "ladder_foot_landing_extent_xz": [1.35, 1.25],
+        "ladder_foot_landing_shift_x": 0.45
+      }
+    }
+  },
+  "exterior_fill": {
+    "enabled": false,
+    "template_scene": "DeathMountainTrail_Child",
+    "template_group": "GoronCityEntrance",
+    "template_name": "GoronCityEntrance_AS_A_05",
+    "setting_source": "System/GameGraphics/LocationalLightSpotSetting/26061117_QONQEP03.game__gfx__LocationalLightSpotSetting.bgyml",
+    "settings": {
+      "ColorTemperature": 5000.0,
+      "IsUseColorTemperature": true,
+      "Intensity": 60.0,
+      "IsEnableExposure": false,
+      "IsEnableFlickering": false,
+      "SourceRadius": 4.0,
+      "SourceAttenuationDistance": 20.0,
+      "InnerAngle": 20.0,
+      "OuterAngle": 60.0
+    },
+    "lights": [
+      {"id": "North", "offset_from_entrance": [-35.0, 15.0, -15.0], "aim_offset_from_entrance": [0.0, 6.0, -15.0]},
+      {"id": "South", "offset_from_entrance": [-35.0, 15.0, 15.0], "aim_offset_from_entrance": [0.0, 6.0, 15.0]}
+    ],
+    "gate_torch_reference": {
+      "actor": "Land_Kakariko_Bonfire_A_01",
+      "placement_hashes": [16394639636064016487, 2252812755487412215],
+      "effect_user": "Land_Deku_Candle_A_01"
+    }
+  },
+  "neighborhood": {
+    "residents": {
+      "MarketRowWindmill_GoronVisitor": {
+        "frame": "plaza", "at": [10.5, 0.0, 47.25], "yaw": 75.0,
+        "speech_pages": ["I heard there were new homes up here,\nso I rolled down the mountain\nto see for myself. Nice view, huh?"]
+      },
+      "MarketRowWindmill_GoronNeighbor": {
+        "frame": "lookout", "at": [12.22, 0.0, 61.62], "yaw": 180.0,
+        "speech_pages": ["Don't ask me how I got up here.\nIt was a mess.\nA real team effort."]
+      }
+    },
+    "clearances": {
+      "jetty": {
+        "Elevator boarding lane": [[-7.7, -0.1, 74.8], [-2.94, 2.7, 76.9]]
+      },
+      "lowerJetty": {
+        "Jetty through lane": [[-2.95, -0.1, 74.30], [6.25, 2.7, 76.10]],
+        "Drawbridge turn": [[-0.52, -0.1, 73.15], [2.0, 2.7, 75.2]]
+      },
+      "plaza": {
+        "Market walkway": [[11.72, -0.1, 29.6], [14.15, 2.6, 53.55]],
+        "Balcony ladder": [[13.37, -0.1, 39.18], [15.0, 3.0, 41.55]],
+        "Middle door approach": [[13.55, -0.1, 47.6], [18.25, 2.7, 50.95]],
+        "House ramp": [[13.23, -0.1, 53.36], [16.51, 3.0, 58.52]],
+        "Wooden stairs": [[8.15, -0.1, 58.36], [13.0, 2.7, 62.68]]
+      },
+      "porch": {
+        "Stair and ladder landing": [[12.35, -0.1, 56.42], [16.32, 2.6, 62.68]],
+        "Upper porch walk": [[13.6, -0.1, 62.3], [16.03, 2.6, 70.25]],
+        "East door approach": [[14.0, -0.1, 68.9], [17.45, 3.0, 71.4]]
+      }
+    },
+    "zones": {
+      "CarpenterCamp": {
+        "project": "IsGet.Item_Token_Gerudo", "frame": "hillside",
+        "items": {
+          "WoodenPlatform": {"prop": "EntranceWood", "at": [-63.3, 96.96, 49.66],
+                             "scale": [1.993, 0.15, 0.60]}
+        }
+      },
+      "LiftLanding": {
+        "project": "A", "frame": "jetty",
+        "items": {
+          "OuterRail": {"prop": "Fence", "at": [-6.12, -0.11, 77.72], "scale": [0.88, 0.86, 1.0]},
+          "ShedVase": {"prop": "FernPot", "at": [-6.8, 0.0, 74.4], "scale": 0.87},
+          "ShedFlower": {"prop": "Wisteria", "at": [-6.82, 0.389, 74.39], "scale": 0.60, "pitch": 180, "yaw": 29}
+        }
+      },
+      "BridgeTurn": {
+        "project": "A", "frame": "lowerJetty",
+        "items": {
+          "OuterRail": {"prop": "Fence", "at": [-1.88, -0.105, 77.72], "repeat": {"count": 3, "step": [2.43, 0.0, 0.0]}, "scale": [0.98, 0.86, 1.0]},
+          "CornerRail": {"prop": "Fence", "at": [5.37, -0.105, 77.72], "scale": [0.67, 0.86, 1.0]},
+          "RailingCloth": {"prop": "RanchCloth", "at": [-1.88, 0.27, 77.91], "scale": [0.56, 0.58, 0.46]},
+          "TurnPaver": {"prop": "EdgeStone", "at": [-1.70, 0.054, 75.52], "repeat": {"count": 3, "step": [1.69, 0.0, 0.06]}, "scale": [0.65, 0.8, 0.83]},
+          "OilBarrel": {"prop": "Barrel", "at": [2.66, -0.193, 76.54], "scale": 0.73, "yaw": 20},
+          "WaterBarrel": {"prop": "Barrel", "at": [3.52, -0.221, 76.59], "scale": 0.81, "yaw": -11},
+          "BarrelLantern": {"prop": "Lantern", "at": [3.48, 0.617, 76.62], "scale": 0.84},
+          "WaitingStool": {"prop": "Stool", "at": [4.38, -0.241, 76.76], "scale": 0.88, "yaw": 23},
+          "EndTorch": {"prop": "Torch", "at": [5.54, -0.518, 76.47], "scale": 0.78}
+        }
+      },
+      "StairApproach": {
+        "project": "A", "frame": "plaza",
+        "items": {
+          "StairMarker": {"prop": "Torch", "at": [9.39, -0.01, 57.6], "scale": 0.76, "yaw": 24},
+          "MilkBenchRail": {"prop": "Fence", "at": [9.21, -0.105, 64.58], "yaw": 90, "repeat": {"count": 2, "step": [0.0, 0.0, 2.44]}, "scale": [0.98, 0.87, 1.0]}
+        }
+      },
+      "WalkwayHillside": {
+        "project": "A", "frame": "hillside",
+        "items": {
+          "LowerFern": {"prop": "FiddleheadFern", "at": [6.50, 112.90, 71.35], "scale": 0.76, "yaw": 35},
+          "LowerRosette": {"prop": "LeafRosette", "at": [5.54, 112.92, 70.50], "scale": 0.69, "yaw": -28},
+          "MiddleFern": {"prop": "FiddleheadFern", "at": [6.00, 113.01, 67.10], "scale": 0.69, "yaw": -63},
+          "MiddleRosette": {"prop": "LeafRosette", "at": [7.18, 113.04, 67.72], "scale": 0.82, "yaw": 44},
+          "UpperFern": {"prop": "FiddleheadFern", "at": [6.48, 113.12, 64.05], "scale": 0.77, "yaw": 105},
+          "UpperRosette": {"prop": "LeafRosette", "at": [7.34, 113.14, 63.12], "scale": 0.65, "yaw": 9},
+          "RailWallFern": {"prop": "FiddleheadFern", "at": [3.38, 113.74, 72.68], "scale": 1.15, "yaw": 126},
+          "RailWallRosette": {"prop": "LeafRosette", "at": [3.64, 113.79, 71.53], "scale": 1.08, "yaw": -18},
+          "BridgeWallFern": {"prop": "FiddleheadFern", "at": [4.17, 113.84, 69.60], "scale": 1.15, "yaw": -48},
+          "BridgeWallRosette": {"prop": "LeafRosette", "at": [4.46, 113.89, 68.31], "scale": 1.06, "yaw": 72},
+          "CornerWallFern": {"prop": "FiddleheadFern", "at": [4.98, 113.94, 65.98], "scale": 1.16, "yaw": 85},
+          "CornerWallRosette": {"prop": "LeafRosette", "at": [5.29, 114.00, 64.63], "scale": 1.12, "yaw": -9}
+        }
+      },
+      "WalkwayFront": {
+        "project": "A", "frame": "hillside",
+        "items": {
+          "NorthFern": {"prop": "FiddleheadFern", "at": [-1.65, 112.72, 57.15], "scale": 0.74, "yaw": 38},
+          "NorthRosette": {"prop": "LeafRosette", "at": [-0.25, 113.06, 57.29], "scale": 0.75, "yaw": -24},
+          "SouthFern": {"prop": "FiddleheadFern", "at": [-1.63, 112.62, 62.05], "scale": 0.71, "yaw": -55},
+          "SouthRosette": {"prop": "LeafRosette", "at": [-0.34, 112.91, 62.48], "scale": 0.78, "yaw": 20},
+          "WallFern": {"prop": "FiddleheadFern", "at": [-0.30, 112.87, 65.65], "scale": 0.74, "yaw": 72},
+          "WallRosette": {"prop": "LeafRosette", "at": [0.84, 113.00, 64.75], "scale": 0.69, "yaw": -13},
+          "StepWallFern": {"prop": "FiddleheadFern", "at": [2.61, 113.70, 57.69], "scale": 1.20, "yaw": 103},
+          "StepWallRosette": {"prop": "LeafRosette", "at": [4.06, 113.94, 57.76], "scale": 1.16, "yaw": -54},
+          "BridgeWallFern": {"prop": "FiddleheadFern", "at": [0.43, 113.46, 67.26], "scale": 1.15, "yaw": 46},
+          "BridgeWallRosette": {"prop": "LeafRosette", "at": [0.01, 113.00, 68.92], "scale": 1.11, "yaw": 13},
+          "FarWallFern": {"prop": "FiddleheadFern", "at": [-0.52, 113.24, 71.03], "scale": 1.16, "yaw": -18},
+          "FarWallRosette": {"prop": "LeafRosette", "at": [-0.92, 112.85, 72.59], "scale": 1.04, "yaw": 90},
+          "RampCornerIvy": {"prop": "IvyClimbCorner", "at": [0.04, 112.70, 58.70], "pitch": 180, "roll": -10.5, "scale": [0.72, 0.72, 0.58]},
+          "RampOppositeIvy": {"prop": "IvyClimbCorner", "at": [0.04, 112.70, 60.97], "pitch": 180, "yaw": 180, "roll": 10.5, "scale": [0.72, 0.72, 0.58]}
+        }
+      },
+      "UpperWalk": {
+        "project": "A", "frame": "porch",
+        "items": {
+          "OverlookRail": {"prop": "Fence", "at": [12.94, -0.12, 64.95], "yaw": 90, "repeat": {"count": 2, "step": [0.0, 0.0, 2.43]}, "scale": [0.98, 0.87, 1.0]},
+          "RailCloth": {"prop": "WideBanner", "at": [12.74, 0.25, 67.35], "yaw": 90, "scale": [0.49, 0.67, 1.0]},
+          "UpperPaving": {"prop": "EdgeStone", "at": [14.76, 0.055, 63.87], "yaw": 90, "repeat": {"count": 3, "step": [0.05, 0.0, 2.0]}, "scale": [0.77, 0.9, 1.05]},
+          "StairVase": {"prop": "FernPot", "at": [16.73, -0.015, 63.22], "scale": 1.02},
+          "StairVaseFlower": {"prop": "Wisteria", "at": [16.74, 0.438, 63.22], "scale": 0.68, "pitch": 180, "yaw": -25},
+          "StairVasePot": {"prop": "SeedlingPot", "at": [16.41, 0.0, 63.72], "scale": 0.83}
+        }
+      },
+      "GardenKitchen": {
+        "project": "B", "frame": "plaza",
+        "items": {
+          "TerraceRail": {"prop": "Fence", "at": [9.19, -0.114, 31.29], "yaw": 90, "repeat": {"count": 4, "step": [0.0, 0.0, 2.46]}},
+          "Seedlings": {"prop": "SeedlingPot", "at": [10.57, 0.0, 31.19], "scale": 1.08},
+          "Stove": {"prop": "Stove", "at": [10.28, -0.01, 34.61], "yaw": 90, "scale": 0.91},
+          "CookingPot": {"prop": "CookingPot", "at": [10.25, 0.762, 34.37], "scale": 1.08, "yaw": -31},
+          "ServingPot": {"prop": "CookingPot", "at": [10.25, 0.762, 35.11], "scale": 0.71, "yaw": 10},
+          "Stool": {"prop": "Stool", "at": [11.15, -0.012, 33.33], "scale": 0.97, "yaw": 15},
+          "WaterBarrel": {"prop": "Barrel", "at": [9.96, -0.014, 37.09], "scale": 0.80, "yaw": 37},
+          "BarrelLantern": {"prop": "Lantern", "at": [9.96, 0.828, 37.09], "scale": 0.79},
+          "PlantByStove": {"prop": "SeedlingPot", "at": [10.67, 0.0, 36.49], "scale": 0.95}
+        }
+      },
+      "MarketLane": {
+        "project": "B", "frame": "plaza",
+        "items": {
+          "TerraceRail": {"prop": "Fence", "at": [9.21, -0.11, 42.24], "yaw": 90, "repeat": {"count": 2, "step": [0.0, 0.0, 2.46]}},
+          "SupplyCrates": {"prop": "BuntingCrates", "at": [10.45, -0.016, 40.66], "yaw": 90, "scale": 0.63},
+          "PotOfFlowers": {"prop": "FernPot", "at": [10.41, -0.01, 42.05], "scale": 1.21},
+          "Flowers": {"prop": "Wisteria", "at": [10.4, 0.53, 42.04], "scale": 0.76, "pitch": 180, "yaw": -14},
+          "RailingTorch": {"prop": "Torch", "at": [9.98, -0.03, 45.12], "scale": 0.76, "yaw": 37},
+          "RailingPlanter": {"prop": "FernPot", "at": [9.97, -0.014, 43.75], "scale": 1.07, "yaw": -15},
+          "RailingFlowers": {"prop": "Wisteria", "at": [9.97, 0.464, 43.78], "scale": 0.67, "pitch": 180},
+          "DeliveryLuggage": {"prop": "Luggage", "at": [15.82, -0.018, 34.0], "scale": 0.71, "yaw": 9},
+          "DeliveryStool": {"prop": "Stool", "at": [15.39, -0.015, 36.02], "yaw": -23},
+          "LargeFlowerpot": {"prop": "FernPot", "at": [11.25, -0.017, 38.26], "scale": 1.18},
+          "LargePotFlower": {"prop": "Wisteria", "at": [11.24, 0.51, 38.26], "scale": 0.76, "pitch": 180, "yaw": -38},
+          "SmallFlowerpot": {"prop": "SeedlingPot", "at": [11.27, -0.008, 39.0], "scale": 0.89, "yaw": 17},
+          "WestDoorCloth": {"prop": "RanchCloth", "at": [17.19, 6.14, 42.05], "yaw": 180, "scale": 0.75},
+          "WestSillHerbs": {"prop": "DriedHerbs", "at": [16.91, 3.5, 42.06], "yaw": 22, "scale": 0.64},
+          "WestSillIvy": {"prop": "Ivy", "at": [17.16, 0.06, 43.16], "yaw": 90, "scale": [0.75, 0.9, 0.49]},
+          "MiddleDoorCloth": {"prop": "WideBanner", "at": [17.89, 3.45, 49.31], "yaw": -90, "scale": [0.83, 0.87, 0.8]},
+          "MiddleDoorLamp": {"prop": "WallLamp", "at": [17.66, 2.17, 51.10], "yaw": 180, "scale": 0.86},
+          "ShopFern": {"prop": "FernPot", "at": [16.71, 0.004, 51.82], "scale": 1.23},
+          "ShopFlowers": {"prop": "Wisteria", "at": [16.69, 0.555, 51.83], "scale": 0.73, "pitch": 180, "yaw": 19},
+          "ShopSeedlings": {"prop": "SeedlingPot", "at": [16.32, -0.013, 52.55], "scale": 0.97},
+          "ShopBarrel": {"prop": "Barrel", "at": [16.99, -0.012, 53.04], "scale": 0.75, "yaw": 19}
+        }
+      },
+      "EastHouse": {
+        "project": "B", "frame": "porch",
+        "items": {
+          "PorchBanners": {"prop": "WallBanner", "at": [16.69, 2.92, 69.32], "yaw": -90, "repeat": {"count": 2, "step": [0.0, 0.0, 2.31]}, "scale": 0.99},
+          "DoorLamp": {"prop": "WallLamp", "at": [16.68, 2.12, 71.48], "yaw": 180, "scale": 0.93},
+          "Herbs": {"prop": "DriedHerbs", "at": [16.67, 2.42, 67.92], "scale": 0.55},
+          "DoorMat": {"prop": "EdgeStone", "at": [15.51, 0.052, 70.1], "yaw": 90, "scale": [0.59, 0.8, 0.95]}
+        }
+      }
+    }
+  },
+  "parts": [
+    {"id": "Row", "hash": 2255352122467075304, "shape": "Land_HrlCity_House_E__Physical"},
+    {"id": "Interior", "hash": 2054662232142037544, "shape": "Land_HrlCity_House_E_Inside__Physical"},
+    {"id": "MiddleDoor", "hash": 12072649224213006102, "shape": "Obj_Door_NPCHouseB__Physical", "pose_yaw_degrees": -90.0},
+    {"id": "MiddleHinge", "hash": 2714266913746360963, "shape": null},
+    {"id": "EastDoor", "hash": 12988717156312330825, "shape": "TwnObj_DoorWood_A_01__Collision"},
+    {"id": "WestDoor", "hash": 10754046821613379093, "shape": "TwnObj_DoorWood_A_01__Collision"},
+    {"id": "Bed", "hash": 11511201440738419451, "shape": "Obj_Common_Bed_A_01__Physical"},
+    {"id": "Chandelier", "hash": 15568657745143826721, "shape": "CmnTex_Map_CityPropsSet_Candle_Chandelier_A_01__Physical"},
+    {"id": "Ivy", "hash": 9966594530149870013, "shape": null, "enabled": false},
+    {"id": "Flag", "hash": 11793609407226584016, "shape": null},
+    {"id": "Signboard", "hash": 15126407402796459394, "shape": "CmnTex_Map_CityPropsSet_HrlCity_Signboard_B__Physical"},
+    {"id": "Pot", "hash": 10790097866069291961, "shape": "TwnObj_Village_SheikerPot_A_S_Act_01__Collision"}
+  ]
+}

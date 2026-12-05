@@ -1,0 +1,18 @@
+Hylian Survivors Python installer
+
+Close Longshot first. Use a complete, unmodified game romfs with Product.111
+actor tables and the original WarpEvent and Dm_SY_Ocarina event flows.
+
+On Windows, the included install-win.ps1 can set up Python and its dependencies.
+Put the entire extracted HylianSurvivors-install folder inside mods before
+running install-win.ps1. The mods and romfs folders must be siblings.
+
+To install manually on any platform, use Python 3.12 or 3.13 and a virtual
+environment. From this extracted directory, run the following using the
+environment's Python executable:
+
+    python -m pip install -r requirements.txt
+    python install.py --romfs "/path/to/romfs" --mods "/path/to/mods"
+
+Add --create-mods if the selected mods folder does not exist yet. The mod is
+generated from your game files and installed into mods/HylianSurvivors.

@@ -1,0 +1,1433 @@
+{
+  "scene": "Banc/HyruleField/HyruleField_Child_Dynamic.bcett.byml.zs",
+  "radii_m": {
+    "calc": 120.0,
+    "display": 160.0,
+    "load": 200.0
+  },
+  "adult_pond_gable_lantern_shift_m": 2.3,
+  "pond_play_area": {
+    "width_m": 14.0,
+    "blocker_travel_m": 3.8,
+    "blocker_speed_mps": 1.45,
+    "blocker_pause_frames": 30.0,
+    "blockers": [[-3.8, 4.0], [0.0, 8.0], [3.8, 12.0], [-1.7, 16.0], [1.65, 20.0], [-2.5, 24.0]],
+    "challenge": {
+      "side_stacks_z": [4.5, 8.5, 19.25],
+      "stack_inset_m": 1.35,
+      "back_stacks_x": [-2.45, 2.45],
+      "back_stack_inset_m": 2.3,
+      "corner_size_m": 3.1,
+      "fence_height_m": 2.2,
+      "tricky_door_inset_m": 0.28,
+      "slug_offsets": [[2.65, 2.1], [4.2, 1.45], [5.6, 0.85]]
+    },
+    "decoration_z": [1.0, 7.0, 13.0, 19.0, 25.0],
+    "entrance": {
+      "host_offset_m": [0.0, 0.12, 1.3],
+      "return_offset_m": [0.0, 0.45, 6.0],
+      "payout_offset_m": [0.0, 0.45, 3.0],
+      "stone_spacing_m": 1.6,
+      "stone_forward_m": 0.7,
+      "stone_base_m": 0.12
+    }
+  },
+  "silver_tower": {
+    "radius_m": 4.7,
+    "height_m": 11.75,
+    "wall_sides": 16,
+    "wall_courses": 4,
+    "black_tile_height_m": 2.8,
+    "roadside_host": {
+      "position": [-69.321, 141.2, 400.679],
+      "torch_position": [-70.671, 140.85, 400.529],
+      "return_position": [-69.321, 141.75, 398.879]
+    },
+    "grapple_rings": [
+      {"radius_m": 0.85, "phase_degrees": 0.0, "degrees_per_second": 5.0},
+      {"radius_m": 2.05, "phase_degrees": 120.0, "degrees_per_second": 5.0},
+      {"radius_m": 3.4, "phase_degrees": 240.0, "degrees_per_second": 7.5}
+    ],
+    "crystal_tracks": [
+      [0.65, 0.0, [0.45, 5.35]],
+      [1.65, 120.0, [1.25, 6.25]],
+      [1.65, 190.0, [2.1, 7.2]],
+      [2.4, 240.0, [2.95, 7.7]],
+      [2.4, 310.0, [4.05, 8.0]]
+    ]
+  },
+  "light_temple": {
+    "cauldron_travel_enabled": false,
+    "floor_one_zelda": {
+      "guides": {
+        "LightTemple_ZeldaChild": {"position": [-1.174334, 59.51, 14.294445]},
+        "LightTemple_ZeldaAdult": {"position": [12.25, 59.51, -5.20]}
+      }
+    },
+    "zelda_magic": {
+      "tapestry_wall_depth_m": 1.25,
+      "hallway_ceiling_position": [0.0, 68.55, -30.23],
+      "rotator_height_adjustment_m": 1.0
+    },
+    "comic_guests": {
+      "Dampe": {"area": "LightTemple_01", "position": [-7.85, 59.54, -5.4], "yaw_degrees": 75},
+      "RunningMan": {"area": "LightTemple_02", "position": [-2.5, 59.54, -37.0], "yaw_degrees": 64},
+      "Bonooru": {"area": "LightTemple_03", "position": [-5.3, 59.54, 6.1], "yaw_degrees": 150},
+      "Pierre": {"area": "LightTemple_04", "position": [7.25, 59.54, 4.55], "yaw_degrees": -142},
+      "MaskShopkeeper": {"area": "LightTemple_05", "position": [8.6, 59.54, -7.65], "yaw_degrees": -63},
+      "Talon": {"area": "LightTemple_06", "position": [-2.50, 59.54, -31.6], "yaw_degrees": 90},
+      "Ingo": {"area": "LightTemple_06", "position": [2.48, 59.54, -33.75], "yaw_degrees": -90},
+      "Malon": {"area": "LightTemple_06", "position": [-2.48, 59.54, -27.5], "yaw_degrees": 105},
+      "MalonAdult": {"area": "LightTemple_06", "position": [2.48, 59.54, -27.5], "yaw_degrees": -105}
+    },
+    "travel_pot": {
+      "source_actor": "Item_Medal_Light",
+      "floor_placement": {
+        "scale": 0.74,
+        "thickness_scale": 0.16
+      },
+      "check_radius_m": 1.76
+    },
+    "sacred_realm": {
+      "phantom_xz": [2.65, 0.0],
+      "standing_pose_left_m": 2.2,
+      "standing_pose_right_turn_degrees": 90.0,
+      "opening_pose_left_turn_degrees": 45.0,
+      "opening_pose_screen_right_m": -0.5,
+      "impa_left_m": 0.5,
+      "ending_pose_left_m": 1.0,
+      "ending_pose_back_m": 0.7,
+      "platform_apothem_m": 7.15,
+      "wall_height_m": 6.8
+    },
+    "sheik_position": [-5.6, 74.71, -65.85],
+    "nayru_chests": {
+      "Age": [-4.7, 74.71, -68.45, 30.0],
+      "Sage": [-7.3, 74.71, -63.9, 90.0]
+    },
+    "sheik_cutscene": {
+      "sheik_position_offset": [2.65, 1.78, 0.65],
+      "sheik_target_offset": [0.0, 1.22, 0.0],
+      "wide_gallery": {"position": [1.5, 85.55, -70.4], "target": [0.0, 79.25, -55.5], "frames": 96, "fovy": 64.0},
+      "tapestries": ["AppearAnchor_03", "AppearAnchor_02"],
+      "tapestry_descent_frames": 224,
+      "gallery_shots": [
+        {"position": [-6.35, 85.05, -62.05], "frames": 176, "fovy": 51.0},
+        {"position": [-5.65, 84.84, -61.40], "frames": 116, "fovy": 35.0},
+        {"position": [-1.90, 85.02, -58.50], "frames": 186, "fovy": 36.0}
+      ]
+    },
+    "gerudo_memory_placements": [[-10.0, 59.54, -7.95, 1.0, 40.0], [10.0, 59.54, 0.6, 1.0, -134.0],
+                                 [-7.5, 59.54, -6.62, 1.0, -72.0], [7.1, 59.54, -0.36, 1.0, 106.0],
+                                 [-4.05, 59.54, 6.1, 1.0, 143.0]],
+    "zora_memory_placements": [[9.75, 59.54, -7.7, 1.0, -52.0], [6.85, 59.54, -6.5, 1.0, 63.0],
+                               [-9.95, 59.54, 1.0, 1.0, 70.0], [-7.3, 59.54, -0.55, 1.0, -37.0],
+                               [2.25, 60.70, 17.95, 0.36, -90.0]],
+    "goron_memory_placements": [[9.95, 59.54, 1.0, 1.0, -112.0], [-10.1, 59.54, -7.6, 1.0, 53.0],
+                                [7.0, 59.54, -0.4, 1.0, 52.0], [-7.1, 59.54, -6.65, 1.0, -67.0],
+                                [-4.4, 59.54, 6.25, 1.0, 153.0]],
+    "goron_shop_counter": {"forward_m": 1.08, "height_m": 0.96, "scale": [0.54, 0.50, 0.32]},
+    "kokiri_ring_radius_m": 5.2,
+    "kokiri_side_room_placements": [[-2.65, 59.54, 15.9, 1.0, 151.0], [2.24, 60.70, 18.05, 0.93, -160.0]],
+    "arena_pot_inset_m": 1.6,
+    "combat": {
+      "poe_offsets_xz": [[-3.6, 3.9], [3.6, 3.9]],
+      "stalchild_ring_radius_m": 4.8,
+      "arena_wall_height_m": 12.0,
+      "tentacle_offset_xz": [0.0, 3.9],
+      "lizalfos_offsets_xz": [[-3.8, 4.0], [0.0, 3.4], [3.8, 4.0]],
+      "stalfos_positions": [[-4.8, 60.65, 2.0], [0.0, 59.54, 2.0], [4.8, 60.65, 2.0]]
+    },
+    "arrival_setback_m": 2.0,
+    "floor_radius_m": 13.68,
+    "floor_surface_offset_m": 0.04,
+    "drop_backing": {"depth_m": 0.025, "edge_inset_m": 0.10, "bands": 15, "mask_width_m": 7.2, "mask_lift_m": 0.20, "mask_thickness_m": 0.06},
+    "tapestry": {
+      "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs",
+      "source_hash": 15676191893630674613,
+      "frame_fill": 0.9,
+      "wall_clearance_m": 0.08,
+      "rise_m": 3.0
+    },
+    "decoration": {
+      "assets": {
+        "Arch": {"actor": "Land_ForestTemple_DoorFrame_C_01", "source_scene": "Banc/ForestTemple/ForestTemple_Dynamic.bcett.byml.zs", "hashes": [8183890276968571378]},
+        "Shaft": {"actor": "Land_ForestTemple_Room_A_17_Corridor", "source_scene": "Banc/ForestTemple/ForestTemple_Dynamic.bcett.byml.zs", "hashes": [1461169388353079555]},
+        "Chandelier": {"actor": "Land_ForestTemple_Lamp_C_01", "source_scene": "Banc/ForestTemple/ForestTemple_Dynamic.bcett.byml.zs", "hashes": [18048513587713556614, 4016624496340633655, 5093564625765947523]},
+        "Sconce": {"actor": "Land_ForestTemple_Lamp_D_01", "source_scene": "Banc/ForestTemple/ForestTemple_Dynamic.bcett.byml.zs", "hashes": [3693876768850970203]},
+        "RingSeamStone": {"actor": "Land_ShadowTemple_Floor_C_02", "source_scene": "Banc/ShadowTemple/ShadowTemple_Dynamic.bcett.byml.zs", "hashes": [15559234777379318068]},
+        "GalleryColumn": {"actor": "Land_GreatFairyFountain_Pillar_A_01", "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "hashes": [9562142530894117644], "physical": true},
+        "ColumnStitch": {"actor": "Obj_TimeTemple_MasterSwordBase_A_01", "source_scene": "Banc/Market/Market_Adult_Dynamic.bcett.byml.zs", "hashes": [17243871934430695967]},
+        "Banner": {"actor": "Land_HyruleCastle_Courtyard_BlueFlag_A_01", "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "hashes": [14797054645039793210]},
+        "GalleryRail": {"actor": "Land_HrlField_BigPoeFence_A_01", "source_scene": "Banc/HyruleField/HyruleField_Adult_Static.bcett.byml.zs", "hashes": [8325825239377693862], "physical": true},
+        "ColumnShelf": {"actor": "Land_LonLon_Interior_A_08", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "hashes": [250985128401625673], "physical": true},
+        "CorridorPainting": {"actor": "Obj_ForestTemple_GhostPicture_A_04", "source_scene": "Banc/ForestTemple/ForestTemple_Static.bcett.byml.zs", "hashes": [11392104772126274845], "radii": {"calc": 16.0, "display": 24.0, "load": 32.0}}
+      },
+      "corridor_painting": {
+        "center_height_m": 2.5,
+        "wall_gap_m": 0.12,
+        "scale": 0.65,
+        "slots": [
+          {"wall": "CorridorEastWall", "center_z": -34.6},
+          {"wall": "CorridorWestWall", "center_z": -34.6},
+          {"wall": "CorridorEastWall", "center_z": -24.9},
+          {"wall": "CorridorWestWall", "center_z": -24.9}
+        ],
+        "floors": {
+          "LightTemple_01": [
+            {"id": "Sharp", "actor": "Enemy_Poe_Sharp", "idle": "Wait",
+             "source_scene": "Banc/Graveyard/Graveyard_Adult_Static.bcett.byml.zs", "source_hash": 1374341840282692623},
+            {"id": "Dampe", "actor": "Npc_Hylia_Dampe_001", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/Graveyard/Graveyard_Child_Static.bcett.byml.zs", "source_hash": 12178544538281952965, "scale": [1.1, 1.1, 0.14]},
+            {"id": "SkulltulaFather", "actor": "Npc_SkullDad", "idle": "Wait",
+             "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Static.bcett.byml.zs", "source_hash": 6162465701304039116},
+            {"id": "GraveyardBoy", "actor": "Npc_Hylia_030_Child", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/Graveyard/Graveyard_Child_Static.bcett.byml.zs", "source_hash": 5009878357184876611}
+          ],
+          "LightTemple_02": [
+            {"id": "IronKnuckle", "actor": "Enemy_MiddleBoss_IronKnuckle_Nabooru", "idle": "Wait",
+             "source_scene": "Banc/SpiritTemple/SpiritTemple_Static.bcett.byml.zs", "source_hash": 13896477304897230149, "scale": [0.45, 0.45, 0.11]},
+            {"id": "GerudoGuard", "actor": "Npc_Gerudo_004", "idle": "Act_FoldArm_Wait",
+             "source_scene": "Banc/GerudoFortress/GerudoFortress_Adult_Static.bcett.byml.zs", "source_hash": 6439249586905623628},
+            {"id": "Kotake", "actor": "Enemy_DungeonBoss_Kotake", "idle": "Wait",
+             "source_scene": "Banc/SpiritTemple/SpiritTemple_Static.bcett.byml.zs", "source_hash": 5726548152459125545},
+            {"id": "Koume", "actor": "Enemy_DungeonBoss_Koume", "idle": "Wait",
+             "source_scene": "Banc/SpiritTemple/SpiritTemple_Static.bcett.byml.zs", "source_hash": 9701282887062769813}
+          ],
+          "LightTemple_03": [
+            {"id": "Bonooru", "actor": "Npc_Bonooru", "idle": "Act_Scarecrow_Wait",
+             "source_scene": "Banc/HyruleField/HyruleField_Child_Static.bcett.byml.zs", "source_hash": 1125074059967473719},
+            {"id": "KingZora", "actor": "Npc_Zora_KingZora_child", "idle": "C10",
+             "source_scene": "Banc/ZoraDomain/ZoraDomain_Child_Static.bcett.byml.zs", "source_hash": 632227457298146066,
+             "animation_asset": "AS/Dm_Zora_0010_KingZora.root.asb", "animation_project": "Dm_Zora_0010_Npc_Zora_ZU_KingZora"},
+            {"id": "ZoraShopkeeper", "actor": "Npc_Zora_011_Shop_Child", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/ZoraDomain/ZoraDomain_Child_Static.bcett.byml.zs", "source_hash": 14511146929933517436},
+            {"id": "Pierre", "actor": "Npc_Pierre", "idle": "Act_Scarecrow_Wait",
+             "source_scene": "Banc/HyruleField/HyruleField_Child_Static.bcett.byml.zs", "source_hash": 8913377100760149895}
+          ],
+          "LightTemple_04": [
+            {"id": "Beamos", "actor": "Enemy_Beamos", "idle": "Wait", "direct_clip": {"node": 2, "name": "Wait"},
+             "source_scene": "Banc/DodongoCavern/DodongoCavern_Static.bcett.byml.zs", "source_hash": 5092443976113997317},
+            {"id": "Armos", "actor": "Enemy_Amos", "idle": "Disguise",
+             "source_scene": "Banc/DodongoCavern/DodongoCavern_Dynamic.bcett.byml.zs", "source_hash": 16056100621748178760},
+            {"id": "FireKeese", "actor": "Enemy_Keese_Fire", "idle": "Wait_Flap_Loop",
+             "source_scene": "Banc/FireTemple/FireTemple_Dynamic.bcett.byml.zs", "source_hash": 11579794387854149280,
+             "material_source": "Enemy_Keese_Fire_Dictionary", "forward_axis": "Y"},
+            {"id": "TrickyDoor", "actor": "Enemy_TrickyDoor", "idle": "Wait", "direct_clip": {"node": 0, "name": "Wait"},
+             "source_scene": "Banc/FireTemple/FireTemple_Static.bcett.byml.zs", "source_hash": 1357454618756669151}
+          ],
+          "LightTemple_05": [
+            {"id": "Fado", "actor": "Npc_Kokiri_Fado_Adult", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/LostWood/LostWood_Adult_Static.bcett.byml.zs", "source_hash": 4375222428486358625},
+            {"id": "Mido", "actor": "Npc_Kokiri_Mido_Child", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/KokiriForest/KokiriForest_Child_Static.bcett.byml.zs", "source_hash": 15309024097747311596},
+            {"id": "MadScrub", "actor": "Enemy_Scrub_Mad", "idle": "Wait",
+             "source_scene": "Banc/KokiriForest/KokiriForest_Adult_Static.bcett.byml.zs", "source_hash": 4542918476396575989},
+            {"id": "BusinessScrub", "actor": "Enemy_Scrub_Business", "idle": "Wait",
+             "source_scene": "Banc/KokiriForest/KokiriForest_Child_Static.bcett.byml.zs", "source_hash": 182031956235860994}
+          ],
+          "LightTemple_06": [
+            {"id": "Ingo", "actor": "Npc_Hylia_Ingo_001_Adult", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/HyruleField/HyruleField_Adult_Static.bcett.byml.zs", "source_hash": 5686909296024784791},
+            {"id": "Talon", "actor": "Npc_Hylia_Talon_Child", "idle": "Act_Normal_Wait",
+             "source_scene": "Banc/HyruleCastle/HyruleCastle_Static.bcett.byml.zs", "source_hash": 5439531180495276262,
+             "figure_scale_factor": 0.8},
+            {"id": "CastleGuard", "actor": "Npc_Hylia_Soldier_012_Child", "idle": "Wait",
+             "source_scene": "Banc/HyruleCastle/HyruleCastle_Static.bcett.byml.zs", "source_hash": 15349938959825488219},
+            {"id": "Cucco", "actor": "Animal_Cucco_HrlCity", "idle": "Wait",
+             "source_scene": "Banc/Market/Market_Child_Static.bcett.byml.zs", "source_hash": 12366848186157675047,
+             "direct_clip": {"node": 97, "name": "Wait"}}
+          ]
+        }
+      },
+      "sage_painting": {
+        "wall": "SideRoomRearWall",
+        "floor_y": 60.70,
+        "center_height_m": 3.75,
+        "wall_gap_m": 0.08,
+        "scale": 1.25,
+        "floors": {
+          "LightTemple_01": {"id": "Impa", "actor": "Npc_Hylia_Impa_Child", "idle": "Act_Normal_Wait",
+                            "source_scene": "Banc/HyruleCastle/HyruleCastle_Static.bcett.byml.zs", "source_hash": 8233992157277836195},
+          "LightTemple_02": {"id": "Nabooru", "actor": "Npc_Gerudo_Nabooru_Child", "idle": "Act_Normal_Wait",
+                            "source_scene": "Banc/SpiritTemple/SpiritTemple_Static.bcett.byml.zs", "source_hash": 8509581680103155831},
+          "LightTemple_03": {"id": "Ruto", "actor": "Npc_Zora_Ruto_Child_001", "idle": "Act_Normal_Wait",
+                            "source_scene": "Banc/InsideJabuJabuBelly/InsideJabuJabuBelly_Static.bcett.byml.zs", "source_hash": 14671420802150937185},
+          "LightTemple_04": {"id": "Darunia", "actor": "Npc_Goron_Darunia_Child", "idle": "Act_Joy_Wait",
+                            "source_scene": "Banc/GoronCity/GoronCity_Child_Static.bcett.byml.zs", "source_hash": 16898224563281343739,
+                            "frame_scale": 1.5, "scale": [1.0, 1.0, 0.16]},
+          "LightTemple_05": {"id": "Saria", "actor": "Npc_Kokiri_Saria_Child", "idle": "Act_Normal_Wait",
+                            "source_scene": "Banc/KokiriForest/KokiriForest_Child_Static.bcett.byml.zs", "source_hash": 16097077748091123349},
+          "LightTemple_06": {"id": "Rauru", "actor": "Dm_Npc_Hylia_Rauru", "idle": "Rauru-loopA",
+                            "animation_project": "Dm_SageRoom_0005_Npc_Hylia_MU_Rauru"}
+        }
+      },
+      "seam": {
+        "side_x": [2.06, 3.82], "depth_z": [-41.86, -40.16], "ceiling_y": 68.36,
+        "floor_y": 59.48, "crest_y": 65.9
+      },
+      "entrance_ceiling": {
+        "wall_overlap_m": 0.12,
+        "thickness_m": 0.35,
+        "height_fraction": 0.59,
+        "rise_m": 2.0,
+        "opening_size_xz": [7.4, 6.4],
+        "shaft_courses": 2,
+        "tapestry_clearance_m": 2.0
+      },
+      "rails": {
+        "source_hashes": [10338889946883653399, 5890445015739759218, 15224633298660225398,
+                          12914124744732420942, 1209118943992948767, 2376713146355397272],
+        "center_xz": [0.0, -62.5], "floor_y": 74.69, "stairs_edge": 2376713146355397272,
+        "stairs_gap_m": 4.05, "corner_overlap_m": 0.28, "panel_overlap_m": 0.09
+      },
+      "camera_blockers": {
+        "stair_edges": {
+          "outer_xz": [[-3.72, -42.35], [-3.72, -45.6], [-16.82, -53.16], [-16.82, -71.35],
+                       [-5.52, -77.90], [5.52, -77.90], [16.82, -71.35], [16.82, -53.16],
+                       [3.72, -45.6], [3.72, -42.35]],
+          "core_corner_hashes": [4639878275002863416, 9634345662971349119, 12994271817591574330,
+                                 11112987836350026104, 17978097789146300200, 3032604902341287621],
+          "bottom_y": 57.5,
+          "depth_m": 1.25
+        },
+        "wall_panels": {
+          "CorridorWestWall": [[-4.02, 59.45, -40.2], [-3.40, 69.15, -20.25]],
+          "CorridorEastWall": [[3.40, 59.45, -40.2], [4.02, 69.15, -20.25]],
+          "StairFrameLeft": [[-3.83, 59.45, -42.65], [-2.06, 68.40, -39.36]],
+          "StairFrameRight": [[2.06, 59.45, -42.65], [3.83, 68.40, -39.36]],
+          "StairFrameLintel": [[-2.06, 65.88, -42.65], [2.06, 68.40, -39.36]],
+          "RoundFrameLeft": [[-3.87, 59.45, -20.85], [-2.10, 67.9, -18.7]],
+          "RoundFrameRight": [[2.10, 59.45, -20.85], [3.87, 67.9, -18.7]],
+          "RoundFrameLintel": [[-2.10, 65.35, -20.85], [2.10, 67.9, -18.7]],
+          "SideRoomLeftWall": [[-3.90, 59.45, 11.2], [-3.49, 68.9, 21.9]],
+          "SideRoomRightWall": [[3.49, 59.45, 11.2], [3.90, 68.9, 21.9]],
+          "SideRoomRearWall": [[-3.9, 59.45, 21.55], [3.9, 68.9, 21.95]]
+        },
+        "ring": {
+          "radius_m": 13.4, "depth_m": 1.2, "clear_width_m": 4.5, "height_m": 9.4,
+          "seam_backing": {
+            "recess_m": 0.35, "width_m": 4.2,
+            "trim_hashes": [18174800397939545758, 12298613512040226279, 3442045244546250450, 11321087784912710790,
+                            6142463123607429697, 3811223403654899245]
+          }
+        }
+      },
+      "side_columns": {
+        "floor_y": 59.32, "top_y": 67.68, "scale_xz": [1.022, 1.087], "lantern_mount_radius_m": 0.30,
+        "fixtures": [
+          {"xz": [12.0, -12.6]},
+          {"xz": [12.0, 5.6], "right_sides": [-1, 1]},
+          {"xz": [9.1, -15.5], "sides": [-1], "right_sides": [-1]},
+          {"xz": [9.1, 8.5], "sides": [-1]}
+        ]
+      },
+      "corridor_columns": {
+        "floor_y": 59.50, "scale_xz": [0.83, 0.80],
+        "doorways": [
+          {"xz": [2.76, -38.71], "top_y": 68.40},
+          {"xz": [2.76, -21.50], "top_y": 67.90}
+        ]
+      },
+      "gallery_columns": [
+        {"at": [13.7, 74.69, -60.3], "scale_xz": [1.26, 1.34]},
+        {"at": [13.7, 74.69, -64.7], "scale_xz": [1.26, 1.34]}
+      ],
+      "gallery_column_stack": {"offset_fractions": [0.0, 0.22, 1.18, 1.40, 2.36], "concealed_top_fraction": 0.36},
+      "column_stitches": {
+        "band_fraction": 0.62, "height_fraction": 0.55, "width_fraction": 0.836,
+        "face_fraction": 0.99, "thickness_fraction": 0.10
+      },
+      "column_shelves": {"inboard_m": 0.60, "outboard_m": 0.16, "overlap_m": 0.015},
+      "sun_crests": {"face_offset_m": 0.09, "scale": 1.5},
+      "underfloor_fill": {
+        "offset_xyz": [-2.5, -1.25, -1.75],
+        "source_radius_m": 7.5,
+        "intensity": 44.0,
+        "temperature_k": 3700.0
+      },
+      "spotlights": {
+        "arrival_height_m": 5.6,
+        "arrival_target": [0.0, 74.72, -62.5],
+        "tapestry_name": "AppearAnchor_01",
+        "tapestry_inward": {
+          "anchors": ["AppearAnchor_00", "AppearAnchor_02", "AppearAnchor_03", "AppearAnchor_05"],
+          "inboard_m": 2.6, "ceiling_inset_m": 0.8,
+          "intensity": 650.0, "inner_angle": 8.0, "outer_angle": 16.0,
+          "range_m": 10.0, "source_radius_m": 0.35
+        },
+        "tapestry_outward": {
+          "origin_inboard_m": 8.82, "above_m": 3.42,
+          "intensity": 80.0, "inner_angle": 14.0, "outer_angle": 34.0,
+          "range_m": 11.5, "source_radius_m": 0.30
+        },
+        "ceiling_rays": {
+          "GoldCorner": {
+            "origin_xz": [-10.8, -68.4], "ceiling_inset_m": 1.3, "target_xz": [-5.5, -67.1],
+            "temperature_k": 4400.0, "intensity": 1150.0, "inner_angle": 8.0, "outer_angle": 16.0
+          },
+          "IvoryCorner": {
+            "origin_xz": [11.5, -56.2], "ceiling_inset_m": 1.0, "target_xz": [5.0, -58.0],
+            "temperature_k": 7200.0, "intensity": 1450.0, "inner_angle": 7.0, "outer_angle": 14.0
+          }
+        },
+        "arrival_colors": [
+          {"name": "Warm white", "rgb": [1.0, 0.92, 0.79]},
+          {"name": "Orange", "rgb": [1.0, 0.33, 0.066]},
+          {"name": "Blue", "rgb": [0.16, 0.39, 1.0]},
+          {"name": "Red", "rgb": [1.0, 0.10, 0.075]},
+          {"name": "Green", "rgb": [0.14, 0.90, 0.23]},
+          {"name": "Yellow", "rgb": [1.0, 0.78, 0.10]}
+        ]
+      },
+      "banners": [
+        {"at": [16.35, 81.25, -62.5], "scale": [0.78, 1.03, 0.80]}
+      ],
+      "sconces": [
+        {"at": [3.14, 62.32, -39.74], "scale": 1.06},
+        {"at": [3.50, 62.32, -42.46], "scale": 1.06},
+        {"at": [3.56, 62.75, -29.92], "scale": 0.94},
+        {"column": 0, "height_m": 4.19, "scale": 0.98},
+        {"column": 1, "height_m": 4.19, "scale": 0.98},
+        {"at": [15.8, 80.10, -58.45], "scale": 1.30},
+        {"at": [15.8, 80.10, -66.55], "scale": 1.30}
+      ],
+      "skylights": [[-9.6, 96.5, -62.5], [9.6, 96.5, -62.5], [0.0, 94.2, -53.8],
+                    [0.0, 94.2, -72.2], [0.0, 73.2, -3.5]]
+    },
+    "mirrors": {
+      "side_run_m": 16.05,
+      "plate_run_m": 6.7,
+      "shaft_height_m": 4.8,
+      "target_wall_gap_m": 0.35,
+      "rauru": {
+        "link_positions": [[9.25, 59.55, -7.0], [9.25, 59.55, 0.0]],
+        "upper_source": [-2.95, 61.66, 18.05],
+        "upper_target": [-3.45, 61.66, 20.12],
+        "shield_spot": [0.65, 60.35, 18.05],
+        "lower_source": [3.20, 60.23, 15.35],
+        "lower_target": [-3.45, 60.23, 15.35],
+        "echo_spot": [0.42, 59.54, 15.35],
+        "shadow_lane_x": [-3.1, 1.55],
+        "shadow_lane_half_width_m": 0.88
+      },
+      "pedestal": {"rise_m": 0.65, "sink_m": 0.12, "sword_slot_overlap_m": 0.25,
+                   "horizontal_scale": 0.82, "emblem_scale": 9.6, "emblem_lift_m": 0.015},
+      "alcove_window": {"border_m": 0.05, "depth_m": 0.2, "emblem_scale": 5.2},
+      "initial_globe_turns": [
+        {"center": 4, "WestNorth": 0, "WestSouth": 0},
+        {"center": 3, "WestNorth": 0, "WestSouth": 0},
+        {"center": 2, "WestNorth": 0, "WestSouth": 0},
+        {"center": 1, "WestNorth": 1, "WestSouth": 0},
+        {"center": 0, "WestNorth": 1, "WestSouth": 1},
+        {"center": 0, "WestNorth": 0, "WestSouth": 0}
+      ],
+      "fog": {
+        "center": [0.0, 80.0, -28.0],
+        "scale": [60.0, 60.0, 112.0],
+        "initial_density_scale": 1.2,
+        "dense": {"far_fade_m": [[4.5, 17.0], [3.0, 14.0]], "near_density": 0.6, "far_density_scale": 1.5},
+        "thin": {"far_fade_m": [[12.0, 32.0], [9.0, 27.0]], "density_fraction": 0.1},
+        "witness": {"far_fade_m": [[5.0, 15.0], [2.0, 8.0]], "near_density": 0.72, "far_density_scale": 0.72},
+        "emission_scale": 0.4,
+        "brightness": [0.1075, 2.15],
+        "light_transition_frames": 45
+      }
+    },
+    "light_positions": [
+      [-8.0, 79.0, -69.0], [8.0, 79.0, -64.0], [0.0, 78.0, -56.0],
+      [-10.0, 70.0, -49.0], [10.0, 70.0, -49.0], [0.0, 63.0, -39.0],
+      [0.0, 63.0, -25.0], [-8.0, 63.0, -10.0], [8.0, 63.0, -10.0],
+      [-8.0, 63.0, 3.0], [8.0, 63.0, 3.0], [0.0, 63.0, 12.0], [0.0, 63.0, 19.0]
+    ]
+  },
+  "community_hall": {
+    "music_zone": {"center": [-13.0, 129.6, -202.1], "scale": [43.0, 13.0, 38.0]},
+    "doorway": [1.843, 126.83, -203.802],
+    "door_yaw_degrees": 90.0,
+    "door_scale": 1.4,
+    "lake_door_scale": 1.2,
+    "arrival_depth_m": 6.0,
+    "lake_return_offset": [0.0, 0.2, 5.6],
+    "lake_sign_mount": [-16.15, 6.52, -6.67],
+    "sign_light_offset": [1.05, 0.20, 0.64],
+    "pond_camera_facades": {
+      "LeftHouse": [[-9.6, 2.2, -3.59], [1.5, 12.7, -3.19]],
+      "HouseFrontStep": [[-9.62, 2.2, -6.52], [-9.22, 13.2, -3.39]],
+      "Hall": [[-23.55, 2.5, -6.72], [-9.5, 15.3, -6.32]],
+      "FishingWing": [[-35.3, 2.2, -4.35], [-25.19, 17.2, -3.95]],
+      "FishingWingReturn": [[-35.28, 2.2, -4.35], [-34.88, 17.2, 5.85]],
+      "TerraceStairsOuter": [[-37.12, 3.0, -5.30], [-36.72, 13.5, 1.6]],
+      "TerraceStairsInner": [[-33.38, 3.0, -5.30], [-32.98, 14.8, 1.6]],
+      "LowerStairsWest": [[-25.60, 2.35, -2.7], [-25.18, 15.3, 0.40]],
+      "LowerStairsEast": [[-22.56, 2.35, -2.7], [-22.10, 15.3, 0.40]],
+      "UpperStairsWest": [[-24.36, 5.2, 0.15], [-23.96, 16.7, 6.05]],
+      "UpperStairsEast": [[-20.49, 5.2, 0.15], [-20.09, 16.7, 6.05]]
+    },
+    "lab_camera_facades": {
+      "GreenGable": [[-128.25, 133.0, 414.43], [-115.55, 145.0, 414.83]],
+      "GreenReturn": [[-116.49, 132.1, 402.34], [-116.08, 145.0, 414.83]],
+      "RearReturn": [[-116.49, 131.9, 392.33], [-116.08, 147.3, 405.52]]
+    },
+    "chatter_zones": {
+      "LowerHall": [[-14.0, 127.75, -200.5], [6.5, 2.1, 4.1]],
+      "Loft": [[-28.2, 131.65, -200.55], [3.1, 1.9, 4.3]]
+    },
+    "camera_bounds": {
+      "StorageEntrance": [[1.99, 126.40, -207.32], [2.29, 138.25, -191.84]],
+      "StorageWest": [[-32.05, 126.40, -207.32], [-31.76, 138.25, -191.84]],
+      "StorageSouth": [[-32.05, 126.40, -207.32], [2.29, 138.25, -207.02]],
+      "StorageNorthWest": [[-32.05, 126.40, -192.12], [-29.20, 138.25, -191.84]],
+      "StorageNorthEast": [[-26.90, 126.40, -192.12], [2.29, 138.25, -191.84]],
+      "StorageNorthLintel": [[-29.25, 134.45, -192.12], [-26.85, 138.25, -191.84]],
+      "StorageSouthShelves": [[-32.05, 126.40, -207.32], [2.29, 131.60, -206.02]],
+      "StorageNorthShelvesWest": [[-32.05, 126.40, -193.42], [-29.20, 131.60, -191.84]],
+      "StorageNorthShelvesEast": [[-26.90, 126.40, -193.42], [2.29, 131.60, -191.84]],
+      "StorageMainCeiling": [[-24.65, 134.10, -207.32], [2.29, 137.55, -191.84]],
+      "StorageEntryCeiling": [[-1.16, 131.90, -207.32], [2.29, 134.20, -191.84]],
+      "StorageLoftCeiling": [[-32.05, 135.35, -207.32], [-24.45, 137.55, -191.84]],
+      "BedroomBack": [[-27.00, 130.30, -185.36], [-9.28, 134.75, -185.06]],
+      "BedroomWest": [[-31.22, 130.30, -185.36], [-30.92, 134.75, -179.15]],
+      "BedroomEast": [[-9.58, 130.30, -185.36], [-9.28, 134.75, -179.15]],
+      "BedroomYard": [[-31.22, 130.30, -179.43], [-9.28, 134.75, -179.15]],
+      "BedroomCeiling": [[-31.22, 134.30, -185.36], [-9.28, 134.75, -179.15]]
+    },
+    "crate_rack_mesh": {
+      "model": "Land_HrlCastle_HyruleCastle_A.Land_HrlCastle_Storage_Room_A_01.bfres.zs",
+      "shape": "SpearB10__Mt_CmnTex_Map_CityPropsSet_HrlCity_ShopAnything_Inside_Iron",
+      "floor_offset": 0.01
+    },
+    "crate_stacks": [
+      {"id": "LeftMiddle", "rack_center": [1.366142, 1.587519, 4.507668], "rack_half_extents": [0.820079, 1.382818, 0.676088], "yaw_degrees": 0.0, "count": 1, "scale": [0.66, 1.06, 1.02]},
+      {"id": "LeftDoorSide", "rack_center": [10.219366, 1.587909, 4.536712], "rack_half_extents": [0.783084, 1.382591, 0.666555], "yaw_degrees": 0.0, "count": 1, "scale": [0.66, 1.06, 1.02]},
+      {"id": "LowerIslandCorner", "rack_center": [7.485633, 1.587399, -4.281161], "rack_half_extents": [0.671973, 1.382756, 0.788792], "yaw_degrees": 90.0, "count": 1, "scale": [0.58, 1.06, 0.96]},
+      {"id": "RightStairSide", "rack_center": [-1.394420, 1.588142, -9.015652], "rack_half_extents": [0.788440, 1.383935, 0.649383], "yaw_degrees": 180.0, "count": 1, "scale": [0.66, 1.06, 1.02]},
+      {"id": "RightMiddle", "rack_center": [0.692582, 1.587849, -8.992819], "rack_half_extents": [0.794310, 1.383032, 0.665399], "yaw_degrees": 180.0, "count": 1, "scale": [0.66, 1.06, 1.02]}
+    ],
+    "light_positions": [[3.8, 129.7, -204.8], [-1.0, 130.1, -203.4], [-6.5, 130.2, -199.4],
+                        [-12.5, 130.5, -202.0], [-17.5, 130.8, -197.1], [-22.7, 132.4, -203.8],
+                        [-27.0, 133.7, -199.8], [-28.2, 133.35, -190.3], [-27.5, 133.25, -183.1],
+                        [-20.5, 133.25, -182.7]]
+  },
+  "pond_zora_route": {
+    "day_start_hour": 6,
+    "woman_start_hour": 5,
+    "night_start_hour": 18,
+    "handoff_overlap_minutes": 15,
+    "return_break_hours": 2,
+    "woman_walk_time": [17, 31],
+    "zora_walk_time": [17, 30],
+    "woman_evening_speed_mps": 3.7,
+    "hall_walk_time": [5, 30],
+    "terrace_waypoints": [[-37.75, 4.81, -6.25], [-35.50, 4.81, -6.25]],
+    "bridge_exit_distance": 1.65,
+    "bridge_exit_waypoints": [[-33.00, 2.95, -17.10], [-30.60, 3.10, -16.20]],
+    "zora_waypoints": [[-28.10, 2.99, -14.81], [-25.95, 3.22, -14.25]],
+    "door_waypoints": [[-24.0, 3.35, -13.15], [-21.45, 3.46, -12.05]],
+    "woman_side_stop": [-20.58, 3.55, -10.55],
+    "zora_side_stop": [-19.83, 3.52, -10.83],
+    "woman_evening_line": "It's getting chilly.",
+    "zora_evening_line": "Let's check out the new community hall.",
+    "hall_approach_rail": 7885845631242875789,
+    "hall_door_offset": [-2.30, 0.0, -6.30],
+    "hall_partner_offset": [0.98, 0.0, 0.86],
+    "hall_dialogue": {
+      "LakeHyliaHousing_HallDancerWoman": [
+        "Did you see that bow? Lovely, isn't it?\nHe does it every time he steps on me.",
+        "Don't tell him. I'd hate for him\nto stop bowing."
+      ],
+      "LakeHyliaHousing_HallDancerZora": [
+        "I spend half my time in the water.\nHere I've got feet to think about.",
+        "She uses hers ALL DAY!\nShe's way ahead of me. Nobody put\nthat in the lesson."
+      ]
+    }
+  },
+  "hall_guests": {
+    "donors": {
+      "ForestBoy": {"species": "Kokiri", "scene": "KokiriForest_Adult", "actor": "Npc_Kokiri_006_Adult", "hash": 15349912633527173891, "shape": "Npc_Kokiri_MC_cct_Standing"},
+      "ForestGirl": {"species": "Kokiri", "scene": "KokiriForest_Adult", "actor": "Npc_Kokiri_011_Adult", "hash": 976441992870556216, "shape": "Npc_Kokiri_WC_cct_Standing"},
+      "Zora": {"species": "Zora", "scene": "ZoraDomain_Adult", "actor": "Npc_Zora_008_Adult", "hash": 1972721570433181041, "shape": "Npc_Zora_ZN_cct_Standing"},
+      "Goron": {"species": "Goron", "scene": "GoronCity_Adult", "actor": "Npc_Goron_004_Adult", "hash": 15786683883250113215, "shape": "Npc_Goron_GON_cct_Standing"},
+      "MarketMan": {"species": "Hylian", "scene": "Market_Child", "actor": "Npc_Hylia_031_Child", "hash": 9625513854061740615, "shape": "Npc_Hylia_MN_0XX_Tgt_0"},
+      "MarketWoman": {"species": "Hylian", "scene": "Market_Child", "actor": "Npc_Hylia_056_Child", "hash": 13634581422549968716, "shape": "Npc_Hylia_WF_cct_Standing"}
+    },
+    "groups": {
+      "CrateBarrel": {
+        "level": "lower",
+        "guests": {
+          "GoronCook": {"donor": "Goron", "center_xz": [-18.65, -198.78], "pose": "Act_Think_Wait", "speech_pages": [
+            "I brought him a nice flat rock\nfor lunch. The good kind, from home!",
+            "He skipped it five times. Next time\nI'm bringing him a bowl and a spoon."
+          ]},
+          "LakeZora": {"donor": "Zora", "center_xz": [-16.55, -197.72], "pose": "Act_Think_Wait", "speech_pages": [
+            "He handed me the perfect skipping\nstone. What else was I going to do?",
+            "Oh. I did wonder why he gave me\na napkin."
+          ]}
+        }
+      },
+      "EntryBarrel": {
+        "level": "lower",
+        "guests": {
+          "GoronGuest": {"donor": "Goron", "center_xz": [-10.18, -203.68], "pose": "Rest", "shape": "Npc_Goron_GON_cct_Sitting", "speech_pages": [
+            "Darunia's boy counted us on the way\nhome from the Fire Temple. He was\nmaking sure we all got supper.",
+            "He counted me twice. I kept quiet.\nTwo helpings, brother!"
+          ]},
+          "MarketMan": {"donor": "MarketMan", "center_xz": [-7.52, -204.15], "pose": "Act_Shopper_Wait_B", "speech_pages": [
+            "This place puts even Castle Town to shame.\nPeople from all over the land\nsharing their stories.",
+            "And free drinks. Who even pays for this?\nThe music sometimes feels oddly familiar."
+          ]},
+          "DomainZora": {"donor": "Zora", "center_xz": [-11.20, -204.70], "pose": "Wait", "speech_pages": [
+            "I took the king a jug of lake water.\nIt froze solid on the way up.\nHe asked me to break off a glassful."
+          ]}
+        }
+      },
+      "LoftBarrel": {
+        "level": "upper",
+        "guests": {
+          "ForestBoy": {"donor": "ForestBoy", "center_xz": [-30.60, -204.27], "pose": "TalkMonolog", "speech_pages": [
+            "Easy! If the beetles stop chirping,\nstop too. Something just heard you.",
+            "If you hear Saria, follow her song.\nIf you hear me, come and get me!"
+          ]},
+          "MarketWoman": {"donor": "MarketWoman", "center_xz": [-27.72, -204.28], "pose": "Act_Joy_Wait", "speech_pages": [
+            "Pardon me, dear. How do you tell one\ntree from another out there?",
+            "I got lost in the Market once.\nAnd the shops had signs!"
+          ]}
+        }
+      },
+      "Table": {
+        "level": "upper",
+        "guests": {
+          "ForestGirl": {"donor": "ForestGirl", "center_xz": [-30.22, -196.55], "pose": "Act_Normal_Wait", "speech_pages": [
+            "Wait till I tell the other Kokiri!\nThey said the milk was on the house.\nI nearly climbed onto the roof."
+          ]},
+          "FallsZora": {"donor": "Zora", "center_xz": [-26.28, -196.92], "pose": "Wait", "speech_pages": [
+            "Princess Ruto would slip past the guards\nat the falls. They'd blame us for the splash.",
+            "I'd like to hear that splash again."
+          ]}
+        }
+      }
+    }
+  },
+  "hall_furnishings": {
+    "window_cover": {"center_xz": [-5.95, -208.08], "bottom_y": 129.3, "width_m": 20.5, "height_m": 9.6, "thickness_m": 0.24},
+    "plateau_floor_anchor": 5507607260679107783,
+    "bedroom": {
+      "yard_arch_x_span": [-30.46, -9.56],
+      "yard_arch_z": -179.30,
+      "wall_panels": 5,
+      "walkway_z_span": [-185.13, -179.42]
+    },
+    "beds": [
+      {"source_actor": "Obj_Kakariko_Bed_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 8619522599450078121, "center_xz": [-24.08, -183.85]},
+      {"source_actor": "Land_LonLon_Bed_A_01", "source_scene": "Banc/HyruleField/HyruleField_Child_Dynamic.bcett.byml.zs", "source_hash": 4143961212745197198, "center_xz": [-20.92, -183.26]},
+      {"source_actor": "Obj_Kakariko_Bed_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 8619522599450078121, "center_xz": [-17.76, -183.85]},
+      {"source_actor": "Obj_HrlCity_Shop_Bed_A_01", "source_scene": "Banc/Market/Market_Adult_Dynamic.bcett.byml.zs", "source_hash": 12891906355713547147, "center_xz": [-14.56, -183.20]}
+    ],
+    "carpet": {"source_actor": "Land_LonLon_Interior_A_15", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 10034047578077102365, "center_xz": [-28.47, -199.70], "base_offset": 0.015},
+    "bedroom_carpets": [
+      {"center_xz": [-22.55, -182.42], "scale": [1.122, 1.0, 0.935]},
+      {"center_xz": [-15.02, -182.42], "scale": [1.3005, 1.0, 0.935], "base_offset": 0.035}
+    ],
+    "table": {"source_actor": "Land_LonLon_Interior_A_01", "source_scene": "Banc/HyruleField/HyruleField_Child_Dynamic.bcett.byml.zs", "source_hash": 10993044544121308815, "center_xz": [-28.47, -199.70], "yaw": 90, "base_offset": 0.028},
+    "serving": {
+      "models": {
+        "Milk": {"source_actor": "Item_OrnamentalBottle_Milk", "source_scene": "Banc/HyruleField/HyruleField_Child_Static.bcett.byml.zs", "source_hash": 11457557478267217151, "pitch": -90, "collision_shape": null},
+        "SmallPot": {"source_actor": "Obj_Kakariko_CookingPot_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 4927118430336731671, "collision_shape": null},
+        "LargePot": {"source_actor": "Obj_Kakariko_CookingPot_A_02", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 17687901753934213446, "collision_shape": null},
+        "Stove": {"source_actor": "Land_Kakariko_CookingStove_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 1483754374354264417},
+        "Barrel": {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960}
+      },
+      "surfaces": {
+        "CrateBarrel": {"model": "Barrel", "center_xz": [-17.33, -198.62], "level": "lower", "top_m": 1.025, "dishes": [
+          {"model": "SmallPot", "offset_xz": [0.0, 0.0], "yaw": 35}
+        ]},
+        "EntryBarrel": {"model": "Barrel", "center_xz": [-8.78, -204.32], "level": "lower", "top_m": 1.025, "dishes": [
+          {"model": "Milk", "offset_xz": [-0.11, -0.13], "yaw": 18},
+          {"model": "Milk", "offset_xz": [0.16, 0.16], "yaw": -48}
+        ]},
+        "LoftBarrel": {"model": "Barrel", "center_xz": [-29.14, -204.20], "level": "upper", "top_m": 1.025, "dishes": [
+          {"model": "Milk", "offset_xz": [-0.12, 0.14], "yaw": 5},
+          {"model": "Milk", "offset_xz": [0.18, 0.03], "yaw": 55}
+        ]},
+        "Table": {"top_m": 1.02, "dishes": [
+          {"model": "LargePot", "offset_xz": [0.12, 0.51], "yaw": -29},
+          {"model": "Milk", "offset_xz": [-0.33, 1.06], "yaw": 72},
+          {"model": "Milk", "offset_xz": [0.42, -0.25], "yaw": 115},
+          {"model": "Milk", "offset_xz": [0.27, -1.06], "yaw": -38}
+        ]},
+        "BedroomStove": {"model": "Stove", "center_xz": [-30.73, -181.65], "yaw": 90, "level": "upper", "top_m": 0.826, "dishes": [
+          {"model": "SmallPot", "offset_xz": [0.59, -0.04], "base_offset": -0.069},
+          {"model": "LargePot", "offset_xz": [-0.30, -0.04], "base_offset": -0.012, "yaw": 79},
+          {"model": "Milk", "offset_xz": [-0.87, 0.13], "yaw": 28}
+        ]}
+      }
+    },
+    "seating": [
+      {"source_actor": "Land_Kakariko_Chair_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 18258353756044618760, "center_xz": [-29.69, -200.49], "yaw": 90},
+      {"source_actor": "Land_Kakariko_Chair_A_01", "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 18258353756044618760, "center_xz": [-27.24, -198.93], "yaw": -90},
+      {"source_actor": "Land_LonLon_Stool_A_01", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 8503020120365718134, "center_xz": [-27.26, -200.64], "yaw": -90},
+      {"source_actor": "Land_LonLon_Stool_A_01", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 8503020120365718134, "center_xz": [-29.70, -198.82], "yaw": 90},
+      {"source_actor": "Land_LonLon_Stool_A_01", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 8503020120365718134, "center_xz": [-28.67, -202.25], "yaw": 8},
+      {"source_actor": "Land_LonLon_Stool_A_01", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 8503020120365718134, "center_xz": [-28.23, -197.12], "yaw": 171}
+    ],
+    "side_furnishings": [
+      {"source_actor": "Obj_Chair_BombBoringMarket", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 8556162792953860885, "center_xz": [-25.10, -194.50], "yaw": 90, "level": "upper"},
+      {"source_actor": "Obj_Chair_BombBoringMarket", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 8556162792953860885, "center_xz": [-27.3, -206.21], "yaw": 7, "level": "upper"},
+      {"source_actor": "Obj_Chair_BombBoringMarket", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 8556162792953860885, "center_xz": [-19.0, -193.12], "yaw": 174, "level": "lower"},
+      {"source_actor": "Obj_Chair_BombBoringMarket", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 8556162792953860885, "center_xz": [-1.36, -205.92], "yaw": -8, "level": "lower"},
+      {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960, "center_xz": [-30.76, -194.18], "yaw": 31, "level": "upper"},
+      {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960, "center_xz": [-30.43, -195.40], "yaw": -12, "level": "upper"},
+      {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960, "center_xz": [-16.85, -193.13], "yaw": 27, "level": "lower"},
+      {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960, "center_xz": [-16.04, -193.77], "yaw": 3, "level": "lower"},
+      {"source_actor": "Land_LonLon_FieldProp_A_10", "source_scene": "Banc/HyruleField/HyruleField_Adult_Dynamic.bcett.byml.zs", "source_hash": 2211369033632364960, "center_xz": [0.5, -205.39], "yaw": 39, "level": "lower"}
+    ],
+    "ceiling": [
+      {"source_actor": "Land_HrlCity_ShopBombBoring_Inside_CeilingLamp_Small_01", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 10373474334077033448, "center_xz": [-26.40, -203.629], "beam_underside_y": 134.60},
+      {"source_actor": "Land_HrlCity_ShopBombBoring_Inside_CeilingLamp", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 1952381362167835125, "center_xz": [-19.50, -199.63], "beam_underside_y": 135.41},
+      {"source_actor": "Land_HrlCity_ShopBombBoring_Inside_CeilingLamp", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 1952381362167835125, "center_xz": [-12.33, -199.63], "beam_underside_y": 135.53},
+      {"source_actor": "Land_HrlCity_ShopBombBoring_Inside_CeilingLamp_Small_01", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 10373474334077033448, "center_xz": [-6, -195.604], "beam_underside_y": 133.86}
+    ],
+    "herbs": {
+      "sources": {
+        "A": {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersA", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 5889927327307967059},
+        "C": {"source_actor": "Land_HrlCity_ShopMedicine_Inside_driedFlowersC", "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 17445187726879528453}
+      },
+      "bundles": [
+        {"source": "A", "offset_xz": [-0.52, 0.0], "drop_m": 0.0, "yaw": -24},
+        {"source": "C", "offset_xz": [-0.05, 0.08], "drop_m": 0.15, "yaw": 38},
+        {"source": "A", "offset_xz": [0.46, -0.08], "drop_m": 0.05, "yaw": 91}
+      ],
+      "clusters": [
+        {"id": "LoftWest", "center_xz": [-29.70, -203.629], "beam_underside_y": 134.72, "yaw": 0},
+        {"id": "LoftEast", "center_xz": [-29.75, -195.604], "beam_underside_y": 134.66, "yaw": 22},
+        {"id": "LowerStairs", "center_xz": [-18.05, -203.629], "beam_underside_y": 133.88, "yaw": -30},
+        {"id": "LowerNorth", "center_xz": [-10.1, -195.604], "beam_underside_y": 135.18, "yaw": 40},
+        {"id": "LowerEntry", "center_xz": [-6, -203.629], "beam_underside_y": 133.88, "yaw": 71}
+      ]
+    }
+  },
+  "adult_vase_wisteria": {
+    "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs",
+    "source_actor": "Land_HrlCastle_Plant_L_02",
+    "source_hash": 5043278323516224553,
+    "scales": {"TerraceOuter": 0.62}
+  },
+  "pond_house": {
+    "id": "CastleRoadLeft",
+    "source_actor": "Land_HrlCity_Child_Middle_A_02",
+    "source_hash": 5660259515819589400,
+    "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs",
+    "wall_anchor_hash": 16911155667923225365,
+    "center_offset_xz": [
+      15.0,
+      2.0
+    ],
+    "ground_anchor_hash": 7511513028730417964,
+    "street_height_offset": -5.5,
+    "turn_degrees": -143.0,
+    "front_door_hash": 10454826140585612685,
+    "right_along_wall_m": 11.5,
+    "back_from_front_m": 1.5,
+    "basis": "Sink the previous pond house placement by one metre.",
+    "shape": "Land_HrlCity_Child_Middle_A_02__Physical"
+  },
+  "lab_pair": {
+    "ground_anchor_hash": 11268866683498703505,
+    "cliff_anchor_hash": 2192145539575247746,
+    "origin_offset": [
+      36.5,
+      -5.15,
+      -2.5
+    ],
+    "turn_degrees": 180.0,
+    "basis": "Bring the lab-side set 3 m toward the viewpoint from the previous placement.",
+    "facade": {
+      "id": "LabHouseGFacade",
+      "depth_m": 13.0,
+      "end_projection_m": 0.15,
+      "offset_xz": [0.8, 2.5],
+      "host_wall_inset_m": 1.35,
+      "front_gap_m": 0.04,
+      "front_sink_m": 6.0,
+      "adult_front_raise_m": 3.5,
+      "rear_id": "LabHouseGFacadeRear",
+      "rear_setback_m": 10.0
+    },
+    "houses": [
+      {
+        "id": "LabHouseG",
+        "source_actor": "Land_HrlCity_House_G",
+        "source_hash": 1984047896516387613,
+        "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs",
+        "shape": "Land_HrlCity_HouseSetD__Physical"
+      },
+      {
+        "id": "LabMadamHouse",
+        "source_actor": "Land_HrlCity_madamHouse",
+        "source_hash": 18025774475550689516,
+        "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs",
+        "shape": "Land_HrlCity_madamHouse__Physical"
+      }
+    ]
+  },
+  "lighting": {
+    "facade": {"color_temperature": 5700.0, "intensity": 6.0, "source_radius_m": 1.0},
+    "pond_facade": {"color_temperature": 5700.0, "intensity": 1.35, "source_radius_m": 1.0},
+    "pond_tower": {"color_temperature": 5700.0, "intensity": 3.0, "source_radius_m": 1.0},
+    "path": {"color_temperature": 5700.0, "intensity": 2.0, "source_radius_m": 1.0, "height_m": 1.8},
+    "lantern": {"color_temperature": 3400.0, "intensity": 1.5, "source_radius_m": 0.25},
+    "pond_lantern": {"color_temperature": 3400.0, "intensity": 0.375, "source_radius_m": 0.25},
+    "lab_standoff_m": 1.05,
+    "lab_fronts": [
+      {"id": "WestHouse", "house": "LabHouseG", "axis": 2, "along_fraction": 0.26, "center_y": 142.4, "wall": 405.62, "spread_m": 2.1},
+      {"id": "WestHouseEast", "house": "LabHouseG", "axis": 2, "along_fraction": 0.67, "center_y": 142.4, "wall": 405.62, "spread_m": 2.1},
+      {"id": "MadamHouse", "house": "LabMadamHouse", "axis": 2, "along_fraction": 0.26, "center_y": 141.2, "wall": 413.9, "spread_m": 2.0},
+      {"id": "MadamHouseEast", "house": "LabMadamHouse", "axis": 2, "along_fraction": 0.45, "center_y": 141.7, "wall": 414.05, "spread_m": 1.7},
+      {"id": "WagonGable", "house": "LabHouseGFacade", "axis": 2, "along_fraction": 0.5, "center_y": 136.62, "wall": 414.56, "spread_m": 1.75},
+      {"id": "WagonReturn", "house": "LabHouseGFacade", "axis": 0, "along_fraction": 0.66, "center_y": 136.35, "wall": -116.18, "spread_m": 1.75},
+      {"id": "RearReturn", "house": "LabHouseGFacadeRear", "axis": 0, "along_fraction": 0.42, "center_y": 141.7, "wall": -116.18, "spread_m": 1.75}
+    ],
+    "pond_fronts": {
+      "spacing_m": 3.2,
+      "standoff_m": 2.2,
+      "height_offsets_m": [6.7, 8.4],
+      "rows": [
+        {"id": "LeftWing", "wall_axis": 2, "wall": -2.5, "span": [-8.7, 0.8], "vertical_offset_m": -1.0},
+        {"id": "Gable", "wall_axis": 2, "wall": -5.5, "span": [-20.0, -12.3]},
+        {"id": "PondWing", "wall_axis": 2, "wall": -4.1, "span": [-33.6, -26.7], "first_column_shift_m": 0.8},
+        {"id": "PondReturn", "wall_axis": 0, "wall": -35.15, "span": [-1.5, 5.5], "first_column_shift_m": 0.8}
+      ]
+    },
+    "pond_tower_local": {
+      "Front": [-23.0, 26.5, 3.0],
+      "East": [-17.5, 28.5, 7.2],
+      "West": [-28.5, 27.5, 6.8]
+    },
+    "stairs_local": [[-35.5, 6.6, -4.0], [-34.9, 8.1, -1.5], [-34.4, 9.7, 1.0]]
+  },
+  "shed_walk": {
+    "source_actor": "Land_LonLon_Bench_A_01",
+    "grass_anchor_hash": 9612204577800515510,
+    "grass_offset": [
+      0.0,
+      0.0,
+      -1.6
+    ],
+    "water_anchor_hash": 11391839067664544896,
+    "stair_hint_local": [
+      -35.5,
+      3.8,
+      -4.5
+    ],
+    "width": 3.85,
+    "landing_run": 2.8,
+    "landing_y": 133.36384627034872,
+    "water_entry_depth_m": 0.15,
+    "first_join_y": 132.48450583781108,
+    "vertical_scale": 1.35,
+    "riser_m": 0.08,
+    "basis": "Pivot the approach at the landing to run along the pond group's local +Z frontage. Lower the first roof into the water."
+  },
+  "pond_terrace": {
+    "source_actor": "Land_ShadowTemple_Floor_C_02",
+    "corner_run_m": 2.2,
+    "side_width_m": 2.1,
+    "shed_end_width_factor": 0.5,
+    "outer_extension_m": 2.35,
+    "slab_thickness_m": 0.32
+  },
+  "outdoor_dressing": [
+    {
+      "asset": "PondBarrel",
+      "source_actor": "Land_LonLon_FieldProp_A_10",
+      "shape": "Land_LonLon_FieldProp_A_10__Physical",
+      "placements": [
+        {"id": "OuterTerrace", "terrace_offset": [-1.29, 0.0, 0.70], "yaw_degrees": 9.0}
+      ]
+    },
+    {
+      "asset": "PondStool",
+      "source_actor": "Land_LonLon_Stool_A_01",
+      "shape": "Land_LonLon_Stool_A_01__Physical",
+      "placements": [
+        {"id": "OuterTerrace", "terrace_offset": [-3.1, 0.0, -1.55], "yaw_degrees": -25.0}
+      ]
+    },
+    {
+      "asset": "LabCornerHay",
+      "source_actor": "Land_LonLon_FieldProp_A_29",
+      "shape": "Land_LonLon_FieldProp_A_29__Physical",
+      "placements": [
+        {"id": "LabWestGable", "center_xz": [-156.4, 407.6], "bottom_y": 136.4, "yaw_degrees": 0.0, "scale": 0.8}
+      ]
+    },
+    {
+      "asset": "LabDoorPreview",
+      "source_actor": "Obj_Door_NPCHouseB",
+      "frame": {"width_height_factor": 1.05, "depth_factor": 3.5, "overlap_m": 0.025},
+      "placements": [
+        {"id": "LabHouseGFacade", "center_xz": [-124.05, 414.61], "bottom_y": 135.05, "yaw_degrees": 0.0},
+        {"id": "LabHouseGFacadeRearOuterLeaf", "center_xz": [-116.22, 399.8], "bottom_y": 137.173828125, "yaw_degrees": 90.0, "scale": 0.63, "front_depth_factor": 1.1},
+        {"id": "LabHouseGThirdLeaf", "center_xz": [-149.55, 405.84], "bottom_y": 137.0, "yaw_degrees": 0.0},
+        {"id": "PondLeftDoor", "pond_offset": [-7.4, 3.4, -3.43], "yaw_degrees": 180.0, "scale": 0.8},
+        {"id": "PondGableDoor", "pond_offset": [-13.75, 3.45, -6.76], "yaw_degrees": 180.0, "scale": 0.8}
+      ]
+    },
+    {
+      "asset": "WallIvy",
+      "source_actor": "Land_HrlCity_ProceduralIvy_F",
+      "placements": [
+        {"id": "GreenGableWest", "house": "LabHouseGFacade", "center_xz": [-121.25, 414.52], "bottom_y": 133.1, "yaw_degrees": 0.0, "scale": [0.20, 0.72, 0.045]},
+        {"id": "GreenGableEast", "house": "LabHouseGFacade", "center_xz": [-119.3, 414.52], "bottom_y": 134.05, "yaw_degrees": 0.0, "scale": [0.21, 0.62, 0.045]}
+      ]
+    },
+    {
+      "asset": "WallLantern",
+      "source_actor": "Land_Kakariko_Lamp_A_01",
+      "mount_by_backplate": true,
+      "placements": [
+        {"id": "LabWest", "center_xz": [-148.25, 405.52], "bottom_y": 138.65, "yaw_degrees": 270.0},
+        {"id": "LabEastWall", "house": "LabHouseGFacade", "center_xz": [-116.28, 414.0], "bottom_y": 134.85, "yaw_degrees": 0.0},
+        {"id": "LabGreenGable", "house": "LabHouseGFacade", "center_xz": [-120.23, 414.46], "bottom_y": 135.15, "yaw_degrees": 270.0},
+        {"id": "LabRear", "center_xz": [-116.53, 398.92], "bottom_y": 138.25, "yaw_degrees": 0.0},
+        {"id": "PondEntry", "pond_offset": [-2.8, 4.75, -3.0], "yaw_degrees": 90.0},
+        {"id": "PondGable", "pond_offset": [-16.9, 5.75, -6.6], "yaw_degrees": 90.0},
+        {"id": "PondStairs", "pond_offset": [-31.0, 5.9, -4.1], "yaw_degrees": 90.0}
+      ]
+    },
+    {
+      "asset": "LabKokiriPot",
+      "source_actor": "Land_Kokiri_LampPlantPot_A_01",
+      "shape": "Land_Kokiri_LampPlantPot_A_01__Physical",
+      "placements": [
+        {"id": "TerraceOuter", "terrace_offset": [2.48, 0.0, -0.92], "yaw_degrees": 17.0}
+      ]
+    },
+    {
+      "asset": "LabKokiriSmallPot",
+      "source_actor": "Land_Kokiri_LampPlantPot_A_02",
+      "shape": "Land_Kokiri_LampPlantPot_A_02__Physical",
+      "placements": [
+        {"id": "TerraceFront", "terrace_offset": [-3.65, 0.0, -0.45], "yaw_degrees": -15.0}
+      ]
+    },
+    {
+      "asset": "TerraceVaseFlower",
+      "source_actor": "Land_GreatFairyFountain_Flower_A_01",
+      "placements": [
+        {"id": "TerraceOuter", "terrace_offset": [2.48, 0.451, -0.92], "yaw_degrees": 17.0},
+        {"id": "TerraceFront", "terrace_offset": [-3.65, 0.307, -0.45], "yaw_degrees": -15.0}
+      ]
+    },
+    {
+      "asset": "PondTreeHedge",
+      "source_actor": "Land_HrlCastle_Hedge_A_07",
+      "shape": "Land_HrlCastle_Hedge_A_07__Physical",
+      "placements": [
+        {"id": "TerraceTree", "terrace_offset": [-6.75, -6.8, 1.4], "yaw_degrees": 0.0, "height_m": 2.5},
+        {"id": "PierTreeBase", "terrace_offset": [-8.0, -6.5, 5.699092], "yaw_degrees": 0.0, "height_m": 2.5},
+        {"id": "PierTreeUpper", "terrace_offset": [-8.0, -5.0, 5.699092], "yaw_degrees": 0.0, "height_m": 2.5}
+      ]
+    }
+  ],
+  "adult_dressing": {
+    "emblem": {
+      "source_actor": "Land_HrlField_Emblem_A_01",
+      "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 9662023849550312408,
+      "lantern": "LabGreenGable",
+      "center_offset": [-0.65, 1.90, 0.0],
+      "lantern_spacing_m": 2.10,
+      "pond_center": [-16.80, 7.85, -6.60],
+      "yaw_degrees": 0.0,
+      "scale": 0.55
+    },
+    "shed": {
+      "source_actor": "Land_Kakariko_Shed_A_02",
+      "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Adult_Dynamic.bcett.byml.zs", "source_hash": 2895385731930894210,
+      "shape": "Land_Kakariko_Shed_A_02__Physical",
+      "crate_stack": "FrontGreenSide", "scale": 0.85
+    },
+    "flags": {
+      "source_actor": "Land_HrlCity_House_F_Flag_01",
+      "source_scene": "Banc/Market/Market_Child_Dynamic.bcett.byml.zs", "source_hash": 14540297459985668347,
+      "lantern": "PondGable",
+      "yaw_degrees": 0.0,
+      "offsets": [[2.35, 0.55, -0.08], [-2.00, 0.70, -0.13]]
+    },
+    "tattered_flag": {
+      "source_actor": "Obj_GanonCastle_TatteredFlag_A_01",
+      "source_scene": "Banc/HyruleCastle/HyruleCastle_Dynamic.bcett.byml.zs", "source_hash": 1004877697791077129,
+      "pond_offset": [-5.0, 3.35, -5.9],
+      "yaw_degrees": 0.0
+    },
+    "path": {
+      "source_actor": "Land_Kakariko_FlagStone_A_04",
+      "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Child_Dynamic.bcett.byml.zs", "source_hash": 14140858891471228302,
+      "shape": "Land_Kakariko_FlagStone_A_04__Physical",
+      "sink_m": 0.05,
+      "tiles": [
+        [-12.25, 3.35, -9.00, 0.0],
+        [-16.60, 3.35, -9.00, 0.0],
+        [-20.95, 3.40, -9.00, 0.0],
+        [-24.35, 3.48, -7.60, 65.0],
+        [-24.35, 3.65, -5.25, 90.0]
+      ]
+    }
+  },
+  "adult_door_offsets": {
+    "LabHouseGFacadeRearOuterLeaf": [0.0, 0.0, 0.03],
+    "LabHouseGThirdLeaf": [0.05, 0.10, 0.0],
+    "LabHouseGThirdLeafFrame": [0.05, 0.10, 0.0],
+    "PondLeftDoor": [0.05, 0.15, 0.0],
+    "PondLeftDoorFrame": [0.05, 0.15, 0.0],
+    "PondGableDoor": [4.55, -0.10, 0.05],
+    "PondGableDoorFrame": [4.55, -0.10, 0.05]
+  },
+  "retired_adult_outdoor_dressing": {
+    "LabCornerHay": ["LabWestGable"],
+    "WallLantern": ["LabRear"]
+  },
+  "dungeon_blueprints": {
+    "C": {
+      "scene": "SpiritTemple", "age": "child", "room_id": 7,
+      "room_anchor_hash": 10179231969496481891, "transform": [16.50, 129.15, -51.45, 0.0]
+    },
+    "D": {
+      "scene": "InsideTheDekuTree", "age": "adult", "room_id": 3,
+      "room_anchor_hash": 15290680160186743959, "transform": [-29.85, 119.85, 9.85, 180.0]
+    }
+  },
+  "deku_fences": {
+    "source_actor": "Land_Deku_Fence_A_02", "source_hash": 17987003056696120198,
+    "shape": "Land_Deku_Fence_A_02__Physical", "scale": [1.38, 1.8, 1.0],
+    "doors": {
+      "entrance": {"anchor": 7202597688446125475, "room_id": 0, "floor": 101.0, "z_offset": 1.2},
+      "boss": {"anchor": 2271429267365535837, "room_id": 9, "floor": 53.0, "sink": 0.7, "z_offset": -1.55}
+    }
+  },
+  "archery_approach": {
+    "route_hash": 3137841300153948062,
+    "point_hash": 2840543069200856863,
+    "rise_m": 0.09,
+    "yaw_degrees": -90.0
+  },
+  "gerudo_waypoint_chests": {
+    "Spirit": {"scene": "GerudoValley_Child", "transform": [-43.90, 101.12, -32.00, 30.0]},
+    "Deku": {"scene": "GerudoFortress_Adult", "transform": [1.75, 122.0, -106.15, 90.0]}
+  },
+  "carpenter_nook": {
+    "site": {"position": [-75.28027, 133.43, 423.36083], "yaw_degrees": 82.0, "rock_hash": 8290026454131662041},
+    "platforms": {
+      "seat": {"at": [2.78, 0.37, -3.97], "size": [3.05, 1.62, 1.72]},
+      "step": {"at": [3.06, 0.17, -5.79], "size": [3.42, 1.41, 2.02]},
+      "tent_base": {"at": [2.56, 0.36, -1.78], "size": [3.53, 1.23, 3.26]}
+    },
+    "pedestal": {"at": [-0.75, -0.13, -2.32]},
+    "carpenter": {"support": "seat", "at": [2.52, 0.018, -4.0], "yaw_degrees": 180.0},
+    "tent": {
+      "source_actor": "Land_Gerudo_HorsebackArcheryShed_A_01",
+      "source_scene": "Banc/GerudoFortress/GerudoFortress_Adult_Dynamic.bcett.byml.zs",
+      "source_hash": 4767199867996179955,
+      "shape": "Land_Gerudo_HorsebackArcheryShed_A_01__Physical",
+      "scale": [0.36, 0.43, 0.39]
+    },
+    "cauldron": {"at": [-3.87, 3.68, -4.55]},
+    "props": {
+      "lantern": {"actor": "Land_Kakariko_Lamp_A_02", "support": "step", "at": [1.74, 0.005, -5.04], "scale": 0.86}
+    }
+  },
+  "adult_placements": {
+    "soldier_delta": [
+      -0.5,
+      0,
+      0.5
+    ],
+    "soldier_lab_shift_m": 1.0,
+    "lab_landmark_hash": 10948314130637722461,
+    "lab_tektite_hashes": [14450946057863118756, 6759147724194592675, 16754359855680001937, 15372293003801726369]
+  },
+  "adult_carpenter": {
+    "source_actor": "Npc_Hylia_014_Adult",
+    "source_scene": "Banc/GerudoValley/GerudoValley_Adult_Static.bcett.byml.zs",
+    "source_hash": 8754721566798527779,
+    "carpenter": [-116.5, 132.40, 438.6, 90.0],
+    "bonfire": [-115.0, 132.40, 438.4, 0.0],
+    "bonfire_scale": 0.65,
+    "chests": {
+      "C": [-116.5, 132.40, 440.2, 90.0],
+      "D": [-118.0, 132.40, 440.2, 90.0]
+    }
+  },
+  "adult_pond": {
+    "foundations": {
+      "source_actor": "Land_HrlField_DrawBridge_A_02",
+      "runs": [
+        {"id": 3, "start_xz": [-32.85, -7.3], "end_xz": [-35.15, -7.3], "top_offset_m": 3.45},
+        {"id": 4, "start_xz": [-35.15, -7.3], "end_xz": [-35.15, 7.0], "top_offset_m": 4.6},
+        {"id": 5, "start_xz": [-35.15, 7.0], "end_xz": [-16.0, 7.0], "top_offset_m": 4.6},
+        {"id": 6, "start_xz": [-16.0, 7.0], "end_xz": [-16.0, -3.0], "top_offset_m": 8.0}
+      ],
+      "below_low_water_m": 3.0,
+      "maximum_panel_width_m": 14.0,
+      "depth_scale": 0.40,
+      "deck_join": {"run": 4, "panel": 1, "below_surface_m": 0.24, "back_extension_m": 2.1}
+    },
+    "catch_deck": {
+      "source_actor": "Land_HrlField_DrawBridge_A_01",
+      "right_outer_x": -35.25,
+      "z_span": [-0.3, 9.1],
+      "stair_opening_x_span": [-25.1, -23.6],
+      "rise_above_terrace_m": 2.0,
+      "vertical_scale": 0.5,
+      "upper": {
+        "wall_run": 6,
+        "inset_m": 5.0,
+        "rise_above_lower_m": 2.0,
+        "vertical_scale": 1.6,
+        "front_trim_m": 3.0,
+        "rock_setback_m": 0.30,
+        "tuck_yaw_degrees": -3.0,
+        "size_factor": 0.98,
+        "back_extension_m": 3.0,
+        "side_extension_m": 3.0
+      }
+    },
+    "stair_landing": {
+      "center_xz": [-21.5, -0.25],
+      "side_m": 8.0,
+      "top_y": 132.9,
+      "thickness_m": 0.32,
+      "guard_height_m": 2.0,
+      "guard_depth_extension_m": 4.0,
+      "guard_stair_trim_m": 2.0
+    }
+  },
+  "adult_lab_screen": {
+    "start_xz": [-116.65, 410.25],
+    "end_xz": [-116.65, 404.61],
+    "bottom_y": 133.0,
+    "top_y": 138.2,
+    "depth_scale": 0.40
+  },
+  "adult_lab_crates": [
+    {"id": "Screen", "center_xz": [-115.60, 408.9], "ground_y": 134.85, "yaw_degrees": 90.0, "count": 1},
+    {"id": "FrontGreenSide", "center_xz": [-126.1, 413.01], "ground_y": 135.05, "yaw_degrees": -90.0, "count": 2, "overlap_m": 0.1}
+  ],
+  "adult_lab_storage": {
+    "house": "LabHouseG",
+    "source_actor": "Land_Kakariko_StorageArea_A_01",
+    "source_scene": "Banc/KakarikoVillage/KakarikoVillage_Child_Dynamic.bcett.byml.zs",
+    "source_hash": 421630202762280520,
+    "ground_y": 136.75,
+    "sink_m": 0.0,
+    "yaw_degrees": 0.0,
+    "side_gap_m": -0.76
+  },
+  "adult_lab_tree_hash": 7165623237974597787,
+  "adult_lab_wagon": {
+    "source_actor": "Land_LonLon_Carriage_A_01",
+    "source_hash": 12640446427542985956,
+    "center_xz": [-119.8, 415.75],
+    "ground_y": 133.95,
+    "yaw_degrees": -90.0,
+    "raise_m": 0.30,
+    "turn_degrees": -15.0
+  },
+  "fairy_waystone": {
+    "source_actor": "Obj_HrlField_StoneSignBoard_A_01",
+    "source_hash": 681099264417154066,
+    "shape": "Land_HrlField_StoneSignBoard_A_01__Physical",
+    "center_xz": [-124.0873292, 421.5067734],
+    "ground_y": 134.21,
+    "yaw_degrees": 12.0,
+    "scale": 0.525,
+    "check_radius_m": 1.6,
+    "glow_offset": [-0.27, 1.9, 0.02],
+    "glow_standoff_m": 0.01,
+    "fill_light": {
+      "offsets": {"front": [0.24, 1.28, 0.94], "back": [-0.24, 1.32, -1.32]},
+      "temperature": 5300.0,
+      "intensity": 2.0,
+      "radius": 0.6
+    },
+    "arrival_offset": [-0.13, 0.15, 2.2],
+    "epona": {
+      "right_offset_m": 3.0,
+      "adult_right_offset_m": 5.0,
+      "turn_degrees": 135.0,
+      "ranch_pony_hash": 5507208887077695592,
+      "waystone_tektite_hashes": [14450946057863118756, 6759147724194592675]
+    }
+  },
+  "organ_room_visit": {
+    "lakeside_anchor": "LabGreenPorch_DeliveryDoorPot",
+    "lakeside_offset": [0.85, 0.0, 0.12]
+  },
+  "adult_mask_hint_man": {
+    "source_actor": "Npc_Hylia_042_Child",
+    "source_hash": 16138303853469229070,
+    "position": [-123.65, 135.085, 415.85],
+    "yaw_degrees": 0.0,
+    "speech_pages": [
+      "Are dry lakes really in fashion now?\nAfter we just moved.",
+      "But Ganondorf would know.\nThat man has taste!",
+      "I wonder if he's seeing someone?"
+    ],
+    "restored_speech_pages": [
+      "Now that's a lake! The water's back,\nand the view from my doorstep\nis finally worth bragging about.",
+      "I wonder what Ganondorf would say.\nThat man has taste!",
+      "Do you think he'd come for a visit?"
+    ]
+  },
+  "adult_itchy_woman": {
+    "source_actor": "Npc_Hylia_063_Child",
+    "source_hash": 497698841158818475,
+    "terrace_offset": [-2.25, 0.0, -0.43],
+    "yaw_degrees": 180.0,
+    "adult_speech_pages": [
+      "Pardon me? \"Still itchy?\".\nWhat is that supposed to mean?",
+      "I'm full of joy. We were hiding\nin a cave! Now we live at the lake!",
+      "Come dance with me, would you?"
+    ],
+    "speech_pages": [
+      "Itchy? I cured myself years ago.\nTurns out I just had to stop scratching.\nWho knew?",
+      "I'm just happy we live at the lake now.",
+      "Even though it's seen better days..."
+    ]
+  },
+  "neighborhood": {
+    "lab_wall_torch": [-142.10, 141.05, 403.31],
+    "cuccos": {
+      "LabWest": {"project": "C", "frame": "labWest", "at": [-151.3, 0.42, 410.75], "yaw": 35.0, "radius": 2.4},
+      "LabGreen": {"project": "C", "frame": "labGreen", "at": [-116.37, -1.24, 422.06], "yaw": -55.0, "radius": 2.4},
+      "PondBackyard": {"project": "D", "frame": "pondFront", "at": [-10.5, 3.65, -1.6], "yaw": 70.0, "radius": 1.3}
+    },
+    "residents": {
+      "LakeHyliaHousing_ZoraLabNeighbor": {
+        "frame": "labGreen", "at": [-135.40, 0.81, 414.90], "yaw": 0.0,
+        "ambient_clip": {"node": 1260, "name": "Def_Think_Talk_Wait"},
+        "highlight": ["Ruto", 0],
+        "speech_pages": [
+          "Our Princess Ruto has always\nwatched over our waters. We\ncould not be prouder of her.",
+          "They say she was called to serve\nas a sage. If that is so, her duty\nreaches far beyond our shores."
+        ]
+      },
+      "LakeHyliaHousing_Mido": {
+        "frame": "labGreen", "at": [-137.05, 0.71, 416.65], "yaw": 109.5,
+        "highlight": ["Saria", 0],
+        "speech_pages": [
+          "New Deku Tree, new rules:\nTurns out we can leave the forest\nnow! The world is HUGE!",
+          "My friend Saria walked right into\nthat temple. I always knew she\nwas braver than anyone but me!",
+          "I heard she might be a sage now.\nIf Hyrule needs her that badly,\nI guess we'll have to share."
+        ]
+      },
+      "LakeHyliaHousing_DaruniaJr": {
+        "frame": "labGreen", "at": [-133.75, 0.36, 416.65], "yaw": -109.5,
+        "ambient_clip": {"node": 1857, "name": "Act_Happy_Wait_A"},
+        "highlight": ["Darunia", 0],
+        "speech_pages": [
+          "My dad, Darunia, is the strongest!\nI bet he could lift this whole\nhouse with one hand.",
+          "I heard Dad might have some big\nsacred duty now. I miss him, but\nI guess Hyrule needs him too."
+        ]
+      },
+      "LakeHyliaHousing_ZoraPondNeighbor": {
+        "frame": "pondBridgeLanding", "at": [6.45, -1.98, -9.1], "yaw": -42.57,
+        "speech_pages": [
+          "What is she doing?\nDancing without music?",
+          "Maybe we can bring the band\ntogether again to play for her."
+        ]
+      }
+    },
+    "pond_fill": {
+      "intensity": 3.2,
+      "source_radius_m": 0.28,
+      "emitters": {
+        "LeftPorch": {"frame": "pondFront", "at": [-4.25, 4.72, -6.35]},
+        "LeftPorchOuter": {"frame": "pondFront", "at": [-7.75, 4.62, -6.35]},
+        "RightPorch": {"frame": "pondFront", "at": [-16.50, 4.60, -9.15]},
+        "RightPorchDoor": {"frame": "pondFront", "at": [-11.70, 4.53, -9.15]},
+        "RightPorchStairs": {"frame": "pondFront", "at": [-19.40, 4.40, -9.15]},
+        "VaseTerrace": {"frame": "pondTerrace", "at": [-33.02, 1.00, -6.85]},
+        "VaseWall": {"frame": "pondFront", "at": [-33.75, 2.45, -8.70]},
+        "VaseWallStairs": {"frame": "pondFront", "at": [-30.75, 2.45, -8.70]}
+      }
+    },
+    "clearances": {
+      "labWest": {
+        "West door and path": [[-150.8, -0.25, 405.57], [-148.02, 3.0, 410.5]],
+        "Garden through-route": [[-166.4, -0.25, 409.92], [-143.0, 3.0, 412.35]]
+      },
+      "labGreen": {
+        "Gable door and resident": [[-125.53, -0.5, 414.20], [-122.44, 2.7, 417.65]],
+        "Wagon approach": [[-122.05, -1.5, 414.95], [-115.65, 2.7, 419.03]]
+      },
+      "pondFront": {
+        "House frontage": [[-24.05, 3.0, -9.80], [-9.0, 5.5, -8.25]],
+        "Gable door": [[-18.98, 3.0, -8.25], [-17.91, 5.7, -6.56]],
+        "Stair approach": [[-25.12, 3.0, -8.8], [-23.5, 5.7, -4.15]],
+        "Spirit pedestal approach": [[-11.87, 3.0, -8.25], [-8.63, 5.7, -4.9]]
+      },
+      "pondTerrace": {
+        "Shed and terrace crossing": [[-37.46, -0.15, -4.78], [-31.44, 2.6, -3.1]],
+        "Terrace resident": [[-38.74, -0.15, -4.25], [-37.0, 2.6, -2.58]],
+        "Shed roof exit": [[-37.43, -0.15, -6.78], [-33.6, 2.6, -4.4]]
+      },
+      "pondLower": {
+        "Catch deck walk": [[-33.92, -0.14, 1.88], [-26.0, 3.0, 4.32]],
+        "Catch deck stair opening": [[-27.32, -0.17, -0.35], [-22.69, 3.0, 5.5]]
+      },
+      "pondUpper": {
+        "Upper deck walk": [[-23.08, -0.12, 2.04], [-14.09, 2.8, 5.22]],
+        "Wounded soldier": [[-21.73, -0.12, 5.28], [-17.65, 2.75, 9.08]],
+        "Upper stair approach": [[-23.95, -0.12, 0.2], [-21.5, 2.9, 3.98]]
+      }
+    },
+    "zones": {
+      "LabWestPorch": {
+        "project": "C", "frame": "labWest",
+        "items": {
+          "Doorstep": {"prop": "StonePaving", "at": [-151.92, 0.62, 407.26],
+                       "scale": [0.994, 3.3, 0.93], "repeat": {"count": 2, "step": [2.38, -0.28, 0.0]}},
+          "SideRail": {"prop": "Fence", "at": [-153.1, 0.53, 407.27], "yaw": 90, "scale": [0.88, 0.76, 1.0]},
+          "Seat": {"prop": "Stool", "at": [-152.1, 0.62, 407.01], "yaw": 12, "scale": 1.09},
+          "Pot": {"prop": "FernPot", "at": [-151.35, 0.62, 406.61], "yaw": -15, "scale": 1.06},
+          "IslandGrass": {"prop": "LeafRosette", "at": [-155.73, 0.30, 408.69], "yaw": 34, "scale": 0.78},
+          "StepLantern": {"prop": "Lantern", "at": [-152.52, 0.62, 408.04], "scale": 0.74}
+        }
+      },
+      "LabGreenPorch": {
+        "project": "C", "frame": "labGreen",
+        "items": {
+          "Doorstep": {"prop": "StonePaving", "at": [-124.06, 0.035, 415.45], "scale": [0.99, 1.92, 0.61]},
+          "IslandGrass": {"prop": "LeafRosette", "at": [-132.65, -0.03, 415.83], "yaw": -35, "scale": 0.87},
+          "DeliveryDoorPot": {"prop": "SeedlingPot", "at": [-126.61, -0.025, 415.20], "scale": 1.13, "yaw": 15}
+        }
+      },
+      "LabGathering": {
+        "project": "C", "frame": "labGreen",
+        "items": {
+          "FireBasket": {"prop": "Torch", "at": [-135.40, -1.29, 416.0667]}
+        }
+      },
+      "LabHedgeLeftDoor": {
+        "project": "C", "frame": "labWest",
+        "items": {
+          "Ivy1": {"prop": "HangingIvy", "at": [-142.7324, 0.08, 404.361], "pitch": -90, "yaw": -4, "scale": [0.5964, 0.138, 0.905]},
+          "Ivy2": {"prop": "HangingIvy", "at": [-142.1036, 0.14, 404.705], "pitch": 90, "yaw": 175, "scale": [0.618, 0.138, 0.918]},
+          "Ivy3": {"prop": "HangingIvy", "at": [-141.4184, 0.1, 404.421], "pitch": -86, "yaw": 6, "scale": [0.6624, 0.155, 0.831]},
+          "Ivy4": {"prop": "HangingIvy", "at": [-140.7344, 0.06, 404.714], "pitch": 94, "yaw": 181, "scale": [0.618, 0.138, 0.93]},
+          "Ivy5": {"prop": "HangingIvy", "at": [-140.27, 0.01, 404.421], "pitch": -90, "yaw": -5, "scale": [0.5964, 0.138, 0.918]},
+          "Ivy6": {"prop": "HangingIvy", "at": [-142.2908, 0.11, 404.602], "pitch": 63, "yaw": 161, "scale": [0.5412, 0.189, 0.794]},
+          "Ivy7": {"prop": "HangingIvy", "at": [-141.3416, 0.1, 404.55], "pitch": -118, "yaw": 29, "scale": [0.552, 0.181, 0.794]},
+          "Ivy8": {"prop": "HangingIvy", "at": [-140.6012, 0.07, 404.55], "pitch": 113, "yaw": -21, "scale": [0.4968, 0.163, 0.88]}
+        }
+      },
+      "LabHedgeMiddleWall": {
+        "project": "C", "frame": "labGreen",
+        "items": {
+          "Ivy1": {"prop": "HangingIvy", "at": [-137.962, 0.76, 408.331], "pitch": -90, "yaw": -4, "scale": [0.596, 0.138, 0.905]},
+          "Ivy2": {"prop": "HangingIvy", "at": [-137.334, 0.82, 408.675], "pitch": 90, "yaw": 175, "scale": [0.618, 0.138, 0.918]},
+          "Ivy3": {"prop": "HangingIvy", "at": [-136.648, 0.78, 408.391], "pitch": -86, "yaw": 6, "scale": [0.662, 0.155, 0.831]},
+          "Ivy4": {"prop": "HangingIvy", "at": [-135.964, 0.74, 408.684], "pitch": 94, "yaw": 181, "scale": [0.618, 0.138, 0.93]},
+          "Ivy5": {"prop": "HangingIvy", "at": [-135.5, 0.69, 408.391], "pitch": -90, "yaw": -5, "scale": [0.596, 0.138, 0.918]},
+          "Ivy6": {"prop": "HangingIvy", "at": [-137.521, 0.79, 408.572], "pitch": 63, "yaw": 161, "scale": [0.541, 0.189, 0.794]},
+          "Ivy7": {"prop": "HangingIvy", "at": [-136.572, 0.78, 408.52], "pitch": -118, "yaw": 29, "scale": [0.552, 0.181, 0.794]},
+          "Ivy8": {"prop": "HangingIvy", "at": [-135.831, 0.75, 408.52], "pitch": 113, "yaw": -21, "scale": [0.497, 0.163, 0.88]},
+          "Ivy9": {"prop": "HangingIvy", "at": [-133.582, 0.49, 408.341], "pitch": -90, "yaw": -4, "scale": [0.596, 0.138, 0.905]},
+          "Ivy10": {"prop": "HangingIvy", "at": [-132.954, 0.55, 408.685], "pitch": 90, "yaw": 175, "scale": [0.618, 0.138, 0.918]},
+          "Ivy11": {"prop": "HangingIvy", "at": [-132.268, 0.51, 408.401], "pitch": -86, "yaw": 6, "scale": [0.662, 0.155, 0.831]},
+          "Ivy12": {"prop": "HangingIvy", "at": [-131.584, 0.47, 408.694], "pitch": 94, "yaw": 181, "scale": [0.618, 0.138, 0.93]},
+          "Ivy13": {"prop": "HangingIvy", "at": [-131.12, 0.42, 408.401], "pitch": -90, "yaw": -5, "scale": [0.596, 0.138, 0.918]},
+          "Ivy14": {"prop": "HangingIvy", "at": [-133.141, 0.52, 408.582], "pitch": 63, "yaw": 161, "scale": [0.541, 0.189, 0.794]},
+          "Ivy15": {"prop": "HangingIvy", "at": [-132.192, 0.51, 408.53], "pitch": -118, "yaw": 29, "scale": [0.552, 0.181, 0.794]},
+          "Ivy16": {"prop": "HangingIvy", "at": [-131.451, 0.48, 408.53], "pitch": 113, "yaw": -21, "scale": [0.497, 0.163, 0.88]}
+        }
+      },
+      "LabHedgeAroundCorner": {
+        "project": "C", "frame": "labGreen",
+        "items": {
+          "Ivy1": {"prop": "HangingIvy", "at": [-129.509, 0.06, 411.207], "pitch": -90, "yaw": 86, "scale": [0.497, 0.138, 0.905]},
+          "Ivy2": {"prop": "HangingIvy", "at": [-129.165, 0.12, 410.683], "pitch": 90, "yaw": 265, "scale": [0.515, 0.138, 0.918]},
+          "Ivy3": {"prop": "HangingIvy", "at": [-129.449, 0.08, 410.112], "pitch": -86, "yaw": 96, "scale": [0.552, 0.155, 0.831]},
+          "Ivy4": {"prop": "HangingIvy", "at": [-129.156, 0.04, 409.542], "pitch": 94, "yaw": 271, "scale": [0.515, 0.138, 0.93]},
+          "Ivy5": {"prop": "HangingIvy", "at": [-129.449, -0.01, 409.155], "pitch": -90, "yaw": 85, "scale": [0.497, 0.138, 0.918]},
+          "Ivy6": {"prop": "HangingIvy", "at": [-129.268, 0.09, 410.839], "pitch": 63, "yaw": 251, "scale": [0.451, 0.189, 0.794]},
+          "Ivy7": {"prop": "HangingIvy", "at": [-129.32, 0.08, 410.048], "pitch": -118, "yaw": 119, "scale": [0.46, 0.181, 0.794]},
+          "Ivy8": {"prop": "HangingIvy", "at": [-129.32, 0.05, 409.431], "pitch": 113, "yaw": 69, "scale": [0.414, 0.163, 0.88]}
+        }
+      },
+      "PondFrontWalk": {
+        "project": "D", "frame": "pondFront",
+        "items": {
+          "EntranceStairEnd": {"prop": "EntranceWood", "at": [-19.5, 3.43, -8.29], "scale": [0.3698, 0.10, 0.9238]},
+          "EntranceBoards": {"prop": "EntranceWood", "at": [-17.2, 3.43, -8.29],
+                             "scale": [1.3289, 0.10, 0.9238], "repeat": {"count": 3, "step": [3.6, 0.0, 0.0]}},
+          "LeftDoorBoards": {"prop": "EntranceWood", "at": [-7.95, 3.73, -5.02],
+                             "scale": [1.3289, 0.10, 0.9238], "repeat": {"count": 2, "step": [3.6, 0.0, 0.0]}},
+          "GablePot": {"prop": "FernPot", "at": [-13.28, 3.33, -7.50], "yaw": 18, "scale": 1.02},
+          "LookoutBarrel": {"prop": "Barrel", "at": [-15.63, 3.33, -7.55], "yaw": 31, "scale": 0.84},
+          "LookoutStool": {"prop": "Stool", "at": [-19.57, 3.33, -7.54], "yaw": -30, "scale": 0.95},
+          "WestPorchStool": {"prop": "Stool", "at": [-16.54, 3.33, -7.53], "yaw": 23, "scale": 0.93},
+          "WestPorchFern": {"prop": "FernPot", "at": [-14.04, 3.33, -7.50], "yaw": 12, "scale": 1.03},
+          "WestPorchFlowers": {"prop": "Wisteria", "at": [-14.04, 3.801, -7.50], "pitch": 180, "scale": 0.63},
+          "TurnLantern": {"prop": "Lantern", "at": [-25.31, 2.86, -8.66], "scale": 1.0}
+        }
+      },
+      "PondCornerTerrace": {
+        "project": "D", "frame": "pondTerrace",
+        "items": {
+          "LakeRail": {"prop": "Fence", "at": [-35.84, -0.103, -2.56], "scale": [0.9, 0.85, 1.0],
+                       "repeat": {"count": 2, "step": [2.21, 0.0, 0.0]}},
+          "CornerRail": {"prop": "Fence", "at": [-39.53, -0.103, -5.32], "yaw": 90, "scale": [0.94, 0.85, 1.0]},
+          "RailCloth": {"prop": "WideBanner", "at": [-39.78, 0.27, -5.32], "yaw": 90, "scale": [0.46, 0.65, 0.8]},
+          "BarrelLantern": {"prop": "Lantern", "at": [-36.79, 1.04, -3.80], "scale": 0.8}
+        }
+      },
+      "FishingDeck": {
+        "project": "D", "frame": "pondLower",
+        "items": {
+          "LakeViewRail": {"prop": "Fence", "at": [-33.86, -0.115, 8.79], "scale": [0.98, 0.91, 1.0],
+                           "repeat": {"count": 4, "step": [2.46, 0.0, 0.0]}},
+          "CornerRail": {"prop": "Fence", "at": [-34.99, -0.115, 7.50], "yaw": 90, "scale": [0.89, 0.91, 1.0]},
+          "FisherCloth": {"prop": "WideBanner", "at": [-32.65, 0.28, 9.04], "scale": [0.66, 0.67, 0.83]},
+          "OverlookTorch": {"prop": "Torch", "at": [-34.23, -0.024, 6.10], "yaw": 24, "scale": 0.83},
+          "FishingSupplies": {"prop": "Barrel", "at": [-33.82, -0.016, 7.54], "yaw": 30, "scale": 0.87},
+          "FishingLantern": {"prop": "Lantern", "at": [-33.82, 0.90, 7.54], "scale": 0.80},
+          "FishingStool": {"prop": "Stool", "at": [-32.76, -0.012, 7.01], "yaw": 34, "scale": 1.05},
+          "FisherVase": {"prop": "FernPot", "at": [-31.67, -0.008, 8.08], "scale": 1.21},
+          "FisherFlowers": {"prop": "Wisteria", "at": [-31.67, 0.55, 8.08], "pitch": 180, "yaw": 17, "scale": 0.74},
+          "FisherPot": {"prop": "SeedlingPot", "at": [-31.11, -0.016, 7.72], "scale": 0.90},
+          "TackleCrates": {"prop": "BuntingCrates", "at": [-27.18, -0.015, 6.71], "yaw": 18, "scale": 0.65},
+          "SpareBarrel": {"prop": "Barrel", "at": [-25.92, -0.02, 8.03], "yaw": -23, "scale": 0.77},
+          "SmallFlowerpot": {"prop": "FernPot", "at": [-28.28, -0.017, 7.75], "scale": 0.94}
+        }
+      },
+      "HighPondPorch": {
+        "project": "D", "frame": "pondUpper",
+        "items": {
+          "PorchRail": {"prop": "Fence", "at": [-22.19, -0.116, 9.57], "yaw": 1.5, "scale": [0.98, 0.85, 1.0],
+                        "repeat": {"count": 4, "step": [2.41, 0.0, -0.065]}},
+          "RailBanner": {"prop": "WideBanner", "at": [-16.04, 0.35, 9.76], "yaw": 1.5, "scale": [0.63, 0.72, 0.78]},
+          "WatchTorch": {"prop": "Torch", "at": [-14.60, -0.02, 8.45], "yaw": 41, "scale": 0.81},
+          "LookoutVase": {"prop": "FernPot", "at": [-16.23, -0.017, 8.45], "yaw": -10, "scale": 1.26},
+          "LookoutFlowers": {"prop": "Wisteria", "at": [-16.23, 0.566, 8.45], "pitch": 180, "scale": 0.78},
+          "LookoutSeedlings": {"prop": "SeedlingPot", "at": [-15.44, -0.011, 8.67], "yaw": 17, "scale": 1.06},
+          "HouseRailLamp": {"prop": "Lantern", "at": [-22.34, 0.0, 7.35], "scale": 0.76}
+        }
+      }
+    }
+  },
+  "adult_wounded_soldier": {
+    "source_actor": "Npc_Hylia_Soldier_004_Child",
+    "source_hash": 7154143058794991545,
+    "animation_command": "Act_Damage",
+    "deck_xz": [-18.00432, 8.55385],
+    "yaw_degrees": 270.0,
+    "speech_pages": ["I'm a coward."],
+    "adult_speech_pages": [
+      "I'm the last one.",
+      "They're all gone.",
+      "We've met with a terrible fate."
+    ]
+  }
+}
