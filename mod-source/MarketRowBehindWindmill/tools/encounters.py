@@ -32,7 +32,6 @@ PRIVATE = {OCTO: PREFIX + 'BigOcto', MEG: PREFIX + 'Meg',
            volvagia.STOCK: volvagia.ACTOR, GERUDO_CLOCK_DONOR: GERUDO_CLOCK, JOELLE: PREFIX + 'Joelle'}
 START_POS = farore_well.START_POSITIONS
 FORMAT = 'System/CombinationDataTableData/game__life__ExternalDamageReactionTable_{}.pp__CombinationDataTableData.bgyml'
-ENTRANCE_LOGIC = 'Logic/Module/Common_FieldDungeonEntranceSet/Common_FieldDungeonEntranceSet_bad1.logic.module.ain'
 MEG_LOGIC = PREFIX + 'Meg.logic.module'
 MEG_DEFEAT_LOGIC = PREFIX + 'MegDefeat.logic.module'
 MEG_LOGIC_DONOR = 'Logic/ForestTemple_Level_Room_02_Prefab_7182.logic.module.ainb'
@@ -91,7 +90,6 @@ OCTO_HEALTH_MULTIPLIER = 3
 OCTO_CLEANUP_SECONDS = 3
 ASSETS = Path(__file__).resolve().parent / 'assets'
 GERUDO = 'GerudoFortress_Adult'
-MEADOW = 'SacredForestMeadow_Child'
 DEKU = 'InsideTheDekuTree'
 FOREST = 'ForestTemple'
 
@@ -504,7 +502,7 @@ def add(village, lake, shared, resource, raw, scene_path, api, config):
             return byml.loads(maps[path])
         return byml.loads(raw(path))
 
-    names = (DEKU, FOREST, GERUDO, MEADOW, 'KokiriForest_Adult', quest.FIRE, quest.SPIRIT)
+    names = (DEKU, FOREST, GERUDO, 'KokiriForest_Adult', quest.FIRE, quest.SPIRIT)
     static, dynamic = ({name: load(scene_path(name, layer)) for name in names}
                        for layer in ('Static', 'Dynamic'))
     used, srts = farore_well.identity((*static.values(), *dynamic.values()))
@@ -565,35 +563,6 @@ def add(village, lake, shared, resource, raw, scene_path, api, config):
     for path, overhead in ((f'Logic/{JOELLE_LOGIC}.ainb', 65536), (talk.flow_path(JOELLE_SPEECH), 8192)):
         output[path] = (ASSETS / Path(path).name).read_bytes()
         resource.need(path, len(output[path]) + overhead)
-
-    def transition(origin, label, pos, yaw, destination, start, room=None):
-        scene = static[origin]
-        presence = age(True)
-        area = place(scene, label + 'Area', 'Area', pos, yaw, (1.2, 2., 0.85), Presence=presence)
-        x, y, z = pos
-        anchor = place(scene, label + 'Go', 'DestinationAnchor',
-                       (x + .25 * math.sin(yaw), y, z + .25 * math.cos(yaw)), yaw,
-                       Name='FieldDungeonEntranceGo', Presence=presence)
-        horse = place(scene, label + 'Horse', 'DestinationAnchor', pos, yaw,
-                      Name='HorsePos', Presence=presence)
-        # Child cannot mount here, but the common entrance actor expects HorsePos.
-        request = place(scene, label, 'FieldAndDungeonEntranceEventRequestActor', pos, yaw,
-                        Name=PREFIX + label, Presence=presence, Dynamic={
-                            'FirstEventName': 'Dm_SY_BancChangeGo',
-                            'NextBancParamNameAdult': destination,
-                            'NextBancParamNameChild': destination,
-                            'NextEventName': 'Dm_SY_BancChangeArrive',
-                            'NextStartPosName': start,
-                            'IsNoDisplayMapIcon': True,
-                        })
-        if room is not None:
-            request['Dynamic']['DefaultDungeonRoomIndex'] = room
-        links(request, anchor, horse)
-        group(scene, label, ENTRANCE_LOGIC, (
-            ('Area_6674', area), ('FieldAndDungeonEntranceEventRequestActor_57cf', request)))
-        members = sorted(a['Hash'] for a in (area, anchor, horse, request))
-        for key in ('SimultaneousGroups', 'FarDeleteGroups'):
-            scene.setdefault(key, []).append(members)
 
     deku = static[DEKU]
     web, = [a for a in deku['Actors'] if a['Hash'] == 278772661473487189]
@@ -672,15 +641,6 @@ def add(village, lake, shared, resource, raw, scene_path, api, config):
     speech = talk.flow_path(MEG_SPEECH)
     output[speech] = (ASSETS / Path(speech).name).read_bytes()
     resource.need(speech, len(output[speech]) + 8192)
-
-    # The normal temple door is above the meadow floor and needs the Hookshot.
-    # The child entrance and exit land outside each other's trigger volumes.
-    arrive(FOREST, temple.POISON_ROOM_START, (-8.31, 114.52, -59.5), math.pi / 2)
-    arrive(MEADOW, PREFIX + 'MeadowReturn', (-6.95, 114.9, -97.1), math.pi)
-    transition(MEADOW, 'PoisonRoomDoor', (-4.3, 114.4, -108.25), math.pi,
-               FOREST, temple.POISON_ROOM_START)
-    transition(FOREST, 'MeadowDoor', (-10.6, 114.5, -62.9), -math.pi / 2,
-               MEADOW, PREFIX + 'MeadowReturn', room=temple.POISON_ROOM)
 
     fortress = static[GERUDO]
     track = config['king_dodongo']

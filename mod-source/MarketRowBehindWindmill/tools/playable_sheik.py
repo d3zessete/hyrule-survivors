@@ -24,6 +24,7 @@ import young_zelda_magic
 from stock_models import read_model
 from waystone_travel import EventGraph, MASTER_SWORD
 
+STOCK_ROMFS = api.REPO / 'lookup-src/romfs'
 PACKAGE_NAME = 'HylianSurvivors-Sheik-Playtest'
 MODEL = state.SHEIK_MODEL
 MODEL_PATH = f'Model/{MODEL}.{MODEL}.bfres.zs'
@@ -426,7 +427,7 @@ def build_playtest(base, stock, model, destination):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base', type=Path, required=True, help='built HylianSurvivors package without the outfit')
-    parser.add_argument('--romfs', type=Path, required=True, help='stock ROMFS for equipment and dictionaries')
+    parser.add_argument('--romfs', type=Path, default=STOCK_ROMFS, help='stock ROMFS for equipment and dictionaries')
     parser.add_argument('--model', type=Path, help='override the fitted Sheik outfit model generated from the stock ROMFS')
     parser.add_argument('--out', type=Path, required=True, help='parent directory for the separate playtest package')
     args = parser.parse_args()

@@ -398,7 +398,7 @@ def main():
     import build_row as api
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--romfs', type=Path, required=True)
+    parser.add_argument('--romfs', type=Path, default=api.REPO / 'lookup-src/romfs')
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--child-zelda', action='store_true')
     args = parser.parse_args()

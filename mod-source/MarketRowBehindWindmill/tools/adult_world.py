@@ -665,8 +665,7 @@ def build(romfs, out, *, require_lakeside_song=False):
                        guests=lake_config['hall_guests'], pond_route=lake_config['pond_zora_route'])
     mansion_garden.add(village, lake, KAKARIKO, row_config['adult_kakariko']['mansion_garden'], shared,
                        resource, raw, scene_path, banc_path, api)
-    organ_room_explore.add_visit(lake, lake_config['organ_room_visit'],
-                                row_config['adult_kakariko']['mansion_garden']['reset_pot'], shared,
+    organ_room_explore.add_visit(lake, row_config['adult_kakariko']['mansion_garden']['reset_pot'], shared,
                                 resource, raw, scene_path, banc_path, api)
     community_hall.restore_market_music(lake, lake_config['community_hall']['music_zone'], resource, scene_path, api)
     neighborhood.add_lake_venue_lights(lake, lake_config['community_hall']['sign_light_offset'], resource, raw, api)

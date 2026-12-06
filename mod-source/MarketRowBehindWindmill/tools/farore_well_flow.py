@@ -530,7 +530,6 @@ def compile_arrival_sequence(romfs, courtyard_room):
     construction.compile_asset(romfs, talk.ASSETS, asset_name=ARRIVAL_SEQUENCE,
                                arrival_rooms=(*quest.ROOMS.items(), (forest.MAIN_START, forest.MAIN_ROOM),
                                               (forest.CHILD_START, courtyard_room),
-                                              (forest.POISON_ROOM_START, forest.POISON_ROOM),
                                               (quest.DEKU_BOSS_DOOR_START, quest.DEKU_BOSS_DOOR_ROOM)),
                                drain_repair=True, hall_light=construction.LIGHT_SCENE.format(community_hall.AREA),
                                reset_flags=(*outfit_state.TRANSIENT_FLAGS, sheik_blade.HIDE_MASTER_SHEATH),

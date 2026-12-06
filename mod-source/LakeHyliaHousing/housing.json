@@ -1159,10 +1159,6 @@
       "waystone_tektite_hashes": [14450946057863118756, 6759147724194592675]
     }
   },
-  "organ_room_visit": {
-    "lakeside_anchor": "LabGreenPorch_DeliveryDoorPot",
-    "lakeside_offset": [0.85, 0.0, 0.12]
-  },
   "adult_mask_hint_man": {
     "source_actor": "Npc_Hylia_042_Child",
     "source_hash": 16138303853469229070,

@@ -1,7 +1,5 @@
 """Private free-roam copy of the intact Ganondorf boss chamber."""
 
-from functools import partial
-import math
 from pathlib import Path
 import zlib
 
@@ -16,10 +14,8 @@ WORK = f'Work/Banc/Scene/InsideGanonCastle/{AREA}.bcett.json'
 STOCK = 'InsideGanonCastle'
 START = AREA + '_Entrance'
 RETURN_POT = AREA + '_ReturnPot'
-ENTER_POT = 'LakeHylia_OrganRoomPot'
 ARRIVE = AREA + '_Arrival'
-POTS = (ENTER_POT, RETURN_POT)
-FLOWS = (*POTS, ARRIVE)
+FLOWS = (RETURN_POT, ARRIVE)
 EVENT_DONORS = {talk.event_name(ARRIVE): 'FaroreWindArrive'}
 ROOM_PREFIX = 'Land_InsideGanonCastle_Room26_A_'
 ORGAN_WALL = ROOM_PREFIX + '06'
@@ -39,30 +35,26 @@ WARM_SPOT = (f'System/GameGraphics/LocationalLightSpotSetting/'
              f'{AREA}_LowerFloor.game__gfx__LocationalLightSpotSetting.bgyml')
 LAMP_GROUP = 'LowerFloor'
 TEXT = {
-    'en': ('Visit Ganondorf’s organ chamber?', 'Return to Lake Hylia?', 'Explore', 'Return', 'Cancel'),
-    'de': ('Ganondorfs Orgelkammer besuchen?', 'Zum Hylia-See zurückkehren?', 'Erkunden', 'Zurück', 'Abbrechen'),
-    'fr': ('Visiter la salle de l’orgue de Ganondorf ?', 'Retourner au lac Hylia ?', 'Explorer', 'Retourner', 'Annuler'),
-    'es': ('¿Visitar la sala del órgano de Ganondorf?', '¿Volver al lago de Hylia?', 'Explorar', 'Volver', 'Cancelar'),
-    'it': ('Visitare la sala dell’organo di Ganondorf?', 'Tornare al lago Hylia?', 'Esplora', 'Torna', 'Annulla'),
+    'en': ('Return to Lake Hylia?', 'Return', 'Cancel'),
+    'de': ('Zum Hylia-See zurückkehren?', 'Zurück', 'Abbrechen'),
+    'fr': ('Retourner au lac Hylia ?', 'Retourner', 'Annuler'),
+    'es': ('¿Volver al lago de Hylia?', 'Volver', 'Cancelar'),
+    'it': ('Tornare al lago Hylia?', 'Torna', 'Annulla'),
 }
 
 
 def messages(language):
-    entrance, exit_, explore, leave, cancel = TEXT.get(language, TEXT['en'])
-    return {ENTER_POT: {'Prompt': entrance, '0001': explore, '0002': cancel},
-            RETURN_POT: {'Prompt': exit_, '0001': leave, '0002': cancel}}
+    prompt, leave, cancel = TEXT.get(language, TEXT['en'])
+    return {RETURN_POT: {'Prompt': prompt, '0001': leave, '0002': cancel}}
 
 
-def configure(chart, *, entering):
+def configure(chart):
     pond_round.system_speaker(chart)
     event = travel.EventGraph(chart)
     boot = talk.event_name(ARRIVE)
-    if entering:
-        route = pond_round.change_scene(event, 'VisitOrganRoom', AREA, START, boot=boot)
-    else:
-        routes = [pond_round.change_scene(event, f'Return{age}ToLake', scene, travel.START, boot=boot)
-                  for age, scene in (('Child', travel.CHILD), ('Adult', travel.ADULT))]
-        route = travel.select_era(event, 'ReturnInSameEra', *routes)
+    routes = [pond_round.change_scene(event, f'Return{age}ToLake', scene, travel.START, boot=boot)
+              for age, scene in (('Child', travel.CHILD), ('Adult', travel.ADULT))]
+    route = travel.select_era(event, 'ReturnInSameEra', *routes)
     pond_round.choice(chart.events[0], event, {0: route}, default=1)
 
 
@@ -81,8 +73,7 @@ def configure_arrival(chart):
 
 
 def compile_assets(destination):
-    for actor in POTS:
-        hall.compile_door(actor, destination, ('Prompt',), partial(configure, entering=actor == ENTER_POT), check=True)
+    hall.compile_door(RETURN_POT, destination, ('Prompt',), configure, check=True)
     talk.compile_assets(ARRIVE, destination, talk.message_file(ARRIVE), ('Unused',), configure=configure_arrival)
 
 
@@ -143,15 +134,16 @@ def light_room(settings, maps, resource, raw, api, lower_y):
     return dict(scene=scene, world=WORLD, palette=PALETTE, lower_spot=WARM_SPOT)
 
 
-def add_visit(lake, settings, pot_config, shared, resource, raw, scene_path, banc_path, api):
-    from farore_well import START_POSITIONS, identity
+def add_visit(lake, pot_config, shared, resource, raw, scene_path, banc_path, api):
+    """Keep the chamber and its exit available for existing saves."""
+    from farore_well import START_POSITIONS
     from lake_details import place
     from light_temple_waypoints import prepare
 
     byml, fmt = api.byml, api.fmt
     maps, report = lake['maps'], lake['report']
     tables = {path: byml.loads(shared[path]) for path in (fmt.ACTORINFO, fmt.GAMEACTORINFO)}
-    prepare(POTS, pot_config, maps, tables, resource, raw, api)
+    prepare((RETURN_POT,), pot_config, maps, tables, resource, raw, api)
     for actor in FLOWS:
         path = talk.flow_path(actor)
         maps[path] = (talk.ASSETS / Path(path).name).read_bytes()
@@ -168,19 +160,6 @@ def add_visit(lake, settings, pot_config, shared, resource, raw, scene_path, ban
                     source_scene=pot_config['source_scene'], source_hash=pot_config['source_hash'],
                     collision_shape=pot_config['shape'])
 
-    porch, = (prop for prop in report['neighborhood']['placements'][travel.ADULT]
-              if prop['id'] == settings['lakeside_anchor'])
-    # The organ-room entrance is adult-only. It sits just beside the
-    # decorative pot when the shed has been built, but never needs that flag.
-    anchor = [porch['position'][0], report['neighborhood']['frames']['labGreen'][0][1] + porch['local_bounds']['min'][1],
-              porch['position'][2]]
-    spot = [a + b for a, b in zip(anchor, settings['lakeside_offset'], strict=True)]
-    paths = [scene_path(travel.ADULT, layer) for layer in ('Static', 'Dynamic')]
-    scenes = [byml.loads(maps[path] if path in maps else raw(path)) for path in paths]
-    used, srts = identity(scenes)
-    lake_pots = {travel.ADULT: place_pot(scenes[1], ENTER_POT, travel.ADULT, spot, porch['rotation'], used, srts)}
-    maps[paths[1]] = byml.dumps(scenes[1])
-    next(scene for scene in report['scenes'][travel.ADULT] if scene['path'] == paths[1])['added'] += 1
     starts = byml.loads(shared[START_POSITIONS])
     registry = byml.loads(shared[hall.BANC_INFO])
     room = add(maps, tables, resource, raw, api, scene_path, banc_path, starts, registry, pot=place_pot)
@@ -190,7 +169,7 @@ def add_visit(lake, settings, pot_config, shared, resource, raw, scene_path, ban
         old = shared[path]
         shared[path] = byml.dumps(value)
         resource.need(path, resource.get(path) + max(len(shared[path]) - len(old), 0) + 8192)
-    report['organ_room_visit'] = dict(room, lake_pots=lake_pots, lakeside_anchor=porch['hash'])
+    report['organ_room_visit'] = room
 
 
 def add(maps, tables, resource, raw, api, scene_path, banc_path, starts, registry, *, pot):

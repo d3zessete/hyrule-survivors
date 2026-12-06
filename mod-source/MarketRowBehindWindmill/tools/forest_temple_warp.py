@@ -17,7 +17,6 @@ DEPART_EVENT = 'MarketRowWindmill_ForestPad'
 ARRIVE_EVENT = 'MarketRowWindmill_ForestPadArrive'
 MAIN_START = 'MarketRowWindmill_ForestPadArrival'
 CHILD_START = 'MarketRowWindmill_ForestEastCourtyardArrival'
-POISON_ROOM_START = 'HousingEncounter_PoisonRoom'
 POISON_ROOM = 17
 STOCK_MAIN_START = 'StartPos_SageOfForest_Step06'
 MAIN_ROOM = 2
