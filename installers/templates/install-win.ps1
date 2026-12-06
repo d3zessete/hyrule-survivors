@@ -110,10 +110,14 @@ try {
     if ($env:OS -ne 'Windows_NT') {
         throw 'Run install-win.ps1 on Windows.'
     }
-    $mods = Get-Item -LiteralPath (Split-Path -Parent $PSScriptRoot)
+    $installerRoot = $PSScriptRoot
+    if ((Split-Path -Leaf $installerRoot) -eq 'install-scripts') {
+        $installerRoot = Split-Path -Parent $installerRoot
+    }
+    $mods = Get-Item -LiteralPath (Split-Path -Parent $installerRoot)
     $romfs = Join-Path $mods.Parent.FullName 'romfs'
     if ($mods.Name -ne 'mods' -or !(Test-Path -LiteralPath $romfs -PathType Container)) {
-        throw 'Put HylianSurvivors-install inside mods. The game romfs folder must be next to mods.'
+        throw 'Put the entire installer folder inside mods. The game romfs folder must be next to mods.'
     }
     foreach ($file in @('Pack/ZsDic.pack.zs', 'RSDB/ActorInfo.Product.111.rstbl.byml.zs',
         'RSDB/GameActorInfo.Product.111.rstbl.byml.zs', 'GameData/GameDataList.Product.110.byml.zs',
@@ -128,7 +132,7 @@ try {
     }
     foreach ($file in @('install.py', 'requirements.txt', 'third-party/AINB/ainb/__init__.py')) {
         if (!(Test-Path -LiteralPath (Join-Path $PSScriptRoot $file) -PathType Leaf)) {
-            throw "The installer is incomplete. Extract the entire HylianSurvivors-install folder before running it."
+            throw 'The installer is incomplete. Extract the entire installer folder before running it.'
         }
     }
 

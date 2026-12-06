@@ -1,4 +1,4 @@
-"""Build an offline Hylian Survivors setup executable for x64 Windows."""
+"""Build an offline Hyrule Survivors setup executable for x64 Windows."""
 import argparse
 import os
 from pathlib import Path
@@ -41,9 +41,10 @@ def create_bundle(work):
 def compile_launcher(compiler, bundle, output):
     subprocess.run([
         compiler, '/nologo', '/target:winexe', '/platform:x64', '/optimize+', '/codepage:65001',
-        '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll',
-        '/reference:System.IO.Compression.FileSystem.dll',
-        f'/resource:{bundle},HylianSurvivors.zip', f'/out:{output}', SOURCE / 'Setup.cs',
+        '/reference:System.Core.dll', '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll',
+        '/reference:System.IO.Compression.FileSystem.dll', '/reference:System.Web.Extensions.dll',
+        f'/resource:{bundle},HylianSurvivors.zip', f'/out:{output}',
+        *(SOURCE / name for name in ('Setup.cs', 'SetupPlan.cs', 'SetupRunner.cs')),
     ], check=True)
 
 

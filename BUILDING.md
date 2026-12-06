@@ -1,25 +1,47 @@
 # Build an installer
 
-Run the matching command from this directory. The scripts fetch their build
-dependencies and write to `dist/` by default. Each accepts `--out`.
+Run the matching command from the repository root. The builders download their
+dependencies and write to `dist/` unless you pass `--out`.
 
 | Target | Requirements | Command | Output |
 | --- | --- | --- | --- |
-| Windows x64 | x64 Windows, Python 3.11 or newer, .NET Framework C# compiler | `py -3.11 installers/build_windows.py` | `HylianSurvivors-Setup.exe` |
-| Python installer | Python 3.11 or newer on the build machine | `python3 installers/build_python.py` | `HylianSurvivors-install.zip` |
+| Windows x64 executable | x64 Windows, Python 3.11 or newer, .NET Framework C# compiler | `py -3.11 installers/build_windows.py` | `HylianSurvivors-Setup.exe` |
+| Script installer ZIP | Python 3.11 or newer on the build machine | `python3 installers/build_python.py` | `HyruleSurvivors-install.zip` |
 | Linux x86-64 | x86-64 Linux, Python 3.12 or newer | `python3 installers/build_linux.py` | `HylianSurvivors-Setup-linux-x86_64.AppImage` |
 | macOS | Apple Silicon or Intel Mac, Python 3.13, Xcode command-line tools | `python3.13 installers/build_macos.py` | `HylianSurvivors-Setup.app` |
 
-The Python ZIP uses the user's installed Python and includes manual instructions
-and a Windows PowerShell bootstrapper. The other installers bundle their Python
-runtime. The macOS builder ad-hoc signs its .app without notarizing it.
+## Windows setup choices
 
-Building the installer does not require game files. Installing the mod requires
-the player's complete, unmodified `romfs` with Product.111 actor tables and the
-original `WarpEvent` and `Dm_SY_Ocarina` event flows. No stock ROMFS or generated
-mod overlay is included in this repository. All four installers write the same
-`mods/HylianSurvivors` folder.
+Extract the script ZIP and double-click **Install for Longshot.cmd**, or run
+the x64 EXE. Automatic Longshot 4 setup looks for a local Ocarina `.nup` and
+the portable `LongshotLauncher-data` folder, then installs into a selected
+profile. Manual Longshot 4 setup accepts a `.nup` or existing `romfs` and
+creates a `HyruleSurvivors` folder to add in the launcher. See the included
+README for placement instructions.
 
-`installers/` contains the platform entry points and shared installer templates.
-`mod-source/` contains the generators and configuration they package. The
-bundled format tools retain their original notices beside their source.
+Older tools and versions can use the EXE's **Older versions and tools**
+option or the ZIP's `install-scripts/install-win.ps1`. Both build from a
+local `romfs` and install as `HylianSurvivors` in the legacy `mods` folder.
+Allow about 5 minutes to build plus around 10 minutes and 25 GB of free
+space if a temporary RomFS must be extracted from a `.nup`.
+
+## Python and native installers
+
+The script ZIP uses the user's installed Python. To use its command-line
+installer directly, open `install-scripts/` with a Python 3.12 or 3.13 virtual
+environment and run:
+
+```sh
+python -m pip install -r requirements.txt
+python install.py --romfs "/path/to/romfs" --mods "/path/to/mods"
+```
+
+Add `--create-mods` if the destination `mods` folder does not exist. The EXE,
+AppImage and macOS app bundle Python. The macOS builder ad-hoc signs its
+app without notarizing it.
+
+Building an installer needs no game data. Each installer generates the mod
+locally from the user's own compatible game files. No ROM image, stock RomFS
+or generated mod overlay is included in this repository. The Python
+generators and configuration are in `mod-source/`. Bundled format tools
+retain their original notices.

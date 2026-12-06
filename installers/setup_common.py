@@ -68,6 +68,7 @@ def install_wheels(requirements, destination, *, abi, platforms):
 def stage_source(payload):
     for name in ('install.py', 'requirements.txt', 'build-assets.json'):
         shutil.copyfile(SOURCE / name, payload / name)
+    shutil.copytree(SOURCE / 'mod-info', payload / 'mod-info')
     for name, config in (('MarketRowBehindWindmill', 'row.json'), ('LakeHyliaHousing', 'housing.json')):
         source = MOD_SOURCE / name
         target = payload / 'mod-source' / name

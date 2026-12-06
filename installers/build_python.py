@@ -1,4 +1,4 @@
-"""Build the Hylian Survivors Python installer ZIP without bundling Python."""
+"""Build the Hyrule Survivors script installer ZIP without bundling Python."""
 
 import argparse
 from pathlib import Path
@@ -9,7 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 from setup_common import DIST, SOURCE, stage_ainb, stage_source
 
-PACKAGE = 'HylianSurvivors-install'
+PACKAGE = 'HyruleSurvivors-install'
 
 
 def build(output):
@@ -20,11 +20,14 @@ def build(output):
     with tempfile.TemporaryDirectory(prefix='.installer-build-', dir=output.parent) as temp:
         work = Path(temp)
         payload = work / PACKAGE
-        payload.mkdir()
-        stage_source(payload)
-        stage_ainb(payload, work)
-        for name in ('install-win.ps1', 'INSTALL.txt'):
-            shutil.copyfile(SOURCE / name, payload / name)
+        scripts = payload / 'install-scripts'
+        scripts.mkdir(parents=True)
+        stage_source(scripts)
+        stage_ainb(scripts, work)
+        for name in ('install-win.ps1', 'install-win-longshot.ps1', 'longshot-setup-ui.ps1'):
+            shutil.copyfile(SOURCE / name, scripts / name)
+        shutil.copyfile(SOURCE / 'Install for Longshot.cmd', payload / 'Install for Longshot.cmd')
+        shutil.copyfile(SOURCE / 'README-win.md', payload / 'README.md')
 
         archive = work / output.name
         with ZipFile(archive, 'w', compression=ZIP_DEFLATED) as zipped:
