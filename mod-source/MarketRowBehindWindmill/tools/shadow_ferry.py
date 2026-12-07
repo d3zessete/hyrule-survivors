@@ -8,6 +8,7 @@ import ferry_bubbles
 import ferry_witches
 import forest_temple_warp as forest
 import fortress_visit
+import outfit_state
 import pedestal_quest as quest
 
 BLOCK_LOGIC_DONOR = 'Logic/ShadowTemple_Level_Room_B3FB4F_J_Prefab_8554.logic.module.ainb'
@@ -23,7 +24,6 @@ SAIL_AREA = 'Area_ChildFerrySail'
 SAIL_REQUEST = 'EventRequestActor_ChildFerrySail'
 INTRO_AREA = 'Area_ChildFerryWitchesIntro'
 INTRO_REQUEST = 'EventRequestActor_ChildFerryWitchesIntro'
-ARRIVAL_AREA = 'Area_ChildFerryArrival'
 ARRIVAL_REQUEST = 'EventRequestActor_ChildFerryWitchesArrival'
 SHIP = 4994605815279638863
 STALFOS = (8417828195092526960, 3691361476015309359)
@@ -137,7 +137,6 @@ def place_witches(config, static, used, srts, raw, scene_path, api):
         return actor
 
     area_donor, = [r['Reference'] for r in group['References'] if r['Id'] == 'Area_fd09']
-    area = add(actors[area_donor], ARRIVAL_AREA, end, Scale=[3., 18., 6.])
     request = add(actors[DEPARTURE_EVENT], ARRIVAL_REQUEST, end,
                   Dynamic=dict(room, RequestEventName=ferry_witches.EVENT))
     del request['Links']
@@ -200,7 +199,7 @@ def place_witches(config, static, used, srts, raw, scene_path, api):
             wave['actors'].append({'hash': int(bubble['Hash']), 'name': name, 'actor': bubble['Gyaml'],
                                    'position': position, 'rotation': rotation, 'source_scene': source_scene,
                                    'source_hash': int(template['Hash']), 'shape': ferry_bubbles.SHAPE})
-    return dict(layout, actors=placed, bubble_waves=waves, adult_stalfos=list(STALFOS), ship=SHIP, area=int(area['Hash']),
+    return dict(layout, actors=placed, bubble_waves=waves, adult_stalfos=list(STALFOS), ship=SHIP,
                 request=int(request['Hash']), event=ferry_witches.EVENT, rail_start=start, rail_end=end,
                 intro_position=entry, intro_area=int(intro_area['Hash']), intro_request=int(opening['Hash']))
 
@@ -274,11 +273,11 @@ def compile_assets(romfs, destination):
     if bubble['Name'] != 'ActorLogicEnemyBubbleBase':
         raise ValueError('Unexpected native Bubble logic')
     waves = ferry_witches.compile_assets(romfs, destination, DEPARTURE_FLAG)
-    add_witch_lifecycle(graph, both, child, pulse, waves, bubble)
+    add_witch_lifecycle(graph, both, adult, child, pulse, waves, bubble)
     save(graph, SHIP_LOGIC)
 
 
-def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
+def add_witch_lifecycle(graph, both, adult, child, pulse, waves, bubble):
     nodes = graph['Nodes']
     bind, add, gate = fortress_visit.bind_bool, fortress_visit.add_node, fortress_visit.bool_gate
     def sensor_area(name):
@@ -300,11 +299,10 @@ def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
         edge['Plugs']['Generic'][0]['Node Index'] = sources[0][0]
         return edge['Node Index'], 1
 
-    def event_request(name, trigger):
+    def event_request(name, enabled):
         request = add(graph, nodes[0])
         request['Properties']['String'][0]['Default Value'] = name
-        bind(request, 'Logic_Create', child)
-        bind(request, 'EventRequestTrigger', trigger)
+        bind(request, 'Logic_Create', enabled)
         request['Parameters']['Outputs']['Bool'][4]['Is Output'] = True  # EventFinish
         return request
 
@@ -324,12 +322,13 @@ def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
         module['Instance Count'] += 1
         return hold['Node Index'], 1
 
-    dock = gate(graph, both, sensor_area(ARRIVAL_AREA), child)
-    arrived = gate(graph, both, dock, (12, 1))  # Rail motion reports IsStop.
     native_reset = (31, 1)  # Stock fall/abyss reset also drives the ship's respawn latch.
     voyage_reset = gate(graph, nodes[31], (38, 1), native_reset)
-    reached_landing = latch(gate(graph, both, arrived, (11, 0)), voyage_reset)
-    request = event_request(ARRIVAL_REQUEST, rising(reached_landing))
+    moving = gate(graph, both, (11, 0), child)
+    underway = gate(graph, both, moving, (31, 0))
+    # Use the ferry's native end-of-rail signal, rather than a second dock
+    # sensor that may not see the stopped hull before the stock sink begins.
+    reached_landing = latch(gate(graph, both, underway, (12, 1)), voyage_reset)
 
     def game_data(template, name):
         node = add(graph, template)
@@ -337,13 +336,16 @@ def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
         slot['Default Value'] = name
         return node
 
+    def inverse(source):
+        node = add(graph, nodes[74])  # Native single-input AND with its False output connected.
+        bind(node, 'BoolMulti', source)
+        return node['Node Index'], 0
+
     intro = game_data(nodes[11], ferry_witches.INTRO_FLAG)
     set_intro = game_data(nodes[5], ferry_witches.INTRO_FLAG)
     fall_reset = gate(graph, both, native_reset, child)
     for name in (ferry_witches.INTRO_FLAG, ferry_witches.LEAVE_FLAG):
         bind(game_data(nodes[41], name), 'IsDrive', fall_reset)
-    moving = gate(graph, both, (11, 0), child)
-    underway = gate(graph, both, moving, (31, 0))
     bind(set_intro, 'IsDrive', gate(graph, both, sensor_area(INTRO_AREA), underway))
     during_intro = gate(graph, both, (intro['Node Index'], 0), underway)
     in_combat = gate(graph, both, underway, (reached_landing[0], 0))
@@ -351,21 +353,18 @@ def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
 
     leaving = game_data(nodes[11], ferry_witches.LEAVE_FLAG)
     set_leaving = game_data(nodes[5], ferry_witches.LEAVE_FLAG)
-    bind(set_leaving, 'IsDrive', (request['Node Index'], 4))
-    # Stop the waves at impact and let the farewell finish before sinking.
-    child_sink = gate(graph, both, reached_landing, (leaving['Node Index'], 0))
-    sink = gate(graph, nodes[31], (19, 1), child_sink)
-    bind(nodes[12], 'IsSinking', sink)
-    bind(nodes[41], 'IsDrive', sink)
+    bind(set_leaving, 'IsDrive', reached_landing)
     leave_delay = timer((leaving['Node Index'], 0), ferry_witches.LEAVE_FRAMES)
+    removal_started = latch(leave_delay, voyage_reset)
     respawn = rising(during_intro)
     abort = gate(graph, both, (23, 0), (reached_landing[0], 0))
-    remove = gate(graph, nodes[31], leave_delay, gate(graph, nodes[31], abort, fall_reset))
+    remove = gate(graph, nodes[31], removal_started, gate(graph, nodes[31], abort, fall_reset))
+    keep_witches = gate(graph, both, during_intro, (removal_started[0], 0))
     visible = []
     for _, actor, *_ in ferry_witches.WITCHES:
         witch = add(graph, nodes[13])
         witch['Properties']['String'][0]['Default Value'] = actor
-        bind(witch, 'Logic_Create', during_intro)
+        bind(witch, 'Logic_Create', keep_witches)
         bind(witch, 'Logic_Delete', remove)
         bind(witch, 'RespawnTrigger', respawn)
         witch['Parameters']['Outputs']['Bool'][1]['Is Output'] = True  # Logic_Alive
@@ -373,4 +372,30 @@ def add_witch_lifecycle(graph, both, child, pulse, waves, bubble):
     revealed = timer(gate(graph, both, gate(graph, both, *visible), during_intro), ferry_witches.REVEAL_FRAMES)
     # A temporary change in actor visibility must not request the welcome again.
     welcomed = latch(revealed, voyage_reset)
-    event_request(INTRO_REQUEST, rising(welcomed))
+    welcome = event_request(INTRO_REQUEST, child)
+    bind(welcome, 'EventRequestTrigger', rising(welcomed))
+
+    # A real crossing must have shown a witch. Wait for the exit animation
+    # and both actor bindings to go away, even if they disappear on different ticks.
+    either_witch = gate(graph, nodes[31], *visible)
+    saw_witches = latch(either_witch, voyage_reset)
+    witches_gone = gate(graph, both, removal_started, (either_witch[0], 0))
+    ready = gate(graph, both, reached_landing, witches_gone)
+    alternate = game_data(nodes[11], outfit_state.ACTIVE)
+    child_link = gate(graph, both, child, inverse((alternate['Node Index'], 0)))
+    tell_link = gate(graph, both, child_link, saw_witches)
+    farewell = event_request(ARRIVAL_REQUEST, child_link)
+    said_farewell = latch((farewell['Node Index'], 4), voyage_reset)
+    pending = gate(graph, both, tell_link, (said_farewell[0], 0))
+    # Keep the request live until acknowledged instead of losing a single
+    # pulse when another action still owns the event manager.
+    bind(farewell, 'EventRequestTrigger', gate(graph, both, ready, pending))
+
+    # The stock end-of-rail latch can also go high in childhood. Keep it
+    # adult-only so it cannot clear Departure underneath the farewell.
+    may_sink = gate(graph, nodes[31], (tell_link[0], 0), said_farewell)
+    child_sink = gate(graph, both, ready, may_sink)
+    stock_sink = gate(graph, both, (19, 1), adult)
+    sink = gate(graph, nodes[31], stock_sink, child_sink)
+    bind(nodes[12], 'IsSinking', sink)
+    bind(nodes[41], 'IsDrive', sink)

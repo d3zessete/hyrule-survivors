@@ -900,15 +900,17 @@ def add(village, lake, shared, resource, raw, scene_path, banc_path, api, *, blu
         ferry_witches.SPEECH: ferry_witches.PAGES, ferry_witches.INTRO: ferry_witches.INTRO_PAGES}
     event_donors = event_donors | {
         ferry_witches.EVENT: ferry_witches.EVENT_DONOR, ferry_witches.INTRO_EVENT: ferry_witches.INTRO_EVENT_DONOR}
-    outfit_arrivals = mansion_garden.zelda.outfit_state.ARRIVALS
-    event_donors.update(dict.fromkeys(map(talk.event_name, outfit_arrivals), 'FaroreWindArrive'))
+    outfits = mansion_garden.zelda.outfit_state
+    outfit_arrivals = outfits.ARRIVALS
+    arrivals = (*outfit_arrivals, *outfits.SONG_ARRIVALS)
+    event_donors.update(dict.fromkeys(map(talk.event_name, arrivals), 'FaroreWindArrive'))
     for actor in (fairy_waystone.STONE, *outfit_arrivals):
         path = talk.flow_path(actor)
         files[path] = (talk.ASSETS / Path(path).name).read_bytes()
         resource.need(path, len(files[path]) + 65536)
     files.update(add_events(l_maps, resource, api, speaker_pages, event_donors,
                             additional_flows=(fortress_visit.CHILD_CAPTAIN,
-                                              *outfit_arrivals, *light_temple.FLOWS,
+                                              *arrivals, *light_temple.FLOWS,
                                               *community_hall.FLOWS, *mansion_garden.FLOWS,
                                               *organ_room_explore.FLOWS)))
     lake['report']['carpenter_prototype']['dialogue'] = prototype.ADULT_CAMP_PAGES['lake']

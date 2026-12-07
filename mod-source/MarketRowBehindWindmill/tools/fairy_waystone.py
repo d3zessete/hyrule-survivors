@@ -1,5 +1,5 @@
 """Add the Lake Hylia fairy-message and time-travel waystone."""
-from math import pi, radians
+from math import atan2, hypot, radians
 from pathlib import Path
 
 import character_talk as talk
@@ -305,20 +305,30 @@ def add_starts(lake, config, files, starts_path, raw, scene_path, api):
 
     maps, report = lake['maps'], lake['report']
     stone = report['fairy_waystone']
-    position = api.local_offset(stone['position'], stone['rotation'], config['arrival_offset'])
-    facing = [0., radians(config['yaw_degrees']) + pi, 0.]
+    crossing = config['arrival_sign']
     starts = api.byml.loads(files[starts_path])
     for variant, site in stone['placements'].items():
         static_path, dynamic_path = (scene_path(variant, layer) for layer in ('Static', 'Dynamic'))
         static, dynamic = (api.byml.loads(maps[path] if path in maps else raw(path))
                            for path in (static_path, dynamic_path))
+        sign, = [a for a in static['Actors'] if a['Gyaml'] == crossing['actor'] and a.get('Name') == crossing['name']]
+        # Use the stock sign's ground height and horizontal facing. The sign
+        # has a full Euler rotation, so keep the arriving player upright.
+        dx, _, dz = api.local_offset([0., 0., 0.], sign['Rotate'], [0., 0., 1.])
+        distance = crossing['stand_off_m'] / hypot(dx, dz)
+        x, y, z = sign['Translate']
+        position = [x + dx * distance, y + crossing['ground_clearance_m'], z + dz * distance]
+        # Both routes use the same upright start facing away from the sign.
+        away = [0., atan2(dx, dz), 0.]
         start_id = place_start(starts[variant], travel.START, f'{variant}/{travel.START}',
-                               static, dynamic, position, facing, api)
+                               static, dynamic, position, away, api)
+        site['arrival'] = dict(starts[variant][travel.START], hash=start_id)
         maps[dynamic_path] = api.byml.dumps(dynamic)
         for entry in report['scenes'].get(variant, ()):
             if entry['path'] == dynamic_path:
                 entry['added'] += 1
-        site['arrival'] = dict(starts[variant][travel.START], hash=start_id)
+        site['arrival_sign'] = dict(source_scene=static_path, source_hash=int(sign['Hash']),
+                                    actor=sign['Gyaml'], name=sign['Name'], position=sign['Translate'])
     files[starts_path] = api.byml.dumps(starts)
 
 

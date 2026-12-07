@@ -43,7 +43,6 @@ WAIT = state.WAIT
 CHILD_HEAD = state.CHILD_HEAD
 STANDING_LINK_PATH = f'Model/{zelda.LINK_MODEL}.{zelda.LINK_MODEL}.bfres.zs'
 EMPTY_TORSO_PACK = f'Pack/Actor/{state.CHILD_TORSO}.pack.zs'
-HANDOFF_FADE = {'Color': 0, 'IsWaitEnd': True, 'IsNoPlayAnime': True, 'Length': 0}
 OUTFITS = state.OUTFITS
 DIALOGUE = {
     'en': ('Should I explore for a while?', 'Yes, please.', "I'm fine."),
@@ -93,7 +92,7 @@ def wear(event, name, armor, *, active, before=None):
 
     incoming, outgoing = (zelda.LINK, zelda.SHEIK) if active else (zelda.SHEIK, zelda.LINK)
     bind_nearest(event, incoming)
-    show = event.action(f'{name}RevealHandoff', 'UISystemActor', 'EventEventFadeIn', HANDOFF_FADE.copy())
+    show = event.action(f'{name}RevealHandoff', 'UISystemActor', 'EventEventFadeIn', state.OUTFIT_FADE.copy())
     refresh = event.action(f'{name}ReframePlayer', 'EventCamera',
                            'EventTriggerSendReserveCameraResetMessageToPlayerCamera',
                            {'CameraResetPolicy': 1, 'CameraResetInterpolateCountScale': 0.},
@@ -124,7 +123,7 @@ def wear(event, name, armor, *, active, before=None):
     if before is not None:
         action = state.remember(event, name, before, action)
     begin = state.write_flag(event, f'{name}BeginSwap', state.SWAPPING, True, action)
-    return event.action(f'{name}CoverHandoff', 'UISystemActor', 'EventEventFadeOut', HANDOFF_FADE.copy(), begin)
+    return event.action(f'{name}CoverHandoff', 'UISystemActor', 'EventEventFadeOut', state.OUTFIT_FADE.copy(), begin)
 
 
 def configure_link(chart):

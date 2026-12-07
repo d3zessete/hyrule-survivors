@@ -1150,11 +1150,13 @@
       "intensity": 2.0,
       "radius": 0.6
     },
-    "arrival_offset": [-0.13, 0.15, 2.2],
+    "arrival_sign": {
+      "actor": "Obj_SignBoard_A_01",
+      "name": "LakeHylia_04",
+      "stand_off_m": 3.5,
+      "ground_clearance_m": 0.25
+    },
     "epona": {
-      "right_offset_m": 3.0,
-      "adult_right_offset_m": 5.0,
-      "turn_degrees": 135.0,
       "ranch_pony_hash": 5507208887077695592,
       "waystone_tektite_hashes": [14450946057863118756, 6759147724194592675]
     }
