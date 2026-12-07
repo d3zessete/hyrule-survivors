@@ -17,6 +17,7 @@ import kakariko_zelda as zelda
 import outfit_state as state
 import pond_prize
 import pond_round
+import pt_br
 import sheik_blade
 import sheik_outfit_model
 import sheik_dagger_recovery
@@ -396,6 +397,8 @@ def add(package, stock, model=None):
         if msg_path not in files:
             raise ValueError(f'Expected the postgame Sheik dialogue in {rel}')
         files[msg_path] = dialogue.make_message_table(cards(locale))
+        if locale == 'pt':
+            pt_br.apply(files, {msg_path})
         output[rel] = api.zsmod.sarc_pack(files, like=original)
         resources.need(msg_path, len(files[msg_path]) + 8192)
         resources.need(rel, resources.get(rel) + max(len(output[rel]) - len(original), 0) + 8192)

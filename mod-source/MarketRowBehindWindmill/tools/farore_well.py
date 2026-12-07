@@ -20,6 +20,7 @@ import fortress_visit
 import kakariko_gate_greeting
 import light_temple_upgrades as nayru
 import pedestal_quest as quest
+import pt_br
 import shadow_ferry
 
 FLOW = 'Event/EventFlow/WarpEvent.bfevfl.zs'
@@ -316,6 +317,8 @@ def add_text(maps, resource, api, speaker_pages, lake_speakers):
                  pond_tower.HOST + '_Name': pond_tower.host_name(language),
                  mansion_garden.zelda.LINK + '_Name': mansion_garden.zelda.LINK_NAME.get(language, 'Link')}
         files[localized.NPC_NAMES] = dialogue.append_message_labels(files[localized.NPC_NAMES], names)
+        if language == 'pt':
+            pt_br.apply(files)
         for name, size in before.items():
             delta[name] = max(delta[name], len(files[name]) - size)
         result[path] = api.zsmod.sarc_pack(files, like=original)

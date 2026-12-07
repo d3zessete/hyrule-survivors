@@ -1,0 +1,3624 @@
+{
+  "ActorMsg/Npc.msbt": {
+    "Enemy_MiddleBoss_Poe_Meg_Name": {
+      "en": "Meg",
+      "pt": "Meg"
+    },
+    "Enemy_Poe_Joelle_Name": {
+      "en": "Jo",
+      "pt": "Jo"
+    },
+    "LakeHyliaHousing_DaruniaJr_Name": {
+      "en": "Link",
+      "pt": "Link"
+    },
+    "LakeHyliaHousing_PlayAreaHost_Name": {
+      "en": "Hammer Hall Host",
+      "pt": "Anfitriã do Salão do Martelo"
+    },
+    "LakeHyliaHousing_SilverTowerKokiri_Name": {
+      "en": "Silver Tower Keeper",
+      "pt": "Guardião da Torre de Prata"
+    },
+    "MarketRowWindmill_PostgameLink_Name": {
+      "en": "Link",
+      "pt": "Link"
+    }
+  },
+  "ActorMsg/PouchContent.msbt": {
+    "LakeHyliaHousing_BlueprintRewardC_Caption": {
+      "en": "Blueprint C shows plans for\nMorning Light Housing.",
+      "pt": "O projeto C traz o desenho das\nCasas da Aurora."
+    },
+    "LakeHyliaHousing_BlueprintRewardC_GetCaption": {
+      "en": "Blueprint C shows plans for\nMorning Light Housing.",
+      "pt": "O projeto C traz o desenho das\nCasas da Aurora."
+    },
+    "LakeHyliaHousing_BlueprintRewardC_GetMessage": {
+      "en": "You found blueprint C!",
+      "pt": "Você achou o projeto C!"
+    },
+    "LakeHyliaHousing_BlueprintRewardC_Name": {
+      "en": "Blueprint C",
+      "pt": "Projeto C"
+    },
+    "LakeHyliaHousing_BlueprintRewardD_Caption": {
+      "en": "Blueprint D shows plans for\nEvening Light Housing.",
+      "pt": "O projeto D traz o desenho das\nCasas do Poente."
+    },
+    "LakeHyliaHousing_BlueprintRewardD_GetCaption": {
+      "en": "Blueprint D shows plans for\nEvening Light Housing.",
+      "pt": "O projeto D traz o desenho das\nCasas do Poente."
+    },
+    "LakeHyliaHousing_BlueprintRewardD_GetMessage": {
+      "en": "You found blueprint D!",
+      "pt": "Você achou o projeto D!"
+    },
+    "LakeHyliaHousing_BlueprintRewardD_Name": {
+      "en": "Blueprint D",
+      "pt": "Projeto D"
+    },
+    "LightTemple_ChangeAgeReward_Caption": {
+      "en": "Change between child and adult Link\nin the Temple of Light.\nChanging age uses no magic.",
+      "pt": "Troque entre o Link criança e o adulto\nno Templo da Luz.\nMudar de idade não gasta magia."
+    },
+    "LightTemple_ChangeAgeReward_GetCaption": {
+      "en": "Change between child and adult Link\nin the Temple of Light.\nChanging age uses no magic.",
+      "pt": "Troque entre o Link criança e o adulto\nno Templo da Luz.\nMudar de idade não gasta magia."
+    },
+    "LightTemple_ChangeAgeReward_GetMessage": {
+      "en": "<c3>Change Age</c> added to Nayru's Love!",
+      "pt": "<c3>Mudar de idade</c> adicionado ao Amor de Nayru!"
+    },
+    "LightTemple_ChangeAgeReward_Name": {
+      "en": "Change Age",
+      "pt": "Mudar de idade"
+    },
+    "LightTemple_SagesHelpReward_Caption": {
+      "en": "Summon the sage of this floor to\nhold a switch or block a beam.\nCast again to move the sage.",
+      "pt": "Invoque o sábio deste andar pra segurar\num interruptor ou bloquear um raio.\nConjure de novo pra mover o sábio."
+    },
+    "LightTemple_SagesHelpReward_GetCaption": {
+      "en": "Summon the sage of this floor to\nhold a switch or block a beam.\nCast again to move the sage.",
+      "pt": "Invoque o sábio deste andar pra segurar\num interruptor ou bloquear um raio.\nConjure de novo pra mover o sábio."
+    },
+    "LightTemple_SagesHelpReward_GetMessage": {
+      "en": "<c3>Sage's Help</c> added to Nayru's Love!",
+      "pt": "<c3>Ajuda do Sábio</c> adicionada ao Amor de Nayru!"
+    },
+    "LightTemple_SagesHelpReward_Name": {
+      "en": "Sage's Help",
+      "pt": "Ajuda do Sábio"
+    },
+    "MarketRowWindmill_BlueprintRewardB_Caption": {
+      "en": "Blueprint B shows plans for the Kakariko\nhouses.",
+      "pt": "O projeto B traz o desenho das casas\nde Kakariko."
+    },
+    "MarketRowWindmill_BlueprintRewardB_GetCaption": {
+      "en": "Blueprint B shows plans for the Kakariko\nhouses.",
+      "pt": "O projeto B traz o desenho das casas\nde Kakariko."
+    },
+    "MarketRowWindmill_BlueprintRewardB_GetMessage": {
+      "en": "You found blueprint B!",
+      "pt": "Você achou o projeto B!"
+    },
+    "MarketRowWindmill_BlueprintRewardB_Name": {
+      "en": "Blueprint B",
+      "pt": "Projeto B"
+    },
+    "MarketRowWindmill_BlueprintReward_Caption": {
+      "en": "Blueprint A shows plans for the Kakariko lift\nand walkways.",
+      "pt": "O projeto A traz o desenho do elevador e\ndas passarelas de Kakariko."
+    },
+    "MarketRowWindmill_BlueprintReward_GetCaption": {
+      "en": "Blueprint A shows plans for the Kakariko lift\nand walkways.",
+      "pt": "O projeto A traz o desenho do elevador e\ndas passarelas de Kakariko."
+    },
+    "MarketRowWindmill_BlueprintReward_GetMessage": {
+      "en": "You found a blueprint!",
+      "pt": "Você achou um projeto!"
+    },
+    "MarketRowWindmill_BlueprintReward_Name": {
+      "en": "Blueprint A",
+      "pt": "Projeto A"
+    },
+    "MarketRowWindmill_DrainBlueprint_Caption": {
+      "en": "Plans for repairing Kakariko's drain.",
+      "pt": "Projeto pra consertar o escoamento de Kakariko."
+    },
+    "MarketRowWindmill_DrainBlueprint_GetCaption": {
+      "en": "Show this to the carpenter in Kakariko.",
+      "pt": "Mostre isto ao carpinteiro de Kakariko."
+    },
+    "MarketRowWindmill_DrainBlueprint_GetMessage": {
+      "en": "You found Blueprint E!",
+      "pt": "Você achou o projeto E!"
+    },
+    "MarketRowWindmill_DrainBlueprint_Name": {
+      "en": "Blueprint E",
+      "pt": "Projeto E"
+    },
+    "MarketRowWindmill_FaroreDekuReward_Caption": {
+      "en": "Farore's Wind can now take you to Inside the\nDeku Tree.",
+      "pt": "O Vento de Farore agora pode te levar ao\nInterior da Árvore Deko."
+    },
+    "MarketRowWindmill_FaroreDekuReward_GetCaption": {
+      "en": "Inside the Deku Tree",
+      "pt": "Interior da Árvore Deko"
+    },
+    "MarketRowWindmill_FaroreDekuReward_GetMessage": {
+      "en": "<c3>New Waypoint</c> added to Farore's Wind!",
+      "pt": "<c3>Novo destino</c> adicionado ao Vento de Farore!"
+    },
+    "MarketRowWindmill_FaroreDekuReward_Name": {
+      "en": "New Waypoint",
+      "pt": "Novo destino"
+    },
+    "MarketRowWindmill_FaroreFireReward_Caption": {
+      "en": "Farore's Wind can now take you to Fire Temple.",
+      "pt": "O Vento de Farore agora pode te levar ao\nTemplo do Fogo."
+    },
+    "MarketRowWindmill_FaroreFireReward_GetCaption": {
+      "en": "Fire Temple",
+      "pt": "Templo do Fogo"
+    },
+    "MarketRowWindmill_FaroreFireReward_GetMessage": {
+      "en": "<c3>New Waypoint</c> added to Farore's Wind!",
+      "pt": "<c3>Novo destino</c> adicionado ao Vento de Farore!"
+    },
+    "MarketRowWindmill_FaroreFireReward_Name": {
+      "en": "New Waypoint",
+      "pt": "Novo destino"
+    },
+    "MarketRowWindmill_FaroreShadowReward_Caption": {
+      "en": "Farore's Wind can now take you to Shadow\nTemple.",
+      "pt": "O Vento de Farore agora pode te levar ao\nTemplo das Sombras."
+    },
+    "MarketRowWindmill_FaroreShadowReward_GetCaption": {
+      "en": "Shadow Temple",
+      "pt": "Templo das Sombras"
+    },
+    "MarketRowWindmill_FaroreShadowReward_GetMessage": {
+      "en": "<c3>New Waypoint</c> added to Farore's Wind!",
+      "pt": "<c3>Novo destino</c> adicionado ao Vento de Farore!"
+    },
+    "MarketRowWindmill_FaroreShadowReward_Name": {
+      "en": "New Waypoint",
+      "pt": "Novo destino"
+    },
+    "MarketRowWindmill_FaroreSpiritReward_Caption": {
+      "en": "Farore's Wind can now take you to Spirit\nTemple.",
+      "pt": "O Vento de Farore agora pode te levar ao\nTemplo do Espírito."
+    },
+    "MarketRowWindmill_FaroreSpiritReward_GetCaption": {
+      "en": "Spirit Temple",
+      "pt": "Templo do Espírito"
+    },
+    "MarketRowWindmill_FaroreSpiritReward_GetMessage": {
+      "en": "<c3>New Waypoint</c> added to Farore's Wind!",
+      "pt": "<c3>Novo destino</c> adicionado ao Vento de Farore!"
+    },
+    "MarketRowWindmill_FaroreSpiritReward_Name": {
+      "en": "New Waypoint",
+      "pt": "Novo destino"
+    },
+    "MarketRowWindmill_FaroreWellReward_Caption": {
+      "en": "Farore's Wind can now take you to Bottom of\nthe Well.",
+      "pt": "O Vento de Farore agora pode te levar ao\nFundo do poço."
+    },
+    "MarketRowWindmill_FaroreWellReward_GetCaption": {
+      "en": "Bottom of the Well",
+      "pt": "Fundo do poço"
+    },
+    "MarketRowWindmill_FaroreWellReward_GetMessage": {
+      "en": "<c3>New Waypoint</c> added to Farore's Wind!",
+      "pt": "<c3>Novo destino</c> adicionado ao Vento de Farore!"
+    },
+    "MarketRowWindmill_FaroreWellReward_Name": {
+      "en": "New Waypoint",
+      "pt": "Novo destino"
+    }
+  },
+  "ChallengeMsg/Info_LakeHyliaHousing_CarpenterMission.msbt": {
+    "Complete": {
+      "en": "Morning Light and Evening Light Housing are both ready\nfor people to move in.",
+      "pt": "As Casas da Aurora e as Casas do Poente estão\nprontas pra receber moradores."
+    },
+    "Name": {
+      "en": "Hylian Lakeside Homes",
+      "pt": "Casas Hylianas do Lago"
+    },
+    "Step01": {
+      "en": "<c0>Jiro</c>, the carpenter at Lake Hylia, shared the\nsecret of the lake’s travel point. Use it to find\n<c0>two upgrades</c> in the Gerudo lands.\nUpgrades found: 0/2",
+      "pt": "<c0>Dirô</c>, o carpinteiro do Lago Hylia, contou o\nsegredo do ponto de viagem do lago. Com ele, ache\n<c0>dois tesouros</c> nas terras gerudo.\nTesouros encontrados: 0/2"
+    },
+    "Step01_NextAction": {
+      "en": "Find <c0>two upgrades</c> in the Gerudo lands.",
+      "pt": "Ache <c0>dois tesouros</c> nas terras gerudo."
+    },
+    "Step02": {
+      "en": "<c0>Jiro</c>, the carpenter at Lake Hylia, shared the\nsecret of the lake’s travel point. Use it to find\n<c0>two upgrades</c> in the Gerudo lands.\nUpgrades found: 1/2",
+      "pt": "<c0>Dirô</c>, o carpinteiro do Lago Hylia, contou o\nsegredo do ponto de viagem do lago. Com ele, ache\n<c0>dois tesouros</c> nas terras gerudo.\nTesouros encontrados: 1/2"
+    },
+    "Step02_NextAction": {
+      "en": "Find <c0>two upgrades</c> in the Gerudo lands.",
+      "pt": "Ache <c0>dois tesouros</c> nas terras gerudo."
+    },
+    "Step03": {
+      "en": "Search your new Farore’s Wind waypoints for\n<c0>two blueprints</c>. Take them to <c0>Jiro</c>, the carpenter\nat Lake Hylia.\nFinished builds: 0/2",
+      "pt": "Procure <c0>dois projetos</c> nos novos destinos do\nVento de Farore e entregue pro <c0>Dirô</c>, o\ncarpinteiro do Lago Hylia.\nConstruções prontas: 0/2"
+    },
+    "Step03_NextAction": {
+      "en": "Bring back <c0>two blueprints</c>.",
+      "pt": "Traga <c0>dois projetos</c> de volta."
+    },
+    "Step04": {
+      "en": "Search your new Farore’s Wind waypoints for\n<c0>two blueprints</c>. Take them to <c0>Jiro</c>, the carpenter\nat Lake Hylia.\nFinished builds: 1/2",
+      "pt": "Procure <c0>dois projetos</c> nos novos destinos do\nVento de Farore e entregue pro <c0>Dirô</c>, o\ncarpinteiro do Lago Hylia.\nConstruções prontas: 1/2"
+    },
+    "Step04_NextAction": {
+      "en": "Bring back <c0>two blueprints</c>.",
+      "pt": "Traga <c0>dois projetos</c> de volta."
+    }
+  },
+  "ChallengeMsg/Info_MarketRowWindmill_CarpenterMission.msbt": {
+    "Complete": {
+      "en": "The Hillside Homes and walkways are finished.\nWater flows through Kakariko again.",
+      "pt": "As casas da colina e as passarelas ficaram prontas.\nA água voltou a correr por Kakariko."
+    },
+    "Name": {
+      "en": "Hylian Hillside Homes",
+      "pt": "Casas Hylianas da Colina"
+    },
+    "Step01": {
+      "en": "<c0>Saburo</c>, the carpenter in Kakariko, shared the\nsecret of the village square’s travel point. Use it\nto find <c0>two upgrades</c> deep in the forest.\nUpgrades found: 0/2",
+      "pt": "<c0>Saburô</c>, o carpinteiro de Kakariko, contou o\nsegredo do ponto de viagem da praça da vila. Com\nele, ache <c0>dois tesouros</c> no fundo da floresta.\nTesouros encontrados: 0/2"
+    },
+    "Step01_NextAction": {
+      "en": "Find <c0>two upgrades</c> deep in the forest.",
+      "pt": "Ache <c0>dois tesouros</c> no fundo da floresta."
+    },
+    "Step02": {
+      "en": "<c0>Saburo</c>, the carpenter in Kakariko, shared the\nsecret of the village square’s travel point. Use it\nto find <c0>two upgrades</c> deep in the forest.\nUpgrades found: 1/2",
+      "pt": "<c0>Saburô</c>, o carpinteiro de Kakariko, contou o\nsegredo do ponto de viagem da praça da vila. Com\nele, ache <c0>dois tesouros</c> no fundo da floresta.\nTesouros encontrados: 1/2"
+    },
+    "Step02_NextAction": {
+      "en": "Find <c0>two upgrades</c> deep in the forest.",
+      "pt": "Ache <c0>dois tesouros</c> no fundo da floresta."
+    },
+    "Step03": {
+      "en": "Follow your new Farore’s Wind waypoints, then\nbring <c0>two blueprints</c> to <c0>Saburo</c>, the carpenter\nin Kakariko.\nFinished builds: 0/2",
+      "pt": "Siga seus novos destinos do Vento de Farore e\ntraga <c0>dois projetos</c> pro <c0>Saburô</c>, o carpinteiro\nde Kakariko.\nConstruções prontas: 0/2"
+    },
+    "Step03_NextAction": {
+      "en": "Hand in <c0>two blueprints</c>.",
+      "pt": "Entregue <c0>dois projetos</c>."
+    },
+    "Step04": {
+      "en": "Follow your new Farore’s Wind waypoints, then\nbring <c0>two blueprints</c> to <c0>Saburo</c>, the carpenter\nin Kakariko.\nFinished builds: 1/2",
+      "pt": "Siga seus novos destinos do Vento de Farore e\ntraga <c0>dois projetos</c> pro <c0>Saburô</c>, o carpinteiro\nde Kakariko.\nConstruções prontas: 1/2"
+    },
+    "Step04_NextAction": {
+      "en": "Hand in <c0>two blueprints</c>.",
+      "pt": "Entregue <c0>dois projetos</c>."
+    },
+    "Step05": {
+      "en": "<c0>Saburo</c>, the carpenter in Kakariko, can help you\ndiscover and build the <c0>final blueprint</c>.",
+      "pt": "<c0>Saburô</c>, o carpinteiro de Kakariko, pode te\najudar a descobrir e construir o <c0>último projeto</c>."
+    },
+    "Step05_NextAction": {
+      "en": "Find the <c0>final blueprint</c>.",
+      "pt": "Ache o <c0>último projeto</c>."
+    }
+  },
+  "EventFlowMsg/HousingEncounter_ArcheryHost.msbt": {
+    "Talk_01": {
+      "en": "Just look at him roll. What a\nbeautiful, raw, majestic creature.",
+      "pt": "Olha só ele rolando. Que criatura\nlinda, bruta e majestosa."
+    },
+    "Talk_02": {
+      "en": "We train all day to hit a target.\nHe comes through once and takes\nthe whole range with him.",
+      "pt": "A gente treina o dia todo pra acertar um alvo.\nEle passa uma vez e leva o campo\ntodo junto."
+    },
+    "Talk_03": {
+      "en": "So you stalled him. What do you\nwant from me, a medal?",
+      "pt": "Então você segurou ele. Quer o quê,\numa medalha?"
+    },
+    "Talk_04": {
+      "en": "Get out of my sight, little hero.\nAnd if my eyes are watering,\nit’s the dust. Keep walking.",
+      "pt": "Some da minha frente, heroizinho.\nE se meus olhos estiverem molhados,\né a poeira. Segue andando."
+    },
+    "Talk_05": {
+      "en": "He does this, you know.\nWhen he's had enough, he just\npretends to be a statue.",
+      "pt": "Ele faz isso, sabe?\nQuando enjoa, ele só\nfinge que é uma estátua."
+    }
+  },
+  "EventFlowMsg/HousingEncounter_FerryWitchesArrival.msbt": {
+    "Talk_01": {
+      "en": "This is not fun anymore, Koume.\nAs cozy as it is here, we have\nduties elsewhere.",
+      "pt": "Isso já perdeu a graça, Koume.\nPor mais aconchegante que seja aqui,\ntemos deveres em outro lugar."
+    },
+    "Talk_02": {
+      "en": "And you, child, remember our\nnames, so we can visit you in\nyour nightmares! Hohohohoho!",
+      "pt": "E você, criança, grave os nossos\nnomes, pra gente te visitar nos seus\npesadelos! Hohohohoho!"
+    }
+  },
+  "EventFlowMsg/HousingEncounter_FerryWitchesIntro.msbt": {
+    "Talk_01": {
+      "en": "Look at that, Kotake! You wanted to collect\nbones and despair in this place, but instead\nwe found something even nicer.",
+      "pt": "Olha só, Kotake! Você queria juntar\nossos e desespero neste lugar, mas\nachamos algo ainda melhor."
+    },
+    "Talk_02": {
+      "en": "Something tender.",
+      "pt": "Algo tenro."
+    },
+    "Talk_03": {
+      "en": "Fresh meat. Hehehehehe!",
+      "pt": "Carne fresca. Hehehehehe!"
+    }
+  },
+  "EventFlowMsg/HousingEncounter_JoelleDefeat.msbt": {
+    "Talk_01": {
+      "en": "Why do they call it the Spirit\nTemple if you get attacked here\ninstead of worshipped?",
+      "pt": "Por que chamam de Templo do Espírito um lugar\nonde a gente é atacada em vez de adorada?"
+    },
+    "Talk_02": {
+      "en": "And this dry air is so bad for\nmy plasma. I've had enough.",
+      "pt": "E esse ar seco faz muito mal pro meu plasma.\nChega, eu cansei."
+    },
+    "Talk_03": {
+      "en": "I'll return to my sisters in the\nforest villa. Together we are\nstronger.",
+      "pt": "Vou voltar pras minhas irmãs no casarão\nda floresta. Juntas, a gente é mais forte."
+    },
+    "Talk_04": {
+      "en": "Don't you dare cross my\npath again!",
+      "pt": "Não ouse cruzar o meu\ncaminho de novo!"
+    }
+  },
+  "EventFlowMsg/HousingEncounter_MegDefeat.msbt": {
+    "Talk_01": {
+      "en": "Why are you so <c2>mean</c>?\nI'll hold a grudge against you forever!",
+      "pt": "Por que você é tão <c2>malvado</c>?\nEu vou guardar rancor de você pra sempre!"
+    },
+    "Talk_02": {
+      "en": "My sisters and I will play a <c3>trick</c> on you\nsomeday. I swear it!",
+      "pt": "Minhas irmãs e eu vamos te pregar uma <c3>peça</c>\num dia desses. Eu juro!"
+    }
+  },
+  "EventFlowMsg/Housing_KakarikoGateGreeting.msbt": {
+    "Talk_01": {
+      "en": "Y-Your Highness! I was, er... inspecting the\ninside of my helmet.",
+      "pt": "A-Alteza! Eu estava, é... inspecionando\no interior do meu elmo."
+    },
+    "Talk_02": {
+      "en": "That was a salute. A very advanced one. We\ndon't teach it to recruits.",
+      "pt": "Isso foi uma continência. Das bem avançadas.\nA gente não ensina isso pros recrutas."
+    },
+    "Talk_03": {
+      "en": "And, um... you have very pretty handwriting,\nYour Highness.",
+      "pt": "E, hã... sua letra é muito bonita,\nAlteza."
+    }
+  },
+  "EventFlowMsg/InsideGanonCastle_OrganRoomExplore_ReturnPot.msbt": {
+    "0001": {
+      "en": "Return",
+      "pt": "Voltar"
+    },
+    "0002": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Return to Lake Hylia?",
+      "pt": "Voltar ao Lago Hylia?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_Carpenter.msbt": {
+    "9989": {
+      "en": "I can wait...",
+      "pt": "Posso esperar..."
+    },
+    "9990": {
+      "en": "Do it now! (500 rupees)",
+      "pt": "Faça agora! (500 rupias)"
+    },
+    "9991": {
+      "en": "Thanks!",
+      "pt": "Valeu!"
+    },
+    "9995": {
+      "en": "Blueprint C",
+      "pt": "Projeto C"
+    },
+    "9996": {
+      "en": "Blueprint D",
+      "pt": "Projeto D"
+    },
+    "9997": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "9998": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "9999": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "AwaitReturn": {
+      "en": "I'll get my tools. Come back\nafter you've been out of the area.",
+      "pt": "Vou pegar minhas ferramentas. Volta aqui\ndepois de sair da área."
+    },
+    "ChoosePlan": {
+      "en": "Which set of plans should we look at?\nC or D?",
+      "pt": "Qual projeto a gente vê?\nO C ou o D?"
+    },
+    "Decline": {
+      "en": "Whenever you're ready.\nYou know where to find me.",
+      "pt": "Quando você estiver pronto.\nSabe onde me achar."
+    },
+    "NeedPlan": {
+      "en": "Find me a set of plans and I'll get\nthese lakeside houses started.",
+      "pt": "Me arruma um projeto e eu começo\nas casas aqui na beira do lago.{t:0.4:}Não sabe por onde começar? Com o Vento de\nFarore, vai no selo do espírito aqui do lago\ne sopra rápido três vezes.{t:0.4:}Ele te leva pro campo de tiro com arco das\nGerudo. Pelas terras gerudo tem o que abre\ndestinos novos. Os projetos tão nesses lugares."
+    },
+    "NeedRemainingPlan": {
+      "en": "We've still got one more job to do.\nKeep an eye out for those plans.",
+      "pt": "Ainda falta mais um serviço pra gente fazer.\nFica de olho nesses projetos.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Um dos projetos só uma\ncriança alcança; o outro, só um adulto."
+    },
+    "NeedRupees": {
+      "en": "Sorry, but you don't have that much money on\nyou.",
+      "pt": "Foi mal, mas você não tem dinheiro suficiente."
+    },
+    "OfferC": {
+      "en": "Shall I put up Morning Light Housing\nby the lab?",
+      "pt": "Quer que eu construa as Casas da Aurora\nperto do laboratório?"
+    },
+    "OfferD": {
+      "en": "Ready for Evening Light Housing\nby the fishing pond?",
+      "pt": "Bora construir as Casas do Poente\nperto do Pesque-pague?"
+    },
+    "PedestalIntro": {
+      "en": "I owe you one for getting me out\nof that Gerudo cell. The spirit seal\nsat idle until I cracked its secret.",
+      "pt": "Te devo uma por me tirar daquela cela gerudo.\nO selo do espírito não fazia nada até eu\ndescobrir o segredo dele."
+    },
+    "PedestalPassage": {
+      "en": "That's what opens the way through.\nKeep this secret for <c3>all time</c>.",
+      "pt": "É isso que abre o caminho.\nGuarda esse segredo <c3>até o fim dos tempos</c>."
+    },
+    "PedestalSecret": {
+      "en": "On the spirit seal, breathe out fast\nthree times. It'll take you to the\nGerudo horseback archery grounds.",
+      "pt": "No selo do espírito, sopre rápido\ntrês vezes. Ele te leva ao campo de tiro\ncom arco a cavalo dos gerudos."
+    },
+    "Proud": {
+      "en": "People are coming back to Hyrule\nalready! Thanks to us.\nWe should be proud.",
+      "pt": "As pessoas já estão voltando pra Hyrule!\nGraças a nós. A gente devia se orgulhar."
+    },
+    "RooftopTerrace": {
+      "en": "Now where can I build myself\na rooftop terrace here?",
+      "pt": "Agora, onde será que eu posso construir\num terraço no telhado pra mim aqui?"
+    },
+    "WaitConfirmed": {
+      "en": "See you when it's done.",
+      "pt": "Te vejo quando estiver pronto."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_DaruniaJr.msbt": {
+    "Talk_01": {
+      "en": "My dad, <c0>Darunia</c>, is the strongest!\nI bet he could lift this whole\nhouse with one hand.",
+      "pt": "Meu pai, <c0>Darunia</c>, é o mais forte!\nAposto que ele levantava essa casa\ninteira com uma mão só."
+    },
+    "Talk_02": {
+      "en": "I heard Dad might have some big\nsacred duty now. I miss him, but\nI guess Hyrule needs him too.",
+      "pt": "Ouvi dizer que o papai pode ter um grande\ndever sagrado agora. Eu sinto saudade,\nmas acho que Hyrule também precisa dele."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_DoorCheck.msbt": {
+    "Prompt": {
+      "en": "Hyrule Archives.\nHere is gathered Hyrule's bloody history.\nAll are welcome!",
+      "pt": "Arquivos de Hyrule.\nAqui está reunida a história sangrenta de Hyrule.\nTodos são bem-vindos!"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_DoorCheckHammerHall.msbt": {
+    "Prompt": {
+      "en": "Hammer time! Talk to the owner.\nYou are currently stepping on her heels.",
+      "pt": "Hora do martelo! Fale com a dona.\nVocê está pisando no calcanhar dela."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_DoorCheckLabMiddle.msbt": {
+    "Prompt": {
+      "en": "Please keep your nose out of my stuff.",
+      "pt": "Por favor, não meta o nariz nas minhas coisas."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_DoorCheckLabRight.msbt": {
+    "Prompt": {
+      "en": "I'm not home. Come find me at the tower!",
+      "pt": "Não estou em casa. Venha me achar na torre!"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_FairyWaystone.msbt": {
+    "0001": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "0002": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0003": {
+      "en": "Link",
+      "pt": "Link"
+    },
+    "0004": {
+      "en": "Zelda",
+      "pt": "Zelda"
+    },
+    "0005": {
+      "en": "Sheik",
+      "pt": "Sheik"
+    },
+    "Adult00": {
+      "en": "Adult fairy messages read\n0 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n0 / 12"
+    },
+    "Adult01": {
+      "en": "Adult fairy messages read\n1 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n1 / 12"
+    },
+    "Adult02": {
+      "en": "Adult fairy messages read\n2 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n2 / 12"
+    },
+    "Adult03": {
+      "en": "Adult fairy messages read\n3 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n3 / 12"
+    },
+    "Adult04": {
+      "en": "Adult fairy messages read\n4 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n4 / 12"
+    },
+    "Adult05": {
+      "en": "Adult fairy messages read\n5 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n5 / 12"
+    },
+    "Adult06": {
+      "en": "Adult fairy messages read\n6 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n6 / 12"
+    },
+    "Adult07": {
+      "en": "Adult fairy messages read\n7 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n7 / 12"
+    },
+    "Adult08": {
+      "en": "Adult fairy messages read\n8 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n8 / 12"
+    },
+    "Adult09": {
+      "en": "Adult fairy messages read\n9 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n9 / 12"
+    },
+    "Adult10": {
+      "en": "Adult fairy messages read\n10 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n10 / 12"
+    },
+    "Adult11": {
+      "en": "Adult fairy messages read\n11 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n11 / 12"
+    },
+    "Adult12": {
+      "en": "Adult fairy messages read\n12 / 12",
+      "pt": "Mensagens de fada da fase adulta lidas\n12 / 12"
+    },
+    "BecomeAdult": {
+      "en": "Travel forward to adulthood\nwith your current sword and\nshield equipped?",
+      "pt": "Avançar pra vida adulta com a espada\ne o escudo que você está usando?"
+    },
+    "BecomeChild": {
+      "en": "Return to your childhood\nwith your current sword and\nshield equipped?",
+      "pt": "Voltar pra infância com a espada\ne o escudo que você está usando?"
+    },
+    "Child00": {
+      "en": "Childhood fairy messages read\n0 / 16",
+      "pt": "Mensagens de fada da infância lidas\n0 / 16"
+    },
+    "Child01": {
+      "en": "Childhood fairy messages read\n1 / 16",
+      "pt": "Mensagens de fada da infância lidas\n1 / 16"
+    },
+    "Child02": {
+      "en": "Childhood fairy messages read\n2 / 16",
+      "pt": "Mensagens de fada da infância lidas\n2 / 16"
+    },
+    "Child03": {
+      "en": "Childhood fairy messages read\n3 / 16",
+      "pt": "Mensagens de fada da infância lidas\n3 / 16"
+    },
+    "Child04": {
+      "en": "Childhood fairy messages read\n4 / 16",
+      "pt": "Mensagens de fada da infância lidas\n4 / 16"
+    },
+    "Child05": {
+      "en": "Childhood fairy messages read\n5 / 16",
+      "pt": "Mensagens de fada da infância lidas\n5 / 16"
+    },
+    "Child06": {
+      "en": "Childhood fairy messages read\n6 / 16",
+      "pt": "Mensagens de fada da infância lidas\n6 / 16"
+    },
+    "Child07": {
+      "en": "Childhood fairy messages read\n7 / 16",
+      "pt": "Mensagens de fada da infância lidas\n7 / 16"
+    },
+    "Child08": {
+      "en": "Childhood fairy messages read\n8 / 16",
+      "pt": "Mensagens de fada da infância lidas\n8 / 16"
+    },
+    "Child09": {
+      "en": "Childhood fairy messages read\n9 / 16",
+      "pt": "Mensagens de fada da infância lidas\n9 / 16"
+    },
+    "Child10": {
+      "en": "Childhood fairy messages read\n10 / 16",
+      "pt": "Mensagens de fada da infância lidas\n10 / 16"
+    },
+    "Child11": {
+      "en": "Childhood fairy messages read\n11 / 16",
+      "pt": "Mensagens de fada da infância lidas\n11 / 16"
+    },
+    "Child12": {
+      "en": "Childhood fairy messages read\n12 / 16",
+      "pt": "Mensagens de fada da infância lidas\n12 / 16"
+    },
+    "Child13": {
+      "en": "Childhood fairy messages read\n13 / 16",
+      "pt": "Mensagens de fada da infância lidas\n13 / 16"
+    },
+    "Child14": {
+      "en": "Childhood fairy messages read\n14 / 16",
+      "pt": "Mensagens de fada da infância lidas\n14 / 16"
+    },
+    "Child15": {
+      "en": "Childhood fairy messages read\n15 / 16",
+      "pt": "Mensagens de fada da infância lidas\n15 / 16"
+    },
+    "Child16": {
+      "en": "Childhood fairy messages read\n16 / 16",
+      "pt": "Mensagens de fada da infância lidas\n16 / 16"
+    },
+    "ChooseAdultHere": {
+      "en": "Who should travel?",
+      "pt": "Quem vai viajar?"
+    },
+    "ChooseAdultTraveler": {
+      "en": "Who should travel?",
+      "pt": "Quem vai viajar?"
+    },
+    "ChooseChildHere": {
+      "en": "Who should travel?",
+      "pt": "Quem vai viajar?"
+    },
+    "ChooseChildTraveler": {
+      "en": "Who should travel?",
+      "pt": "Quem vai viajar?"
+    },
+    "Inscription": {
+      "en": "<c0>Scare</c> a <c0>crow</c> and travel back here at any time.\nAwaken the <c0>forest sage</c> to unlock a passage.",
+      "pt": "<c0>Espante</c> um <c0>corvo</c> e volte aqui quando quiser.\nDesperte a <c0>sábia da floresta</c> pra abrir\numa passagem."
+    },
+    "Lakeside": {
+      "en": "Travel to Lake Hylia?",
+      "pt": "Viajar para o Lago Hylia?"
+    },
+    "TimeLocked": {
+      "en": "The path through time opens\nafter the Forest Temple.",
+      "pt": "O caminho pelo tempo se abre\ndepois do Templo da Floresta."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallDancerWoman.msbt": {
+    "Talk_01": {
+      "en": "Did you see that bow? Lovely, isn't it?\nHe does it every time he steps on me.",
+      "pt": "Viu essa reverência? Linda, né?\nEle faz isso toda vez que pisa em mim."
+    },
+    "Talk_02": {
+      "en": "Don't tell him. I'd hate for him\nto stop bowing.",
+      "pt": "Não conta pra ele. Eu odiaria que\nele parasse de se curvar."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallDancerZora.msbt": {
+    "Talk_01": {
+      "en": "I spend half my time in the water.\nHere I've got feet to think about.",
+      "pt": "Eu passo metade do tempo na água.\nAqui eu tenho que pensar nos pés."
+    },
+    "Talk_02": {
+      "en": "She uses hers ALL DAY!\nShe's way ahead of me. Nobody put\nthat in the lesson.",
+      "pt": "Ela usa os dela O DIA TODO!\nTá muito na minha frente. Isso\nninguém falou na aula."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_DomainZora.msbt": {
+    "Talk_01": {
+      "en": "I took the king a jug of lake water.\nIt froze solid on the way up.\nHe asked me to break off a glassful.",
+      "pt": "Levei pro rei uma jarra de água do lago.\nCongelou no caminho até lá em cima.\nEle pediu pra eu arrancar um copo dela."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_FallsZora.msbt": {
+    "Talk_01": {
+      "en": "Princess Ruto would slip past the guards\nat the falls. They'd blame us for the splash.",
+      "pt": "A princesa Ruto escapava dos guardas\nda cascata. E a culpa pelo respingo\nsobrava pra gente."
+    },
+    "Talk_02": {
+      "en": "I'd like to hear that splash again.",
+      "pt": "Eu queria ouvir esse respingo de novo."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_ForestBoy.msbt": {
+    "Talk_01": {
+      "en": "Easy! If the beetles stop chirping,\nstop too. Something just heard you.",
+      "pt": "Calma! Se os besouros pararem de cantar,\npare também. Alguma coisa acabou\nde te ouvir."
+    },
+    "Talk_02": {
+      "en": "If you hear Saria, follow her song.\nIf you hear me, come and get me!",
+      "pt": "Se ouvir a Saria, siga a canção dela.\nSe me ouvir, vem me buscar!"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_ForestGirl.msbt": {
+    "Talk_01": {
+      "en": "Wait till I tell the other Kokiri!\nThey said the milk was on the house.\nI nearly climbed onto the roof.",
+      "pt": "Espera só eu contar pros outros Kokiri!\nDisseram que o leite era por conta da\ncasa. Eu quase subi no telhado."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_GoronCook.msbt": {
+    "Talk_01": {
+      "en": "I brought him a nice flat rock\nfor lunch. The good kind, from home!",
+      "pt": "Trouxe uma pedra lisa pro almoço dele.\nDo tipo bom, lá da nossa terra!"
+    },
+    "Talk_02": {
+      "en": "He skipped it five times. Next time\nI'm bringing him a bowl and a spoon.",
+      "pt": "Ele quicou a pedra cinco vezes. Da próxima\nvez vou trazer uma tigela e uma colher."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_GoronGuest.msbt": {
+    "Talk_01": {
+      "en": "Darunia's boy counted us on the way\nhome from the Fire Temple. He was\nmaking sure we all got supper.",
+      "pt": "O filho do Darunia contou a gente na volta\ndo Templo do Fogo. Queria ter certeza\nde que todo mundo ia jantar."
+    },
+    "Talk_02": {
+      "en": "He counted me twice. I kept quiet.\nTwo helpings, brother!",
+      "pt": "Ele me contou duas vezes. Fiquei quieto.\nDois pratos, irmão!"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_LakeZora.msbt": {
+    "Talk_01": {
+      "en": "He handed me the perfect skipping\nstone. What else was I going to do?",
+      "pt": "Ele me deu a pedra perfeita pra quicar.\nO que mais eu ia fazer?"
+    },
+    "Talk_02": {
+      "en": "Oh. I did wonder why he gave me\na napkin.",
+      "pt": "Ah. Eu bem que estranhei ele me dar\num guardanapo."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_MarketMan.msbt": {
+    "Talk_01": {
+      "en": "This place puts even Castle Town to shame.\nPeople from all over the land\nsharing their stories.",
+      "pt": "Esse lugar deixa até o Burgo de Hyrule\nno chinelo. Gente de todo canto\ncontando suas histórias."
+    },
+    "Talk_02": {
+      "en": "And free drinks. Who even pays for this?\nThe music sometimes feels oddly familiar.",
+      "pt": "E bebida de graça. Quem paga por isso?\nÀs vezes a música parece estranhamente\nfamiliar."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_HallGuest_MarketWoman.msbt": {
+    "Talk_01": {
+      "en": "Pardon me, dear. How do you tell one\ntree from another out there?",
+      "pt": "Com licença, querido. Como é que se\ndistingue uma árvore da outra lá fora?"
+    },
+    "Talk_02": {
+      "en": "I got lost in the Market once.\nAnd the shops had signs!",
+      "pt": "Eu já me perdi no Burgo uma vez.\nE as lojas tinham placa!"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_ItchyWoman.msbt": {
+    "Evening": {
+      "en": "It's getting chilly.",
+      "pt": "Tá esfriando."
+    },
+    "Talk_01": {
+      "en": "Pardon me? “Still itchy?”\nWhat’s that supposed to mean?",
+      "pt": "Perdão? \"Ainda coçando?\"\nO que isso quer dizer?"
+    },
+    "Talk_02": {
+      "en": "I'm full of joy. We were hiding\nin a cave! Now we live at the lake!",
+      "pt": "Tô cheia de alegria. A gente se escondia\nnuma caverna! Agora a gente mora no lago!"
+    },
+    "Talk_03": {
+      "en": "Come dance with me, would you?",
+      "pt": "Vem dançar comigo, vai?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_MaskHintMan.msbt": {
+    "Talk_01": {
+      "en": "Are dry lakes really in fashion now?\nAfter we just moved.",
+      "pt": "Agora é moda lago seco?\nLogo depois que a gente se mudou."
+    },
+    "Talk_02": {
+      "en": "But Ganondorf would know.\nThat man has taste!",
+      "pt": "Mas o Ganondorf ia saber.\nAquele homem tem bom gosto!"
+    },
+    "Talk_03": {
+      "en": "I wonder if he's seeing someone?",
+      "pt": "Será que ele tá saindo com alguém?"
+    },
+    "Talk_04": {
+      "en": "Now that's a lake! The water's back,\nand the view from my doorstep\nis finally worth bragging about.",
+      "pt": "Agora sim, isso é um lago! A água voltou,\ne a vista da minha porta enfim\né motivo de se gabar."
+    },
+    "Talk_05": {
+      "en": "I wonder what Ganondorf would say.\nThat man has taste!",
+      "pt": "Será que o Ganondorf ia gostar?\nAquele homem tem bom gosto!"
+    },
+    "Talk_06": {
+      "en": "Do you think he'd come for a visit?",
+      "pt": "Você acha que ele viria nos visitar?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_Mido.msbt": {
+    "Talk_01": {
+      "en": "New Deku Tree, new rules.\nWe can leave the forest now!\nThe world is HUGE!",
+      "pt": "Árvore Deko nova, regras novas.\nAgora a gente pode sair da floresta!\nO mundo é ENORME!"
+    },
+    "Talk_02": {
+      "en": "My friend <c0>Saria</c> walked right into\nthat temple. I always knew she\nwas braver than anyone but me!",
+      "pt": "Minha amiga <c0>Saria</c> entrou direto\nnaquele templo. Sempre soube que ela\nera mais corajosa que todos, menos eu!"
+    },
+    "Talk_03": {
+      "en": "I heard she might be a sage now.\nIf Hyrule needs her that badly,\nI guess we'll have to share.",
+      "pt": "Ouvi dizer que ela pode ser sábia agora.\nSe Hyrule precisa tanto dela,\nacho que a gente vai ter que dividir."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_PlayAreaExitDoor.msbt": {
+    "0001": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0002": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "Prompt": {
+      "en": "Leave play area?",
+      "pt": "Sair da área de jogo?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_PlayAreaHost.msbt": {
+    "0001": {
+      "en": "Reset reward",
+      "pt": "Zerar prêmio"
+    },
+    "0002": {
+      "en": "Rage time!",
+      "pt": "Hora da fúria!"
+    },
+    "0003": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Best": {
+      "en": "Your best time  {t:2.10:20004c616b6548796c6961486f7573696e675f506f6e64426573744d696e75746573ffff00}:{t:2.10:20004c616b6548796c6961486f7573696e675f506f6e64426573745365636f6e6473ffff00}.{t:2.10:25004c616b6548796c6961486f7573696e675f506f6e64426573744d696c6c697365636f6e6473ffff00}",
+      "pt": "Seu melhor tempo  {t:2.10:20004c616b6548796c6961486f7573696e675f506f6e64426573744d696e75746573ffff00}:{t:2.10:20004c616b6548796c6961486f7573696e675f506f6e64426573745365636f6e6473ffff00}.{t:2.10:25004c616b6548796c6961486f7573696e675f506f6e64426573744d696c6c697365636f6e6473ffff00}"
+    },
+    "Free": {
+      "en": "Bring your Megaton Hammer. Play is free.\nGive a stone the face of an old grievance.\nThen see how long you can hold a grudge.",
+      "pt": "Traga o seu martelo megaton. Jogar é de graça.\nDê a uma pedra a cara de um velho rancor.\nDepois veja por quanto tempo você guarda mágoa."
+    },
+    "Menu": {
+      "en": "Clear the hall in under a minute, and\nwe may yet make a gentle soul of you.",
+      "pt": "Limpe o salão em menos de um minuto e quem\nsabe a gente faz de você uma alma gentil."
+    },
+    "MenuWithReset": {
+      "en": "Clear the hall in under a minute, and\nwe may yet make a gentle soul of you.",
+      "pt": "Limpe o salão em menos de um minuto e quem\nsabe a gente faz de você uma alma gentil."
+    },
+    "ResetDone": {
+      "en": "There, dear. Your bomb bag is back to size.",
+      "pt": "Pronto, querido. Sua bolsa de bombas\nvoltou ao tamanho de antes."
+    },
+    "Welcome": {
+      "en": "A knight may sheathe his sword, dear.\nBut where does he put his wrath?",
+      "pt": "Um cavaleiro pode embainhar a espada, querido.\nMas onde ele guarda a sua fúria?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_PlayAreaReward.msbt": {
+    "Bag": {
+      "en": "You unleashed your inner demons.\nThis deserves a reward. Something to bundle\nand unleash more anger.",
+      "pt": "Você libertou seus demônios interiores.\nIsso merece um prêmio. Algo pra juntar\ne liberar ainda mais raiva."
+    },
+    "Prize": {
+      "en": "Now you can carry 10 additional bombs!\nThe days of having only 40 bombs are finally\nover, phew.",
+      "pt": "Agora você pode carregar 10 bombas a mais!\nOs dias de ter só 40 bombas finalmente\nacabaram, ufa."
+    },
+    "RedRupee": {
+      "en": "You got a Red Rupee!\nIt’s worth 20 rupees.",
+      "pt": "Você pegou uma Rupia vermelha!\nEla vale 20 rupias."
+    },
+    "Rupees": {
+      "en": "You unleashed your inner demons.\nThis deserves a reward. Something to treat\nyourself. Self-care is key.",
+      "pt": "Você libertou seus demônios interiores.\nIsso merece um prêmio. Algo pra se mimar.\nCuidar de si é fundamental."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_PondRoundFinish.msbt": {
+    "0001": {
+      "en": "Try again",
+      "pt": "Tentar de novo"
+    },
+    "0002": {
+      "en": "Leave",
+      "pt": "Sair"
+    },
+    "CallOutside": {
+      "en": "That rage! What a beautiful performance!\nCome get your reward!",
+      "pt": "Que fúria! Que desempenho lindo!\nVem pegar a sua recompensa!"
+    },
+    "Result": {
+      "en": "Time  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}",
+      "pt": "Tempo  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}"
+    },
+    "RewardResult": {
+      "en": "Time  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}",
+      "pt": "Tempo  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_PondRoundStart.msbt": {
+    "AlreadyTimed": {
+      "en": "Finish your current timed challenge first.",
+      "pt": "Termine primeiro o desafio cronometrado atual."
+    },
+    "NeedHammer": {
+      "en": "You need the Megaton Hammer to play.",
+      "pt": "Você precisa do martelo megaton pra jogar."
+    },
+    "Rules": {
+      "en": "Smash 24 blocks and three fake doors.\nHit all four switches. Three slugs guard each.\nTarget time  1:00",
+      "pt": "Quebre 24 blocos e três portas falsas.\nBata nos 4 botões. Cada um tem 3 labalesmas.\nTempo-alvo: 1:00"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_SilverTowerExitDoor.msbt": {
+    "0001": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0002": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "Prompt": {
+      "en": "Leave the Silver Tower?",
+      "pt": "Sair da Torre de Prata?"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_SilverTowerFinish.msbt": {
+    "0001": {
+      "en": "Try again",
+      "pt": "Tentar de novo"
+    },
+    "0002": {
+      "en": "Leave",
+      "pt": "Sair"
+    },
+    "Full": {
+      "en": "Your supplies were full. You earned 5 rupees!",
+      "pt": "Seus itens estavam cheios. Você ganhou 5 rupias!"
+    },
+    "Refilled": {
+      "en": "Your ammunition and magic have been refilled.",
+      "pt": "Sua munição e sua magia foram reabastecidas."
+    },
+    "Result": {
+      "en": "You collected all 10 crystals!\nTime  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}",
+      "pt": "Você coletou os 10 cristais!\nTempo  {t:2.10:14004d696e6947616d655f54696d65724d696e757465ffff00}:{t:2.10:14004d696e6947616d655f54696d65725365636f6e64ffff00}.{t:2.10:19004d696e6947616d655f54696d65724d696c6c695365636f6e64ffff00}"
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_SilverTowerKokiri.msbt": {
+    "0001": {
+      "en": "All my things!",
+      "pt": "Todas as minhas coisas!"
+    },
+    "0002": {
+      "en": "For free!",
+      "pt": "De graça!"
+    },
+    "0003": {
+      "en": "Nah, I'm good.",
+      "pt": "Não, tô de boa."
+    },
+    "AlreadyTimed": {
+      "en": "Finish your current timed challenge first.",
+      "pt": "Termine primeiro o desafio cronometrado atual."
+    },
+    "Best": {
+      "en": "Your best time  {t:2.10:28004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573744d696e75746573ffff00}:{t:2.10:28004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573745365636f6e6473ffff00}.{t:2.10:2d004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573744d696c6c697365636f6e6473ffff00}",
+      "pt": "Seu melhor tempo  {t:2.10:28004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573744d696e75746573ffff00}:{t:2.10:28004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573745365636f6e6473ffff00}.{t:2.10:2d004c616b6548796c6961486f7573696e675f53696c766572546f7765725f426573744d696c6c697365636f6e6473ffff00}"
+    },
+    "Hat": {
+      "en": "I even managed to set up a small game\nin there. Check it out if you have time!",
+      "pt": "Até consegui montar um joguinho lá\ndentro. Dá uma olhada se tiver tempo!"
+    },
+    "NeedLongshot": {
+      "en": "Bring the Longshot to play.",
+      "pt": "Traga o supergancho pra jogar."
+    },
+    "Prize": {
+      "en": "If you manage to collect all crystals\nin under 45 seconds, I can refill\nall your things! For free!",
+      "pt": "Se você conseguir coletar todos os cristais\nem menos de 45 segundos, eu reabasteço\ntodas as suas coisas! De graça!"
+    },
+    "Tower": {
+      "en": "The carpenter messed up the scale a bit,\nbut it's bigger than it looks\nfrom the outside!",
+      "pt": "O carpinteiro errou um pouco na escala,\nmas ela é maior do que parece\nvista de fora!"
+    },
+    "Welcome": {
+      "en": "So. Much. Field! It's time we Kokiri\nmingle a bit and start exploring.\nStarting with this tower over there.",
+      "pt": "Que. Campo. Enorme! Tá na hora de os Kokiri\nse misturarem e começarem a explorar.\nE a gente começa por aquela torre ali."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_SilverTowerStart.msbt": {
+    "Rules": {
+      "en": "Aim for the moving targets overhead.\nCollect all 10 crystals in under 45 seconds.",
+      "pt": "Mire nos alvos em movimento lá em cima.\nColete os 10 cristais em menos de 45 segundos."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_WoundedSoldier.msbt": {
+    "Talk_01": {
+      "en": "I'm the last one.",
+      "pt": "Sou o último."
+    },
+    "Talk_02": {
+      "en": "They're all gone.",
+      "pt": "Todos se foram."
+    },
+    "Talk_03": {
+      "en": "We've met with a terrible fate.",
+      "pt": "Tivemos um destino terrível."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_ZoraLabNeighbor.msbt": {
+    "Talk_01": {
+      "en": "Our Princess <c0>Ruto</c> has always\nwatched over our waters. We\ncould not be prouder of her.",
+      "pt": "Nossa princesa <c0>Ruto</c> sempre zelou\npelas nossas águas. Não poderíamos\nter mais orgulho dela."
+    },
+    "Talk_02": {
+      "en": "They say she was called to serve\nas a sage. If that is so, her duty\nreaches far beyond our shores.",
+      "pt": "Dizem que ela foi chamada pra servir como\nsábia. Se for isso mesmo, o dever dela\nvai muito além das nossas margens."
+    }
+  },
+  "EventFlowMsg/LakeHyliaHousing_ZoraPondNeighbor.msbt": {
+    "Evening": {
+      "en": "Let's check out the new community hall.",
+      "pt": "Vamos conferir o novo salão comunitário."
+    },
+    "Talk_01": {
+      "en": "What is she doing?\nDancing without music?",
+      "pt": "O que ela tá fazendo?\nDançando sem música?"
+    },
+    "Talk_02": {
+      "en": "Maybe we can bring the band\ntogether again to play for her.",
+      "pt": "Talvez a gente possa reunir a banda\nde novo pra tocar pra ela."
+    }
+  },
+  "EventFlowMsg/LightTemple_01_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_01_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    },
+    "WelcomePending": {
+      "en": "Open both chests and speak to Sheik first.",
+      "pt": "Abra os dois baús e fale com o Sheik primeiro."
+    }
+  },
+  "EventFlowMsg/LightTemple_02_Advance.msbt": {
+    "Rescued": {
+      "en": "Good work, kid; just a little further,\nand you can leave the rest to us.",
+      "pt": "Bom trabalho, garoto; só mais um pouquinho,\ne o resto fica com a gente."
+    }
+  },
+  "EventFlowMsg/LightTemple_02_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_02_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0002": {
+      "en": "Previous Floor",
+      "pt": "Andar anterior"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    }
+  },
+  "EventFlowMsg/LightTemple_03_Advance.msbt": {
+    "Rescued": {
+      "en": "You have kept me waiting quite long enough,\nLink, so finish what you came to do\nand receive my thanks in person.",
+      "pt": "Você já me fez esperar tempo demais, Link.\nTermine o que veio fazer e receba\nmeu agradecimento pessoalmente."
+    }
+  },
+  "EventFlowMsg/LightTemple_03_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_03_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0002": {
+      "en": "Previous Floor",
+      "pt": "Andar anterior"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    }
+  },
+  "EventFlowMsg/LightTemple_04_Advance.msbt": {
+    "Rescued": {
+      "en": "That’s my brother—keep that up, and I’ll\nhave to teach the whole mountain\na dance in your honor!",
+      "pt": "Esse é o meu irmão! Continue assim, e vou\nter que ensinar a montanha inteira a dançar\nem sua homenagem!"
+    }
+  },
+  "EventFlowMsg/LightTemple_04_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_04_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0002": {
+      "en": "Previous Floor",
+      "pt": "Andar anterior"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    }
+  },
+  "EventFlowMsg/LightTemple_05_Advance.msbt": {
+    "Rescued": {
+      "en": "Keep going, Link; when you reach us,\nI want to hear you play something\njust because it makes you happy.",
+      "pt": "Continue, Link; quando você chegar até nós,\nquero te ouvir tocar alguma coisa só\nporque te deixa feliz."
+    }
+  },
+  "EventFlowMsg/LightTemple_05_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_05_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0002": {
+      "en": "Previous Floor",
+      "pt": "Andar anterior"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    }
+  },
+  "EventFlowMsg/LightTemple_06_Advance.msbt": {
+    "Rescued": {
+      "en": "You have done well, Link. Now meet us\nin our chamber. Enter the Sacred Realm\nand we can strengthen the seal together.",
+      "pt": "Você foi muito bem, Link. Agora nos encontre\nna nossa câmara. Entre no Domínio Sagrado\ne juntos reforçaremos o selo."
+    }
+  },
+  "EventFlowMsg/LightTemple_06_NayruLove.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/LightTemple_06_TravelPot.msbt": {
+    "0001": {
+      "en": "Leave the Temple",
+      "pt": "Sair do templo"
+    },
+    "0002": {
+      "en": "Previous Floor",
+      "pt": "Andar anterior"
+    },
+    "0003": {
+      "en": "Next Floor",
+      "pt": "Próximo andar"
+    },
+    "0004": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Where would you like to go?",
+      "pt": "Aonde você quer ir?"
+    }
+  },
+  "EventFlowMsg/LightTemple_Advance.msbt": {
+    "Rescued": {
+      "en": "You have carried our hopes this far, Link;\ncome through, and let us stand\nbeside you again.",
+      "pt": "Você trouxe nossas esperanças até aqui, Link;\natravesse, e deixe a gente ficar\nao seu lado de novo."
+    }
+  },
+  "EventFlowMsg/LightTemple_Cauldron.msbt": {
+    "0001": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0002": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "Prompt": {
+      "en": "Enter the Temple of Light?",
+      "pt": "Entrar no Templo da Luz?"
+    }
+  },
+  "EventFlowMsg/LightTemple_FinalAdultLink.msbt": {
+    "0001": {
+      "en": "That's a lie...",
+      "pt": "Isso é mentira..."
+    },
+    "First": {
+      "en": "I was twelve. That morning, the\nKokiri and I raced to the bridge.\nI lost. We ran it again anyway.",
+      "pt": "Eu tinha doze anos. Naquela manhã, os\nKokiri e eu apostamos corrida até a ponte.\nPerdi. Corremos de novo mesmo assim."
+    },
+    "Last": {
+      "en": "I remember hoping the next day\nwould be just like that.",
+      "pt": "Lembro que torci pra que o dia seguinte\nfosse igualzinho a esse."
+    },
+    "Second": {
+      "en": "That afternoon at the ranch,\nMalon taught me to ride. I held\non so tight my hands hurt.",
+      "pt": "Naquela tarde, no rancho, a Malon me\nensinou a montar. Eu me segurei tão\nforte que minhas mãos doeram."
+    },
+    "Third": {
+      "en": "She told me to loosen my grip.\nEpona knew the way home. We\nwalked all the way back.",
+      "pt": "Ela me disse pra afrouxar a mão.\nA Epona sabia o caminho de casa.\nVoltamos a pé o caminho todo."
+    }
+  },
+  "EventFlowMsg/LightTemple_FinalChildLink.msbt": {
+    "0001": {
+      "en": "That's a lie!",
+      "pt": "Isso é mentira!"
+    },
+    "First": {
+      "en": "Saria always saved me a place.\nHowever long I'd been gone,\nthere it was.",
+      "pt": "A Saria sempre guardava um lugar pra mim.\nPor mais tempo que eu tivesse ficado fora,\nele estava lá."
+    },
+    "Last": {
+      "en": "I never wanted her to miss me.",
+      "pt": "Eu nunca quis que ela sentisse minha falta."
+    },
+    "Second": {
+      "en": "After a while, it felt like a\nplace I had to come back to.",
+      "pt": "Depois de um tempo, parecia um lugar\npra onde eu tinha que voltar."
+    },
+    "Third": {
+      "en": "She was holding me back. It was\ntime to move on. She could play\nher song without me.",
+      "pt": "Ela estava me prendendo. Era hora de\nseguir em frente. Ela podia tocar a\ncanção dela sem mim."
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenFinaleArrival.msbt": {
+    "LightArrow": {
+      "en": "We have to close the gate for good. Use the\nLight Arrow, Link!",
+      "pt": "Precisamos fechar o portal de vez. Use a\nFlecha de luz, Link!"
+    },
+    "Ruthless": {
+      "en": "Your Triforce... I feared this would happen.\nThe Demon King's schemes are ruthless.",
+      "pt": "Sua Triforça... eu temia que isso acontecesse.\nOs planos do Rei Demoníaco são cruéis."
+    },
+    "WhatHappened": {
+      "en": "Link... what happened?",
+      "pt": "Link... o que aconteceu?"
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenFinaleBanish.msbt": {
+    "Annihilate": {
+      "en": "That will annihilate this path for good.",
+      "pt": "Isso vai aniquilar esse caminho de vez."
+    },
+    "Push": {
+      "en": "I'll push him into the portal. Get ready!",
+      "pt": "Vou empurrar ele pro portal. Se prepare!"
+    },
+    "SheikSpell": {
+      "en": "I will reverse the magic of the arrows...",
+      "pt": "Vou inverter a magia das flechas..."
+    },
+    "ShootFirst": {
+      "en": "Shoot the portal, Link!",
+      "pt": "Atire no portal, Link!"
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenFinaleBreach.msbt": {
+    "YouTwo": {
+      "en": "The two of you in one place. How convenient.",
+      "pt": "Vocês dois no mesmo lugar. Que conveniente."
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenFinaleResolve.msbt": {
+    "0001": {
+      "en": "Continue.",
+      "pt": "Continuar."
+    },
+    "Continue": {
+      "en": "The portal is inactive now. Use Sage's Help\nto reveal some secrets in the garden.\nAnd someone is waiting in Kakariko.",
+      "pt": "O portal está inativo agora. Use a\nAjuda do Sábio pra revelar segredos no jardim.\nE tem alguém esperando em Kakariko."
+    },
+    "EndsHere": {
+      "en": "Ganondorf, your evil scheming ends here!",
+      "pt": "Ganondorf, seus planos malignos acabam aqui!"
+    },
+    "Fools": {
+      "en": "You fools.",
+      "pt": "Seus tolos."
+    },
+    "HeWontGiveUp": {
+      "en": "He just doesn't give up.",
+      "pt": "Ele simplesmente não desiste."
+    },
+    "HowLong": {
+      "en": "How much time do you think we have left,\nLink?",
+      "pt": "Quanto tempo você acha que ainda\ntemos, Link?"
+    },
+    "ItWorked": {
+      "en": "It worked.",
+      "pt": "Funcionou."
+    },
+    "ShareExperience": {
+      "en": "Please feel free to share your experience\nwith me and other players. - Hyraald",
+      "pt": "Fique à vontade pra contar sua experiência\npra mim e pros outros jogadores. - Hyraald"
+    },
+    "StopGames": {
+      "en": "Stop your pathetic games.",
+      "pt": "Chega dessas brincadeiras patéticas."
+    },
+    "TakeOver": {
+      "en": "Let me handle it from here.",
+      "pt": "Deixa comigo daqui pra frente."
+    },
+    "ThankYou": {
+      "en": "I hope you enjoyed the journey.",
+      "pt": "Espero que você tenha curtido a jornada."
+    },
+    "WeDidIt": {
+      "en": "We... did it.",
+      "pt": "A gente... conseguiu."
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenFinaleRetry.msbt": {
+    "0001": {
+      "en": "Try again",
+      "pt": "Tentar de novo"
+    },
+    "0002": {
+      "en": "Accept Link's fate",
+      "pt": "Aceitar o destino de Link"
+    },
+    "0003": {
+      "en": "Return in time.",
+      "pt": "Voltar no tempo."
+    },
+    "HeroHasFallen": {
+      "en": "The Hero has fallen.",
+      "pt": "O Herói caiu."
+    },
+    "Retry": {
+      "en": "Re-start the battle?",
+      "pt": "Recomeçar a batalha?"
+    },
+    "Rewind": {
+      "en": "Return to the game?",
+      "pt": "Voltar ao jogo?"
+    },
+    "ShareExperience": {
+      "en": "Please feel free to share your experience\nwith me and other players. - Hyraald",
+      "pt": "Fique à vontade pra contar sua experiência\npra mim e pros outros jogadores. - Hyraald"
+    },
+    "ThankYou": {
+      "en": "I hope you enjoyed the journey.",
+      "pt": "Espero que você tenha curtido a jornada."
+    }
+  },
+  "EventFlowMsg/LightTemple_GardenZeldaHint.msbt": {
+    "SealHint": {
+      "en": "Fire a Light Arrow directly at the portal.",
+      "pt": "Atire uma Flecha de luz direto no portal."
+    }
+  },
+  "EventFlowMsg/LightTemple_GoronMemory001.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_GoronMemory003.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_GoronMemory004.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_GoronMemory005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "Darunia came back from the temple\nwith everyone. He saved you a place\nby the fire, Brother.",
+      "pt": "O Darunia voltou do templo com todo mundo.\nEle guardou um lugar pra você perto do fogo,\nirmão."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_GoronMemory011_Shop.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "Go on, little brother. Take some\nDeku sticks for the cavern.\nBig Brother said they're on him.",
+      "pt": "Vai lá, irmãozinho. Leva uns gravetos Deko pra\ncaverna. O irmãozão disse que é por conta dele."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestBonooru.msbt": {
+    "0001": {
+      "en": "Nice threads.",
+      "pt": "Que roupa legal."
+    },
+    "Punchline": {
+      "en": "Thanks. I grew it myself.",
+      "pt": "Valeu. Fui eu que plantei."
+    },
+    "Setup": {
+      "en": "I'm just here for the vibe.",
+      "pt": "Tô aqui só pela vibe."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestDampe.msbt": {
+    "0001": {
+      "en": "Temple's tab.",
+      "pt": "Na conta do templo."
+    },
+    "Punchline": {
+      "en": "Fine. Who do I talk to about\nthe ceiling?",
+      "pt": "Beleza. Com quem eu reclamo\ndo teto?"
+    },
+    "Setup": {
+      "en": "You came down through a hole?\nI usually charge for those.",
+      "pt": "Você desceu por um buraco?\nCostumo cobrar por isso."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestIngo.msbt": {
+    "0001": {
+      "en": "Play a song?",
+      "pt": "Tocar uma canção?"
+    },
+    "0002": {
+      "en": "She complained?",
+      "pt": "Ela reclamou?"
+    },
+    "AdultPunchline": {
+      "en": "That's what I call stepping\non my boots twice.",
+      "pt": "É o que eu chamo de pisar duas\nvezes nas minhas botas."
+    },
+    "AdultSetup": {
+      "en": "I knew it was you before Talon did.\nEpona never complained about\nanyone else's footwork.",
+      "pt": "Eu soube que era você antes do Talon.\nA Epona nunca reclamou da pisada\nde mais ninguém."
+    },
+    "Portrait": {
+      "en": "A magnificent painting, isn't it?\nI must've made quite an impression\nto end up in your gallery.",
+      "pt": "Uma pintura magnífica, não é?\nDevo ter causado uma bela impressão\npra ir parar na sua galeria."
+    },
+    "Punchline": {
+      "en": "Fine. Hold a bucket in your\nother hand.",
+      "pt": "Beleza. Segure um balde na outra\nmão."
+    },
+    "Setup": {
+      "en": "Talon says the cows like music.\nI say they'd like it better if\nsomebody milked them.",
+      "pt": "O Talon diz que as vacas gostam de música.\nEu digo que iam gostar mais se\nalguém tirasse o leite delas."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestMalon.msbt": {
+    "0001": {
+      "en": "Sing for dinner?",
+      "pt": "Cantar pro jantar?"
+    },
+    "0002": {
+      "en": "How come?",
+      "pt": "Por quê?"
+    },
+    "AdultPunchline": {
+      "en": "Epona likes his singing.\nDo you know the same song?",
+      "pt": "A Epona gosta do canto dele.\nVocê sabe a mesma canção?"
+    },
+    "AdultSetup": {
+      "en": "Are you the uncle of Fairy Boy,\nFairy Man?",
+      "pt": "Você é tio do Garoto-fada,\nHomem-fada?"
+    },
+    "Punchline": {
+      "en": "Tried it. The horse got there first.",
+      "pt": "Já tentei. O cavalo chegou primeiro."
+    },
+    "Setup": {
+      "en": "I taught Epona to come when I sing.\nPapa only comes when I yell\n'Dinner!'",
+      "pt": "Ensinei a Epona a vir quando eu canto.\nO papai só vem quando eu grito\n'Jantar!'"
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestMalonAdult.msbt": {
+    "0001": {
+      "en": "Is it Epona?",
+      "pt": "É a Epona?"
+    },
+    "0002": {
+      "en": "My voice?",
+      "pt": "Minha voz?"
+    },
+    "AdultPunchline": {
+      "en": "She'll come running if it cracks.\nShe thinks that's an emergency.",
+      "pt": "Ela vem correndo se a sua voz falhar.\nPensa que é emergência."
+    },
+    "AdultSetup": {
+      "en": "Fairy Boy? You got taller!\nTry singing to Epona again.",
+      "pt": "Garoto-fada? Como você cresceu!\nCante pra Epona de novo."
+    },
+    "Punchline": {
+      "en": "She was hoping you'd sing for her.",
+      "pt": "Ela esperava que você cantasse pra ela."
+    },
+    "Setup": {
+      "en": "Fairy Boy! How have you been?\nAsking for a friend.\nA friend with a mane.",
+      "pt": "Garoto-fada! Como você tem passado?\nPergunto por um amigo.\nUm amigo de crina."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestMaskShopkeeper.msbt": {
+    "0001": {
+      "en": "To hide?",
+      "pt": "Pra se esconder?"
+    },
+    "Punchline": {
+      "en": "His loneliness, maybe.",
+      "pt": "A solidão dele, talvez."
+    },
+    "Setup": {
+      "en": "I met a kid in the forest.\nHe asked me for a mask.",
+      "pt": "Conheci um garoto na floresta.\nEle me pediu uma máscara."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestPierre.msbt": {
+    "0001": {
+      "en": "Watch for rocks.",
+      "pt": "Cuidado com as pedras."
+    },
+    "Punchline": {
+      "en": "Then I'll have a rock band.",
+      "pt": "Aí eu monto uma banda de rock."
+    },
+    "Setup": {
+      "en": "I really dig the music.",
+      "pt": "Eu curto demais esse som."
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestRunningMan.msbt": {
+    "0001": {
+      "en": "Race you upstairs.",
+      "pt": "Corrida até lá em cima."
+    },
+    "Punchline": {
+      "en": "You're on. I'll give you a head start.\nYou'll need it.",
+      "pt": "Fechado. Dou uma vantagem pra você.\nVai precisar."
+    },
+    "Setup": {
+      "en": "I've been warming up for a race\nback to the entrance. Which way\nare the stairs?",
+      "pt": "Tô me aquecendo pra uma corrida\naté a entrada. Onde ficam\nas escadas?"
+    }
+  },
+  "EventFlowMsg/LightTemple_GuestTalon.msbt": {
+    "0001": {
+      "en": "And you?",
+      "pt": "E o senhor?"
+    },
+    "0002": {
+      "en": "How'd it go?",
+      "pt": "Como foi?"
+    },
+    "AdultPunchline": {
+      "en": "Ingo caught me halfway and\nmade me finish the milking.",
+      "pt": "O Ingo me pegou no meio do caminho\ne me fez terminar de ordenhar."
+    },
+    "AdultSetup": {
+      "en": "You should've married Malon!\nI even practiced walking her\ndown the aisle.",
+      "pt": "Você devia ter casado com a Malon!\nAté ensaiei levar ela\naté o altar."
+    },
+    "Punchline": {
+      "en": "I'll be there in spirit.\nWith my eyes closed.",
+      "pt": "Vou estar lá em espírito.\nDe olhos fechados."
+    },
+    "Setup": {
+      "en": "You ought to marry Malon someday.\nSomeone has to get up early\nwith her.",
+      "pt": "Você devia casar com a Malon um dia.\nAlguém tem que acordar cedo\ncom ela."
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory002.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory003.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory004.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory010.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemory012.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemoryFado.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "Do I know you?",
+      "pt": "Eu te conheço?"
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemoryMido.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "I always knew it was you, Link.\nI always knew you were destined\nfor great things.",
+      "pt": "Eu sempre soube que era você, Link.\nSempre soube que você estava destinado\na grandes coisas."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_KokiriMemorySprout.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "I sprouted the very day you left\nthe forest. The Kokiri watched me\ngrow for seven years.",
+      "pt": "Eu brotei no mesmo dia em que você saiu\nda floresta. Os Kokiri me viram crescer\npor sete anos."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_Memory001.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_Memory005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "The captain set a horse aside\nfor you. She said you'd earned\na turn at the archery range.",
+      "pt": "A capitã guardou um cavalo pra você. Ela disse\nque você mereceu uma rodada no tiro com arco."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_Memory007.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "Nabooru made it out safely.\nShe's waiting at the Colossus.\nI'll take you straight to her.",
+      "pt": "A Nabooru saiu sã e salva.\nEla tá esperando no Colosso.\nVou te levar direto até ela."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_Memory008.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_Memory012.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_RauruPortraitHint.msbt": {
+    "Hint": {
+      "en": "This floor hides two false memories.\nUse Nayru's Love to change age\nand explore as a child and an adult.",
+      "pt": "Este andar esconde duas memórias falsas.\nUsar o Amor de Nayru muda sua idade:\nexplore como criança e como adulto."
+    },
+    "RauruHint": {
+      "en": "One must stop. One must connect.\nUse my help.",
+      "pt": "Um precisa parar. Outro precisa conectar.\nUse minha ajuda."
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmArrival.msbt": {
+    "DoorOfTime": {
+      "en": "I watched you open the Door of Time\nagain and again, \"Hero of Time\".\nA million worlds, or so it seemed.",
+      "pt": "Eu vi você abrir o Portal do Tempo\nvezes e mais vezes, \"Herói do Tempo\".\nUm milhão de mundos, ao que parecia."
+    },
+    "DrawSword": {
+      "en": "The seal never weakened, hero.\nI only needed you to believe it had.",
+      "pt": "O selo nunca enfraqueceu, herói.\nEu só precisava que você acreditasse nisso."
+    },
+    "FairyPromise": {
+      "en": "{t:3.0:0f0100}Don't worry, Link,\nwe will all help you!",
+      "pt": "{t:3.0:0f0100}Não se preocupe, Link,\nnós todos vamos te ajudar!"
+    },
+    "FamiliarFaces": {
+      "en": "Every voice you followed. Every promise.",
+      "pt": "Cada voz que você seguiu. Cada promessa."
+    },
+    "Invitation": {
+      "en": "You would never have come if I had asked.",
+      "pt": "Você nunca teria vindo se eu tivesse pedido."
+    },
+    "Mine": {
+      "en": "Mine.",
+      "pt": "Minhas."
+    },
+    "Refusal": {
+      "en": "But you never could refuse them.",
+      "pt": "Mas você nunca soube dizer não a eles."
+    },
+    "SacredRealm": {
+      "en": "That was how I found my way in.\nThe people you loved would lead\nyou straight to the Sacred Realm.",
+      "pt": "Foi assim que consegui entrar. As\npessoas que você amava te levariam\ndireto ao Domínio Sagrado."
+    },
+    "Trust": {
+      "en": "All I had to do was borrow their\nvoices. Your trust was the key.",
+      "pt": "Bastou pegar a voz delas emprestada.\nSua confiança foi a chave."
+    },
+    "UnseenHands": {
+      "en": "The same mistake in every world.\nAs if unseen hands knew just how\nto lead you back to ruin.",
+      "pt": "O mesmo erro em cada mundo. Como se\nmãos invisíveis soubessem exatamente\ncomo te levar de volta à ruína."
+    },
+    "Welcome": {
+      "en": "Welcome, \"Hero\", to my prison.",
+      "pt": "Bem-vindo, \"Herói\", à minha prisão."
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmClash.msbt": {
+    "LastTime": {
+      "en": "Last time, the sages stood\nbeside you. Where are your\nfriends now?",
+      "pt": "Da última vez, os sábios estavam\nao seu lado. Cadê seus amigos agora?"
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmFall.msbt": {
+    "0001": {
+      "en": "What if...?",
+      "pt": "E se...?"
+    },
+    "DarkWorld": {
+      "en": "Then I will turn the Sacred Realm\ninto a dark world of my own making.",
+      "pt": "Então vou transformar o Domínio Sagrado\nnum mundo sombrio feito à minha maneira."
+    },
+    "Enough": {
+      "en": "THAT'S ENOUGH!",
+      "pt": "JÁ CHEGA!"
+    },
+    "Fate": {
+      "en": "Does it have to end here?",
+      "pt": "Precisa acabar aqui?"
+    },
+    "HeroHasFallen": {
+      "en": "The Hero has fallen.",
+      "pt": "O Herói caiu."
+    },
+    "Jump": {
+      "en": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Jump down! JUMP!",
+      "pt": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Pula lá embaixo! PULA!"
+    },
+    "LetThemCall": {
+      "en": "Now let them call for you.",
+      "pt": "Agora deixe que eles chamem por você."
+    },
+    "NoMoreSecondChances": {
+      "en": "No more second chances.",
+      "pt": "Chega de segundas chances."
+    },
+    "SavedThem": {
+      "en": "You saved them once.",
+      "pt": "Você os salvou uma vez."
+    },
+    "ThankYou": {
+      "en": "This is the conclusion of this journey.\nEven though the Hero did not, you made\nit until the end. Thank you for playing.",
+      "pt": "Aqui termina esta jornada. Mesmo que\no Herói não tenha chegado, você foi\naté o fim. Obrigado por jogar."
+    },
+    "Wake": {
+      "en": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Link! Get up! You have to get out of the\nSacred Realm!",
+      "pt": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Link! Acorda! Você precisa sair do\nDomínio Sagrado!"
+    },
+    "WhatIf": {
+      "en": "Okay, here we go.",
+      "pt": "Tá, vamos lá."
+    },
+    "ZeldasTriforce": {
+      "en": "With two pieces of the Triforce in\nmy possession, only Zelda's is\nmissing. She will be an easy target.",
+      "pt": "Com duas partes da Triforça em meu\npoder, só falta a da Zelda. Ela será\num alvo fácil."
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmFinalWarning.msbt": {
+    "EndWarning": {
+      "en": "This is your end, \"Hero\".",
+      "pt": "Este é o seu fim, \"Herói\"."
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmKnockdown.msbt": {
+    "GetUp": {
+      "en": "Get up, then.",
+      "pt": "Levante, então."
+    },
+    "Promises": {
+      "en": "How faithfully you keep promises\nthey never made.",
+      "pt": "Com que fidelidade você cumpre promessas\nque eles nunca fizeram."
+    },
+    "StillFighting": {
+      "en": "Still fighting for them...",
+      "pt": "Ainda lutando por eles..."
+    },
+    "Waiting": {
+      "en": "They’re all waiting for you.",
+      "pt": "Todos estão esperando por você."
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmNaviHint.msbt": {
+    "Hint": {
+      "en": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Ganondorf... he tricked us.\nLet's finish him once and for all!",
+      "pt": "{t:3.0:130100}{t:4.0:0c00417474656e74696f6e5f303000}Ganondorf... ele nos enganou.\nVamos acabar com ele de uma vez por todas!"
+    }
+  },
+  "EventFlowMsg/LightTemple_RealmWound.msbt": {
+    "Wounded": {
+      "en": "No! You will not make me kneel again!",
+      "pt": "Não! Você não vai me fazer ajoelhar de novo!"
+    }
+  },
+  "EventFlowMsg/LightTemple_SagePortraitHint.msbt": {
+    "Hint": {
+      "en": "This floor hides two false memories.\nUse Nayru's Love to change age\nand explore as a child and an adult.",
+      "pt": "Este andar esconde duas memórias falsas.\nUsar o Amor de Nayru muda sua idade:\nexplore como criança e como adulto."
+    }
+  },
+  "EventFlowMsg/LightTemple_Sheik.msbt": {
+    "Again": {
+      "en": "So why go through it again?\nWhat are you hoping will change?",
+      "pt": "Então por que passar por isso de novo?\nO que você espera que mude?"
+    },
+    "Awkward": {
+      "en": "Well, this is awkward.",
+      "pt": "Bom, que constrangedor."
+    },
+    "DoingThis": {
+      "en": "Why are we even doing this?",
+      "pt": "Por que a gente tá fazendo isso, afinal?"
+    },
+    "GoAlready": {
+      "en": "Oh, just go already...",
+      "pt": "Ah, vai logo..."
+    },
+    "GuardTheSeal": {
+      "en": "Far below lies the entrance to\nthe Sacred Realm. You must reach\nit so Ganon's seal never breaks.",
+      "pt": "Bem lá embaixo fica a entrada do\nDomínio Sagrado. Você precisa chegar\nlá pro selo de Ganon nunca se romper."
+    },
+    "OpenBothChests": {
+      "en": "Open both chests beside me, Link.\nThe two upgrades will prepare you\nfor the tests in the Temple of Light.",
+      "pt": "Abra os dois baús ao meu lado, Link.\nOs dois aprimoramentos vão te preparar\npros testes do Templo da Luz."
+    },
+    "Scheme": {
+      "en": "You already know this is all an\nillusion. You know whose scheme it is.",
+      "pt": "Você já sabe que isso tudo é uma\nilusão. Sabe de quem é o plano."
+    },
+    "StairsAreOpen": {
+      "en": "The stairs are open, Link.\nSage's Help will serve you well below.",
+      "pt": "A escada está aberta, Link.\nA Ajuda do Sábio vai te servir bem lá embaixo."
+    },
+    "Talk_01": {
+      "en": "This temple takes a different\nshape for everyone who enters.\nThis journey is yours alone, Link.",
+      "pt": "Este templo toma uma forma diferente\npra cada um que entra. Esta jornada\né só sua, Link."
+    },
+    "Talk_02": {
+      "en": "On the road to the Sacred Realm,\nyou'll see familiar faces and\nmoments you thought you'd forgotten.",
+      "pt": "No caminho pro Domínio Sagrado, você vai\nver rostos familiares e momentos\nque achava ter esquecido."
+    },
+    "Talk_03": {
+      "en": "The temple tests your awareness.\nThink on what you remember, and\nwhat you only wish had happened.",
+      "pt": "O templo testa a sua percepção. Pense no\nque você lembra e no que só\ngostaria que tivesse acontecido."
+    },
+    "Talk_04": {
+      "en": "The Sages can lend you their strength.\nCall upon your friends\nwhen you need them.",
+      "pt": "Os sábios podem te emprestar a força deles.\nChame seus amigos\nquando precisar deles."
+    },
+    "TempleOfLight": {
+      "en": "This is the Temple of Light, Link.\nThe Temple of Time was built above\nus to keep this place safe.",
+      "pt": "Este é o Templo da Luz, Link.\nO Templo do Tempo foi construído acima\nde nós pra proteger este lugar."
+    }
+  },
+  "EventFlowMsg/LightTemple_ZeldaAdult.msbt": {
+    "AdultHelp": {
+      "en": "When two switches must be held,\ncall on Sage's Help. A friend\nwill stand where you cast it.",
+      "pt": "Quando dois interruptores precisarem ser\nsegurados, peça a Ajuda do Sábio. Um amigo\nvai ficar no lugar onde você a invocar."
+    },
+    "AdultLink": {
+      "en": "The years gave us so few moments,\nLink. Yet I would know your heart\nin any age.",
+      "pt": "Os anos nos deram tão poucos momentos, Link.\nMesmo assim, eu reconheceria o seu coração\nem qualquer idade."
+    },
+    "AdultShadow": {
+      "en": "I can only reach you as an echo.\nBreak the dark presence's hold,\nand the way forward will open.",
+      "pt": "Só consigo alcançar você como um eco.\nQuebre o domínio da presença sombria,\ne o caminho adiante vai se abrir."
+    },
+    "ChildHelp": {
+      "en": "Call on Sage's Help through\nNayru's Love. A friend will hold\na switch while you go ahead.",
+      "pt": "Peça a Ajuda do Sábio com o Amor de Nayru.\nUm amigo vai segurar um interruptor\nenquanto você segue em frente."
+    },
+    "ChildLink": {
+      "en": "I remember you in the courtyard,\nLink. I have carried the courage\nyou gave me ever since.",
+      "pt": "Eu me lembro de você no pátio, Link.\nDesde então, carrego comigo a coragem\nque você me deu."
+    },
+    "ChildShadow": {
+      "en": "There is a shadow here that wants\nyou to doubt your own heart.\nBreak its hold, and the way opens.",
+      "pt": "Tem uma sombra aqui que quer que você duvide\ndo seu próprio coração. Quebre o domínio dela,\ne o caminho vai se abrir."
+    },
+    "Reflection": {
+      "en": "Am I real or are you?",
+      "pt": "Eu sou real ou é você?"
+    }
+  },
+  "EventFlowMsg/LightTemple_ZeldaChild.msbt": {
+    "AdultClue": {
+      "en": "On each floor below, catch one\nlie as a grown-up and one as\na child. I'll be cheering for you.",
+      "pt": "Em cada andar lá embaixo, pegue uma mentira\ncomo adulto e outra como criança.\nVou torcer por você!"
+    },
+    "AdultLink": {
+      "en": "Link? Oh! You got so tall.\nDo you still get scared sometimes?\nI do. Please come back safe.",
+      "pt": "Link? Ah! Como você cresceu.\nVocê ainda sente medo às vezes?\nEu sinto. Volte são e salvo, por favor."
+    },
+    "ChildClue": {
+      "en": "On each floor below, catch one\nlie as a kid and one when you're\ngrown up. I know you can do it!",
+      "pt": "Em cada andar lá embaixo, pegue uma mentira\ncomo criança e outra quando for adulto.\nEu sei que você consegue!"
+    },
+    "ChildLink": {
+      "en": "Link! When we get out, let's\ncatch a frog in the castle moat.\nJust think how high it'll jump!",
+      "pt": "Link! Quando a gente sair daqui, vamos\npegar uma rã no fosso do castelo.\nImagina só até onde ela vai pular!"
+    },
+    "Reflection": {
+      "en": "Am I real or are you?",
+      "pt": "Eu sou real ou é você?"
+    }
+  },
+  "EventFlowMsg/LightTemple_ZoraMemory002.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_ZoraMemory004.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_ZoraMemory005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "You made it back in time.\nThe Domain never froze, and Ruto\nis waiting with Lord Jabu-Jabu.",
+      "pt": "Você voltou a tempo.\nO Reino Zora nunca congelou, e a Ruto\ntá esperando com o Lorde Jabu-Jabu."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_ZoraMemory007.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/LightTemple_ZoraMemoryKing.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "False": {
+      "en": "Ruto is safe, lad. She came home\nall on her own. You won't have to\ngo inside Lord Jabu-Jabu.",
+      "pt": "A Ruto está a salvo, rapaz. Voltou pra casa\nsozinha. Você não vai precisar entrar no\nLorde Jabu-Jabu."
+    },
+    "Unknown": {
+      "en": "I don't know you.",
+      "pt": "Eu não te conheço."
+    }
+  },
+  "EventFlowMsg/MansionGarden_BattleExit.msbt": {
+    "0001": {
+      "en": "Return to Kakariko",
+      "pt": "Voltar a Kakariko"
+    },
+    "0002": {
+      "en": "Keep fighting",
+      "pt": "Continuar lutando"
+    },
+    "Prompt": {
+      "en": "Leaving will end this battle for now.\nTo fight again, check the torch by\nthe hedge when you return.",
+      "pt": "Sair vai encerrar esta batalha por ora.\nPra lutar de novo, examine a tocha\nao lado da cerca viva quando voltar."
+    }
+  },
+  "EventFlowMsg/MansionGarden_Darunia.msbt": {
+    "Ready": {
+      "en": "My people are rebuilding, brother;\nlet’s make sure they’re building\nsomething that will last.",
+      "pt": "Meu povo está reconstruindo, irmão;\nvamos garantir que construam\nalgo que dure."
+    }
+  },
+  "EventFlowMsg/MansionGarden_FightTorch.msbt": {
+    "0001": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0002": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "Prompt": {
+      "en": "Start fight?",
+      "pt": "Começar a luta?"
+    }
+  },
+  "EventFlowMsg/MansionGarden_Impa.msbt": {
+    "Ready": {
+      "en": "You have already given so much, Link;\nwhen the way opens, let us guide\nyou through what remains.",
+      "pt": "Você já deu tanto, Link; quando o caminho\nse abrir, deixe que a gente guie você\npelo que resta."
+    }
+  },
+  "EventFlowMsg/MansionGarden_Nabooru.msbt": {
+    "Ready": {
+      "en": "I know Ganondorf, Link; a man like that\nonly needs us to grow careless once.",
+      "pt": "Eu conheço o Ganondorf, Link; um homem\ncomo ele só precisa que a gente\nse descuide uma vez."
+    }
+  },
+  "EventFlowMsg/MansionGarden_Rauru.msbt": {
+    "Ready": {
+      "en": "The seal is weakening, Link; you must\nhelp us restore it from within, before\nthe peace you won is lost.",
+      "pt": "O selo está enfraquecendo, Link; você precisa\nnos ajudar a restaurar o selo por dentro,\nantes que a paz que você conquistou se perca."
+    }
+  },
+  "EventFlowMsg/MansionGarden_ResetPot.msbt": {
+    "0001": {
+      "en": "Reset",
+      "pt": "Reiniciar"
+    },
+    "0002": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "Prompt": {
+      "en": "Reset the gardens and the Temple?",
+      "pt": "Reiniciar os jardins e o Templo?"
+    }
+  },
+  "EventFlowMsg/MansionGarden_Ruto.msbt": {
+    "Ready": {
+      "en": "I will not let my people suffer beneath\nthe ice again, Link, but I need your help\nto keep that promise.",
+      "pt": "Não vou deixar meu povo sofrer debaixo\ndo gelo de novo, Link, mas preciso da sua\najuda pra cumprir essa promessa."
+    }
+  },
+  "EventFlowMsg/MansionGarden_Saria.msbt": {
+    "Ready": {
+      "en": "The forest has only just begun to sing\nagain, Link; please help us keep it\nthat way.",
+      "pt": "A floresta acabou de voltar a cantar,\nLink; por favor, ajude a gente a\nmanter ela assim."
+    }
+  },
+  "EventFlowMsg/MansionGarden_SealedSagesHelp.msbt": {
+    "0001": {
+      "en": "Change Age.",
+      "pt": "Mudar de idade."
+    },
+    "0002": {
+      "en": "Sage's Help.",
+      "pt": "Ajuda do Sábio."
+    },
+    "0003": {
+      "en": "Protect me.",
+      "pt": "Me proteja."
+    },
+    "0004": {
+      "en": "Cancel.",
+      "pt": "Cancelar."
+    },
+    "AllHere": {
+      "en": "Everyone's here!",
+      "pt": "Estão todos aqui!"
+    },
+    "Prompt": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptAge": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptBoth": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    },
+    "PromptSage": {
+      "en": "Use Nayru's Love?",
+      "pt": "Usar o Amor de Nayru?"
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueDarunia.msbt": {
+    "Afterward": {
+      "en": "I tried to dance with her once.\nI sank. I think I'll leave the\ndancing to the two of them.",
+      "pt": "Tentei dançar com ela uma vez.\nAfundei. Acho que deixo a dança\npra esses dois."
+    },
+    "Confidence": {
+      "en": "She used to complain he was slow.\nNow she takes the steps at his pace.\nHe wakes up laughing.",
+      "pt": "Ela vivia reclamando que ele era lento.\nAgora ela dança no ritmo dele.\nEle acorda rindo."
+    },
+    "Secret": {
+      "en": "Little Brother, did you know\nRuto still dances? Her father\nsays she visits him in his dreams.",
+      "pt": "Irmãozinho, você sabia que a Ruto\nainda dança? O pai dela diz\nque ela o visita nos sonhos."
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueImpa.msbt": {
+    "Afterward": {
+      "en": "Saria says it was a firefly.\nI have yet to meet a firefly\nthat knows the way home.",
+      "pt": "A Saria diz que era um vaga-lume.\nAinda não conheci vaga-lume\nque saiba o caminho de casa."
+    },
+    "Confidence": {
+      "en": "A traveler once told me she\nfollowed a green flicker out\nof the woods just before dawn.",
+      "pt": "Um viajante me contou que ela seguiu\numa luz verde piscando pra fora do\nbosque, pouco antes do amanhecer."
+    },
+    "Secret": {
+      "en": "Saria used to listen for footsteps\nlong after everyone had gone home.\nShe still does, you know.",
+      "pt": "A Saria ficava ouvindo passos muito depois\nde todo mundo ir pra casa.\nEla ainda faz isso, sabe."
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueNabooru.msbt": {
+    "Afterward": {
+      "en": "That was Rauru, all right. Even\nin a dream he'd make you sit\nthrough the whole lesson.",
+      "pt": "Era o Rauru, com certeza. Até\nnum sonho ele faz você ouvir\na aula inteira."
+    },
+    "Confidence": {
+      "en": "He taught her to read the stars.\nShe got her sister home and swore\nhe had eyebrows like tents.",
+      "pt": "Ele ensinou ela a ler as estrelas.\nEla levou a irmã pra casa e jurou que\nele tinha sobrancelhas que nem tendas."
+    },
+    "Secret": {
+      "en": "A Gerudo told me she lost her way\nwith her sister in a sandstorm.\nAn old man found her in a dream.",
+      "pt": "Uma Gerudo me contou que se perdeu\ncom a irmã numa tempestade de areia.\nUm velho a encontrou num sonho."
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueRauru.msbt": {
+    "Afterward": {
+      "en": "You've known me only a few minutes,\nLink. To me, speaking with you\nfeels like greeting an old friend.",
+      "pt": "Você me conhece há poucos minutos,\nLink. Pra mim, falar com você\né como encontrar um velho amigo."
+    },
+    "Confidence": {
+      "en": "He borrowed our voices once.\nLet him call in a voice we love.\nWe will not be fooled again.",
+      "pt": "Ele pegou nossas vozes emprestadas uma vez.\nQue chame com uma voz que amamos.\nNão seremos enganados de novo."
+    },
+    "Secret": {
+      "en": "The Sacred Realm is Ganondorf's\nprison once more. The six sages\nstand watch at its threshold.",
+      "pt": "O Domínio Sagrado voltou a ser a prisão\ndo Ganondorf. Os seis sábios\nvigiam a entrada."
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueRuto.msbt": {
+    "Afterward": {
+      "en": "I sent them both a little current.\nThe river can keep the credit.\nIt owes me a great deal already.",
+      "pt": "Mandei uma correntezinha pras duas.\nO rio pode ficar com o crédito.\nEle já me deve muito."
+    },
+    "Confidence": {
+      "en": "One Zora thanked the river. I was\nabout to take offense when she\nturned back for her friend.",
+      "pt": "Uma Zora agradeceu ao rio. Eu ia me\nofender, até ela voltar pra buscar\na amiga."
+    },
+    "Secret": {
+      "en": "I guide tired swimmers home now.\nA ripple here, a little current\nthere. All very discreet, for me.",
+      "pt": "Agora eu guio nadadores cansados pra casa.\nUma ondulação aqui, uma correntezinha\nali. Tudo muito discreto, pros meus padrões."
+    }
+  },
+  "EventFlowMsg/MansionGarden_TrueSaria.msbt": {
+    "Afterward": {
+      "en": "Sometimes he hums along. Darunia\nhears that part, even from here.\nI think that's enough for him.",
+      "pt": "Às vezes ele cantarola junto. O Darunia\nouve essa parte, até daqui.\nAcho que isso basta pra ele."
+    },
+    "Confidence": {
+      "en": "His boy says there's a hum in\nthe stones by his bed. He thinks\nit's the mountain dreaming.",
+      "pt": "O garoto diz que tem um zumbido nas\npedras perto da cama. Ele acha que é\na montanha sonhando."
+    },
+    "Secret": {
+      "en": "Darunia asked me to teach him\nhow to sing softly. He still tries\nto sing his son to sleep.",
+      "pt": "O Darunia me pediu pra ensinar ele a\ncantar baixinho. Ele ainda tenta\nninar o filho cantando."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_BowlingOperator.msbt": {
+    "Talk_01": {
+      "en": "Oh, it's you! I haven't seen you in years.",
+      "pt": "Ah, é você! Faz anos que eu não te vejo."
+    },
+    "Talk_02": {
+      "en": "Did you take a nap?",
+      "pt": "Tirou uma soneca?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_CarpenterChief.msbt": {
+    "Relocated": {
+      "en": "One of my boys went to Kakariko.\nThe other chose Lake Hylia.\nThey're both waiting for you.",
+      "pt": "Um dos meus garotos foi pra Kakariko.\nO outro escolheu o Lago Hylia.\nOs dois estão esperando você."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_001.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Talk_01": {
+      "en": "Welcome to the fortress, young swordsman. I’m\nin charge while the king is away.",
+      "pt": "Bem-vindo à fortaleza, jovem espadachim. Estou\nno comando enquanto o rei está fora."
+    },
+    "Talk_02": {
+      "en": "Have a look around. Mind the steps, though.\nSome are as big as you!",
+      "pt": "Fique à vontade pra dar uma olhada. Mas cuidado\ncom os degraus: alguns são do seu tamanho!"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_002_Adult.msbt": {
+    "Talk_01": {
+      "en": "You climbed all the way up here? I was\nstarting to think I’d come up just to impress\na vulture.",
+      "pt": "Você subiu até aqui? Eu já tava achando que\ntinha subido só pra impressionar\num abutre."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_003_Adult.msbt": {
+    "Talk_01": {
+      "en": "Does whoever packed your lunch know you’re\ncarrying a sword?",
+      "pt": "Quem arrumou o seu lanche sabe que você\ntá carregando uma espada?"
+    },
+    "Talk_02": {
+      "en": "Horses can keep a secret. Unless you brought\napples. Then the whole yard will know.",
+      "pt": "Cavalo sabe guardar segredo. Menos se você\ntrouxer maçãs. Aí o pátio inteiro\nfica sabendo."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_004.msbt": {
+    "Talk_01": {
+      "en": "The training grounds are closed to kids, even\nwith a Gerudo pass.",
+      "pt": "O campo de treino é fechado pra crianças,\nmesmo com passe Gerudo."
+    },
+    "Talk_02": {
+      "en": "Come back when you’re older. I bet you’ll be\nready then.",
+      "pt": "Volte quando for mais velho. Aposto que\naí você vai estar pronto."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_005.msbt": {
+    "Talk_01": {
+      "en": "I’m supposed to write down anything unusual\nthat happens on my watch.",
+      "pt": "Eu tenho que anotar tudo de incomum que\nacontece no meu turno."
+    },
+    "Talk_02": {
+      "en": "I’ll put down “visiting swordsman.” That’s\nbetter than three pages on the weather.",
+      "pt": "Vou anotar \"espadachim visitante\". É melhor\nque três páginas sobre o clima."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_006.msbt": {
+    "Talk_01": {
+      "en": "Our king’s at the castle today. Ganondorf even\nwore his good cloak.",
+      "pt": "O nosso rei tá no castelo hoje. O Ganondorf\naté vestiu a capa boa dele."
+    },
+    "Talk_02": {
+      "en": "You didn’t hear that from me. You did hear me\nsay you have splendid boots. That much is\ntrue.",
+      "pt": "Você não ouviu isso de mim. Mas me ouviu\ndizer que suas botas são esplêndidas.\nIsso é verdade."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_007.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Talk_01": {
+      "en": "My first time out to the Colossus, I passed\nthe same flag three times.",
+      "pt": "Na minha primeira ida ao Colosso, passei\npela mesma bandeira três vezes."
+    },
+    "Talk_02": {
+      "en": "I’d have sworn I was walking straight. I’d\nalready emptied the sand out of my boots\ntwice!",
+      "pt": "Eu juraria que tava andando reto. Já tinha\ntirado a areia das botas duas vezes!"
+    },
+    "Talk_03": {
+      "en": "At the stone shelter, I let the ghost lead. It\nwas dark by the time I saw the Colossus.",
+      "pt": "No abrigo de pedra, deixei o fantasma guiar.\nJá era noite quando avistei o Colosso."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_008.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Talk_01": {
+      "en": "Welcome to the archery range! Go ahead and\nwatch from here.",
+      "pt": "Bem-vindo ao campo de tiro com arco! Pode\nficar olhando daqui."
+    },
+    "Talk_02": {
+      "en": "Come back when you’re tall enough to aim from\nthe saddle. I’ll save you a target.",
+      "pt": "Volte quando tiver altura pra mirar da\nsela. Vou guardar um alvo pra você."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_009.msbt": {
+    "Talk_01": {
+      "en": "Easy around that bend. Those stones have\ntripped every guard who thought she knew the\nway.",
+      "pt": "Devagar nessa curva. Aquelas pedras já\nfizeram tropeçar toda guarda que achava\nconhecer o caminho."
+    },
+    "Talk_02": {
+      "en": "There you go. Nice and quiet. I could use that\non patrol.",
+      "pt": "Pronto. Bem quietinho. Eu bem que queria\nisso na ronda."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_010.msbt": {
+    "Talk_01": {
+      "en": "I was supposed to look stern all shift. Then\nyou walked in like you owned the place.",
+      "pt": "Eu devia ficar com cara de brava o turno\ntodo. Aí você entrou como se fosse\ndono do lugar."
+    },
+    "Talk_02": {
+      "en": "Tell anyone I smiled and I’ll say the sun was\nin my eyes.",
+      "pt": "Se contar pra alguém que eu sorri, eu digo\nque era o sol nos meus olhos."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_011.msbt": {
+    "Talk_01": {
+      "en": "My partner and I have a bet on who’ll spot\ntrouble first.",
+      "pt": "Eu e minha parceira temos uma aposta de\nquem vai ver confusão primeiro."
+    },
+    "Talk_02": {
+      "en": "You look like you go looking for trouble. Any\ntips for a guard on duty?",
+      "pt": "Você parece o tipo que procura confusão.\nTem alguma dica pra uma guarda de serviço?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_012.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    },
+    "Talk_01": {
+      "en": "Someone taught you to carry that shield right.\nMost people hold theirs like they’re sorry\nit’s there.",
+      "pt": "Alguém te ensinou a carregar esse escudo\ndireito. A maioria segura o seu como se\nestivesse pedindo desculpa por ele."
+    },
+    "Talk_02": {
+      "en": "Keep it handy. It takes a steady arm to go\nfirst.",
+      "pt": "Deixe ele à mão. É preciso braço firme pra\nir primeiro."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_013.msbt": {
+    "Talk_01": {
+      "en": "Give your eyes a moment, little swordsman.\nIt’s dark in here.",
+      "pt": "Dê um tempo pros seus olhos, pequeno\nespadachim. Tá escuro aqui dentro."
+    },
+    "Talk_02": {
+      "en": "I used to count the steps. Now I listen. You’d\nbe surprised what a fortress tells you at\nnight.",
+      "pt": "Eu contava os passos. Agora eu escuto. Você\nse surpreenderia com o que uma fortaleza\nconta à noite."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_014.msbt": {
+    "Talk_01": {
+      "en": "See that door? The lock broke yesterday. The\nthree of us pretended it was a security drill.",
+      "pt": "Tá vendo aquela porta? A tranca quebrou\nontem. Nós três fingimos que era um\ntreinamento de segurança."
+    },
+    "Talk_02": {
+      "en": "It’s very polite of you to believe me. A fine\nquality in a witness.",
+      "pt": "Que educado da sua parte acreditar em mim.\nUma ótima qualidade numa testemunha."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_015.msbt": {
+    "Talk_01": {
+      "en": "If you get lost, follow the torches. We put\nthem there for visitors. And for the captain.",
+      "pt": "Se você se perder, siga as tochas. Colocamos\nelas lá pros visitantes. E pra capitã."
+    },
+    "Talk_02": {
+      "en": "Between us, the visitors usually find their\nway first.",
+      "pt": "Cá entre nós, os visitantes geralmente\nacham o caminho primeiro."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_016.msbt": {
+    "Talk_01": {
+      "en": "I heard your shield scrape the wall two turns\nback.",
+      "pt": "Ouvi seu escudo raspar na parede duas\ncurvas atrás."
+    },
+    "Talk_02": {
+      "en": "You adjusted it, and I didn’t hear a thing.\nMost people don’t learn that fast.",
+      "pt": "Você ajeitou e eu não ouvi nada. A maioria\nnão aprende tão rápido."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_017.msbt": {
+    "Talk_01": {
+      "en": "The trick to standing watch here is to look\nlike you know what’s behind every door.",
+      "pt": "O segredo de ficar de guarda aqui é parecer\nque você sabe o que tem atrás de cada porta."
+    },
+    "Talk_02": {
+      "en": "That’s the face! If my relief’s late, can I\nborrow it?",
+      "pt": "Isso, essa cara! Se quem vai me render\natrasar, posso pegar ela emprestada?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_018.msbt": {
+    "Talk_01": {
+      "en": "Nobody’s supposed to get past me.",
+      "pt": "Ninguém pode passar por mim."
+    },
+    "Talk_02": {
+      "en": "If anyone asks, you slipped past. I have a\nreputation to keep. And I suspect you do, too.",
+      "pt": "Se alguém perguntar, você passou escondido.\nTenho uma reputação a zelar. E desconfio\nque você também."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ChildGerudo_020.msbt": {
+    "Talk_01": {
+      "en": "Well, hello there, handsome shield. Your\nswordsman has excellent taste.",
+      "pt": "Ora, olá, belo escudo. Seu espadachim\ntem um gosto excelente."
+    },
+    "Talk_02": {
+      "en": "Now that’s an entrance. Let’s see if you can\nmake a good exit, too.",
+      "pt": "Isso sim é uma entrada. Vamos ver se você\nconsegue fazer uma boa saída também."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ForestCourtyardOwl.msbt": {
+    "Talk_01": {
+      "en": "Hoo! The woods remember more than\none version of this place.",
+      "pt": "Huuu! A floresta se lembra de mais de\numa versão deste lugar."
+    },
+    "Talk_02": {
+      "en": "In this time, there are two more\nwell-hidden chests.",
+      "pt": "Neste tempo, há mais dois baús\nbem escondidos."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_FortressOwl.msbt": {
+    "Talk_01": {
+      "en": "The Gerudos seem to know\nhow to build stable fences.",
+      "pt": "Os Gerudo parecem saber como\nconstruir cercas resistentes."
+    },
+    "Talk_02": {
+      "en": "You've found quite a curious way\nto trick time and space!",
+      "pt": "Você achou um jeito bem curioso\nde enganar o tempo e o espaço!"
+    },
+    "Talk_03": {
+      "en": "There are two well-hidden chests.",
+      "pt": "Há dois baús bem escondidos."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_GoronNeighbor.msbt": {
+    "Talk_01": {
+      "en": "Don't ask me how I got up here.\nIt was a mess.\nA real team effort.",
+      "pt": "Nem me pergunte como eu vim parar aqui.\nFoi uma bagunça.\nUm verdadeiro trabalho em equipe."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_GoronVisitor.msbt": {
+    "Talk_01": {
+      "en": "I heard there were new homes up here,\nso I rolled down the mountain\nto see for myself. Nice view, huh?",
+      "pt": "Ouvi dizer que tem casas novas aqui em cima,\nentão rolei montanha abaixo pra ver\npessoalmente. Bela vista, né?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_MansionGardenTriforce.msbt": {
+    "0001": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0002": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "MissingNayru": {
+      "en": "Nayru's Love is required.\nTravel to the Temple of Light?",
+      "pt": "É preciso ter o Amor de Nayru.\nIr até o Templo da Luz?"
+    },
+    "Prompt": {
+      "en": "Travel to the Temple of Light?",
+      "pt": "Ir até o Templo da Luz?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_MiddleDoorStuck.msbt": {
+    "Prompt": {
+      "en": "Behind this house are the gardens and the Graveyard Mansion.\nBut it's stuck!",
+      "pt": "Atrás desta casa ficam os jardins e a\nMansão do Cemitério. Mas a porta tá emperrada!"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_PostgameLink.msbt": {
+    "0001": {
+      "en": "Yes.",
+      "pt": "Sim."
+    },
+    "0002": {
+      "en": "Not yet.",
+      "pt": "Ainda não."
+    },
+    "Restore": {
+      "en": "Will you take over again?",
+      "pt": "Você assume de novo?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_PostgameSheik.msbt": {
+    "0001": {
+      "en": "Yes, please.",
+      "pt": "Sim, por favor."
+    },
+    "0002": {
+      "en": "I'm fine.",
+      "pt": "Não precisa."
+    },
+    "Explore": {
+      "en": "Should I explore for a while?",
+      "pt": "Devo explorar um pouco?"
+    },
+    "Talk_01": {
+      "en": "Ganondorf knows my secret now, Link.\nTo the people of Kakariko,\nI am still Sheik.",
+      "pt": "O Ganondorf agora sabe o meu segredo, Link.\nPro povo de Kakariko,\neu ainda sou o Sheik."
+    },
+    "Talk_02": {
+      "en": "I've watched over them for years.\nI would like to tell them the truth,\nbut they have much ahead of them.",
+      "pt": "Faz anos que eu cuido deles.\nEu gostaria de contar a verdade pra eles,\nmas eles têm muito pela frente."
+    },
+    "Talk_03": {
+      "en": "They'll need to trust one another.\nIf I shake that trust now, I only\nmake the road ahead harder for them.",
+      "pt": "Eles vão precisar confiar uns nos outros.\nSe eu abalar essa confiança agora, só\nvou dificultar o caminho deles."
+    },
+    "Talk_04": {
+      "en": "And as for our own plans, Link...\nWhat on earth are we supposed\nto do now?",
+      "pt": "E quanto aos nossos planos, Link...\nO que é que a gente vai fazer\nagora?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_PrototypeCarpenter.msbt": {
+    "9989": {
+      "en": "I can wait...",
+      "pt": "Posso esperar..."
+    },
+    "9990": {
+      "en": "Do it now! (500 rupees)",
+      "pt": "Faça agora! (500 rupias)"
+    },
+    "9991": {
+      "en": "Thanks!",
+      "pt": "Valeu!"
+    },
+    "9995": {
+      "en": "Blueprint A",
+      "pt": "Projeto A"
+    },
+    "9996": {
+      "en": "Blueprint B",
+      "pt": "Projeto B"
+    },
+    "9997": {
+      "en": "Cancel",
+      "pt": "Cancelar"
+    },
+    "9998": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "9999": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "AwaitReturn": {
+      "en": "I'm on it, come back later.\nReally! Leave, and come back.",
+      "pt": "Tô cuidando disso, volta mais tarde.\nSério! Sai da área e depois volta."
+    },
+    "Blink": {
+      "en": "And now I did this in a blink of an eye.",
+      "pt": "E agora fiz isso num piscar de olhos."
+    },
+    "ChoosePlan": {
+      "en": "Wanna have a look at blueprint A or B?",
+      "pt": "Quer dar uma olhada no projeto A ou no B?"
+    },
+    "Decline": {
+      "en": "All right. I'll be here.",
+      "pt": "Beleza. Eu fico por aqui."
+    },
+    "DrainCute": {
+      "en": "That guy was pretty cute.",
+      "pt": "Aquele cara era bem bonitinho."
+    },
+    "DrainDeclined": {
+      "en": "Let me know when you're ready.",
+      "pt": "Me avisa quando estiver pronto."
+    },
+    "DrainPause": {
+      "en": "Hm...",
+      "pt": "Hum..."
+    },
+    "DrainProud": {
+      "en": "Look what we achieved. We can be proud of\nthat. Life is finding its way back to Hyrule.",
+      "pt": "Olha o que a gente conseguiu. Dá pra\nter orgulho disso. A vida tá voltando\npra Hyrule."
+    },
+    "DrainRestored": {
+      "en": "\"Time passes, people move...\nThe clear water's surface reflects\ngrowth.\"",
+      "pt": "\"O tempo passa, as pessoas seguem...\nA superfície da água clara reflete\no crescimento.\""
+    },
+    "DrainSpeech": {
+      "en": "A guy passing through here\nmumbled something like this, like\nhe was practicing a speech.",
+      "pt": "Um cara que passou por aqui\nmurmurou algo assim, como se\nestivesse ensaiando um discurso."
+    },
+    "DrainWait": {
+      "en": "I'll clear the channel. Take a walk\nand see it flow when you come back.",
+      "pt": "Vou desobstruir o canal. Dá uma volta e\nvê a água correr quando voltar."
+    },
+    "FireChestKey": {
+      "en": "Here, take the key to the chest\nbeside me. I've been saving it\nfor when the work was done.",
+      "pt": "Toma, pega a chave do baú aqui\nao meu lado. Eu guardei pra quando\no trabalho acabasse."
+    },
+    "FireChestReminder": {
+      "en": "The key I gave you opens the\nchest right beside me.",
+      "pt": "A chave que te dei abre o baú\nbem aqui do meu lado."
+    },
+    "FireTempleReminder": {
+      "en": "Try your new waypoint as a child. Take the\nlift by the scarecrow, then climb to the top.\nHurry in that heat!",
+      "pt": "Teste seu novo destino como criança. Pegue\no elevador perto do espantalho e suba até\no topo. Depressa nesse calor!"
+    },
+    "NeedPlan": {
+      "en": "Bring me a blueprint and I can get to work.",
+      "pt": "Me traz um projeto e eu começo a trabalhar.{t:0.4:}Não sabe por onde começar? Com o Vento de\nFarore, vai no selo da floresta aqui da praça\ne imagina folhas sussurrando nele.{t:0.4:}Ele te leva pra casa macabra no meio da\nfloresta. Lá tem o que abre destinos novos\npro Vento de Farore. Os projetos tão por lá."
+    },
+    "NeedRemainingPlan": {
+      "en": "There's one more blueprint out there.\nI'd like to get my hands on it.",
+      "pt": "Ainda tem mais um projeto por aí.\nEu adoraria pôr as mãos nele.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Um dos projetos só uma\ncriança alcança; o outro, só um adulto."
+    },
+    "NeedRupees": {
+      "en": "Sorry, but you don't have that much money on\nyou.",
+      "pt": "Foi mal, mas você não tem dinheiro suficiente."
+    },
+    "OfferA": {
+      "en": "Want me to build an easy way to reach\nthe upper level?",
+      "pt": "Quer que eu construa um jeito fácil de\nchegar à parte de cima?"
+    },
+    "OfferB": {
+      "en": "Want me to build proper houses\nfor people to live in?",
+      "pt": "Quer que eu construa casas de verdade\npra as pessoas morarem?"
+    },
+    "OfferDrain": {
+      "en": "Blueprint E shows how to repair\nthe old drain. Shall we bring a\nbit of life back to the village?",
+      "pt": "O projeto E mostra como consertar o\nescoamento antigo. Vamos trazer um pouco\nde vida de volta pra vila?"
+    },
+    "PedestalIntro": {
+      "en": "Thanks for saving me from the\nGerudo women. The forest seal did\nnothing until I learned its secret.",
+      "pt": "Valeu por me salvar daquelas Gerudo.\nO selo da floresta não fazia nada\naté eu descobrir o segredo dele."
+    },
+    "PedestalPassage": {
+      "en": "Knowing the secret lets you pass.\nTake this secret with you\nfor <c3>all time</c>.",
+      "pt": "Quem sabe o segredo consegue passar.\nLeve esse segredo com você\n<c3>para sempre</c>."
+    },
+    "PedestalSecret": {
+      "en": "Think of rustling leaves on the seal.\nIt'll take you to a <c3>spooky house</c>\nin the middle of the forest.",
+      "pt": "Imagine folhas sussurrando no selo.\nEle te leva a uma <c3>casa macabra</c>\nno meio da floresta."
+    },
+    "PedestalTiming": {
+      "en": "It seems like you've already been\nthere. Why go there again? Maybe\n<c3>now</c> is not the right time for that?",
+      "pt": "Parece que você já esteve lá. Pra que\nvoltar? Talvez <c3>agora</c> não seja\no momento certo pra isso?"
+    },
+    "Proud": {
+      "en": "I'm pretty proud of myself.",
+      "pt": "Tô bem orgulhoso de mim."
+    },
+    "ShootingGallery": {
+      "en": "It took six years to finish the shooting\ngallery.",
+      "pt": "Levei seis anos pra terminar o\nEstande de Tiro."
+    },
+    "WaitConfirmed": {
+      "en": "See you when it's done.",
+      "pt": "Te vejo quando estiver pronto."
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_TreasureOwner.msbt": {
+    "Talk_01": {
+      "en": "Do you like your new piercing?",
+      "pt": "Gostou do seu piercing novo?"
+    },
+    "Talk_02": {
+      "en": "The old man’s request was a little odd. The\npay was good, though.",
+      "pt": "O pedido do velho foi meio estranho. Mas\no pagamento foi bom."
+    },
+    "Talk_03": {
+      "en": "Do you... like it?",
+      "pt": "Você... gostou?"
+    }
+  },
+  "EventFlowMsg/MarketRowWindmill_ZeldaGuide.msbt": {
+    "Blocked": {
+      "en": "The way ahead is still blocked.\nA skilled carpenter might help\nyou reach the door, Link.",
+      "pt": "O caminho à frente ainda está bloqueado.\nUm carpinteiro habilidoso talvez ajude\nvocê a chegar à porta, Link."
+    },
+    "Open": {
+      "en": "Take the middle door, Link.\nIt will open onto the garden.\nThe others are waiting there.",
+      "pt": "Entre pela porta do meio, Link.\nEla dá para o jardim.\nOs outros estão esperando lá."
+    },
+    "Square": {
+      "en": "Link, come to the well.\nThere is something I need\nto show you.",
+      "pt": "Link, venha até o poço.\nTem uma coisa que preciso\nte mostrar."
+    },
+    "Well": {
+      "en": "Look to the terrace beside the\nwindmill, Link. I'll meet you at\nthe corner above the village.",
+      "pt": "Olhe para o terraço ao lado do\nmoinho, Link. Encontro você na\nesquina acima da vila."
+    }
+  },
+  "EventFlowMsg/Npc_DekuTreeChild.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Gerudo_001.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Gerudo_005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Gerudo_008.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Gerudo_012.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_001_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_001_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_003_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_003_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_004_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_004_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_005_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Goron_011_Shop_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_002_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_004_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_005_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_010_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_012_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_Fado_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Kokiri_Mido_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_SkullKid_Child.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_002.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_002_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_004.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_004_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_005.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_007.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_007_Adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/Npc_Zora_KingZora_adult.msbt": {
+    "0091": {
+      "en": "That sounds familiar.",
+      "pt": "Parece familiar."
+    },
+    "0092": {
+      "en": "Expose the false memory.",
+      "pt": "Expor a memória falsa."
+    }
+  },
+  "EventFlowMsg/WarpEvent.msbt": {
+    "0004": {
+      "en": "Bottom of the Well.",
+      "pt": "Fundo do poço."
+    },
+    "0005": {
+      "en": "Shadow Temple.",
+      "pt": "Templo das Sombras."
+    },
+    "0006": {
+      "en": "Spirit Temple.",
+      "pt": "Templo do Espírito."
+    },
+    "0007": {
+      "en": "Inside the Deku Tree.",
+      "pt": "Interior da Árvore Deko."
+    },
+    "0008": {
+      "en": "Waypoints.",
+      "pt": "Destinos."
+    },
+    "0009": {
+      "en": "More Waypoints.",
+      "pt": "Mais destinos."
+    },
+    "0010": {
+      "en": "Back.",
+      "pt": "Voltar."
+    },
+    "0011": {
+      "en": "Fire Temple.",
+      "pt": "Templo do Fogo."
+    },
+    "0012": {
+      "en": "Yes",
+      "pt": "Sim"
+    },
+    "0013": {
+      "en": "No",
+      "pt": "Não"
+    },
+    "0020": {
+      "en": "Show or hide projects",
+      "pt": "Mostrar ou ocultar obras"
+    },
+    "0021": {
+      "en": "Reset the sidequest",
+      "pt": "Reiniciar a missão paralela"
+    },
+    "0022": {
+      "en": "Kakariko water",
+      "pt": "Água de Kakariko"
+    },
+    "0023": {
+      "en": "Kakariko elevator",
+      "pt": "Elevador de Kakariko"
+    },
+    "0024": {
+      "en": "Lakeside Sunrise Housing",
+      "pt": "Casas do Nascer do Sol"
+    },
+    "0025": {
+      "en": "Show",
+      "pt": "Mostrar"
+    },
+    "0026": {
+      "en": "Hide",
+      "pt": "Ocultar"
+    },
+    "CarpenterPedestal": {
+      "en": "Carpenter projects",
+      "pt": "Obras do carpinteiro"
+    },
+    "DisplayElevator": {
+      "en": "Show or hide the Kakariko elevator?",
+      "pt": "Mostrar ou ocultar o elevador de Kakariko?"
+    },
+    "DisplayLab": {
+      "en": "Show or hide Lakeside Sunrise Housing?",
+      "pt": "Mostrar ou ocultar as Casas do Nascer do Sol?"
+    },
+    "DisplayWater": {
+      "en": "Show or hide Kakariko water?",
+      "pt": "Mostrar ou ocultar a água de Kakariko?"
+    },
+    "ForestPad": {
+      "en": "Travel to Forest Temple?",
+      "pt": "Viajar para o Templo da Floresta?"
+    },
+    "GerudoPad": {
+      "en": "Travel to Gerudo Fortress?",
+      "pt": "Viajar para a Fortaleza Gerudo?"
+    },
+    "ProjectVisibility": {
+      "en": "Choose a project to show or hide.",
+      "pt": "Escolha uma obra pra mostrar ou ocultar."
+    },
+    "QuestReset": {
+      "en": "Reset the carpenter sidequest?",
+      "pt": "Reiniciar a missão paralela do carpinteiro?"
+    },
+    "QuestResetConfirm": {
+      "en": "Reset both carpenters’ projects,\nrewards, and boss encounters?",
+      "pt": "Reiniciar as obras, as recompensas e os\nencontros com chefes dos dois carpinteiros?"
+    },
+    "ReturnKakariko": {
+      "en": "Travel to Kakariko Village?",
+      "pt": "Viajar para a Vila Kakariko?"
+    },
+    "ReturnLake": {
+      "en": "Travel to Lake Hylia?",
+      "pt": "Viajar para o Lago Hylia?"
+    },
+    "ReturnTempleOfTime": {
+      "en": "Travel to the Temple of Time?",
+      "pt": "Viajar para o Templo do Tempo?"
+    },
+    "ShadowFerrySail": {
+      "en": "Set sail?",
+      "pt": "Zarpar?"
+    },
+    "Talk_08": {
+      "en": "Use Farore's Wind?",
+      "pt": "Usar o Vento de Farore?"
+    },
+    "Talk_09": {
+      "en": "Choose a waypoint.",
+      "pt": "Escolha um destino."
+    }
+  },
+  "LocationMsg/Location.msbt": {
+    "LakeHyliaHousing_CommunityHall": {
+      "en": "Lake Hylia Hall",
+      "pt": "Salão do Lago Hylia"
+    },
+    "LightTemple": {
+      "en": "Temple of Light",
+      "pt": "Templo da Luz"
+    },
+    "MarketRowWindmill_MansionGarden": {
+      "en": "Mansion Garden",
+      "pt": "Jardim da Mansão"
+    }
+  }
+}
