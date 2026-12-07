@@ -22,8 +22,8 @@ INTRO_PAGES = (
     'Something tender.',
     'Fresh meat. Hehehehehe!',
 )
-EVENT_DONOR = 'ForestTemple_SageOfForest_StartingElevator'
-INTRO_EVENT_DONOR = 'Dm_SY_BancChangeGo'
+EVENT_DONOR = 'Dm_SY_BancChangeGo'
+INTRO_EVENT_DONOR = EVENT_DONOR
 INTRO_FLAG = 'HousingEncounter_FerryWitchesIntro'
 REVEAL_FRAMES = 100.
 LEAVE_FLAG = 'HousingEncounter_FerryWitchesLeave'
@@ -208,13 +208,25 @@ def compile_assets(romfs, destination, departure_flag):
                           brain_nodes, ranged, warp, schedule, animation, generic[233],
                           manager, ship_nodes, rock))
 
-    def system_text(chart):
+    def system_text(chart, *, farewell=False):
         speaker, = chart.actors
         speaker.identifier = ActorIdentifier('SystemTextNPC')
         del speaker.params.data['ExceptionalBindType']
+        if farewell:
+            from evfl.util import make_index
+            import outfit_state
+            from waystone_travel import EventGraph
+
+            graph = EventGraph(chart)
+            entry, = chart.entry_points
+            link = graph.switch('CheckLinkOutfit', 'GameDataActor', 'EventQueryIsGameDataBool',
+                                {1: entry.main_event.v}, {'GameDataName': outfit_state.ACTIVE, 'Index': -1})
+            child = graph.switch('CheckChildLink', 'Player_Event', 'EventQueryPlayerIsChild', {0: link})
+            entry.main_event = make_index(child)
 
     for actor, pages in ((INTRO, INTRO_PAGES), (SPEECH, PAGES)):
-        binary = talk.flowchart(actor, talk.message_file(actor), talk.pages_table(pages), configure=system_text)
+        binary = talk.flowchart(actor, talk.message_file(actor), talk.pages_table(pages),
+                                configure=lambda chart: system_text(chart, farewell=actor == SPEECH))
         (destination / Path(talk.flow_path(actor)).name).write_bytes(binary)
     return waves
 

@@ -47,6 +47,10 @@ WAIT = 'EventWaitCreationFinishedEquipment'
 CHILD_ARRIVAL = 'Housing_ChildZeldaArrival'
 ADULT_ARRIVAL = 'Housing_AdultSheikArrival'
 ARRIVALS = (CHILD_ARRIVAL, ADULT_ARRIVAL)
+CHILD_SONG_ARRIVAL = 'Housing_ChildLakesideSongArrival'
+ADULT_SONG_ARRIVAL = 'Housing_AdultLakesideSongArrival'
+SONG_ARRIVALS = (CHILD_SONG_ARRIVAL, ADULT_SONG_ARRIVAL)
+OUTFIT_FADE = {'Color': 0, 'IsWaitEnd': True, 'IsNoPlayAnime': False, 'Length': 1}
 
 
 def preference(tunic):
@@ -89,8 +93,7 @@ def adult_torso(event, name, armors, following):
 
 
 def change_here(event, name, *, is_child, active):
-    fade = {'Color': 0, 'IsWaitEnd': True, 'IsNoPlayAnime': False, 'Length': 1}
-    reveal = event.action(name + 'Reveal', 'UISystemActor', 'EventEventFadeIn', fade)
+    reveal = event.action(name + 'Reveal', 'UISystemActor', 'EventEventFadeIn', OUTFIT_FADE.copy())
     hold = event.action(name + 'HoldBlack', 'GameSystemActor', 'EventWait',
                         {'Frames': 60, 'IsWaitEnd': True}, reveal)
     end = write_flag(event, name + 'Finish', SWAPPING, False, hold)
@@ -104,7 +107,7 @@ def change_here(event, name, *, is_child, active):
         if active:
             change = remember_adult_tunic(event, name, change)
     start = write_flag(event, name + 'Begin', SWAPPING, True, change)
-    blackout = event.action(name + 'Fade', 'UISystemActor', 'EventEventFadeOut', fade, start)
+    blackout = event.action(name + 'Fade', 'UISystemActor', 'EventEventFadeOut', OUTFIT_FADE.copy(), start)
     # Choosing the character already in play preserves its current equipment.
     return event.switch(name + 'NeedsChange', 'GameDataActor', 'EventQueryIsGameDataBool',
                         {int(active): blackout}, {'GameDataName': ACTIVE, 'Index': -1})

@@ -619,8 +619,8 @@ def build(romfs, out, *, require_lakeside_song=False):
         stock_ocarina = raw(ocarina)
         ocarina_flow = waystone_travel.patch_song(
             stock_ocarina, character_talk.message_file(fairy_waystone.STONE),
-            child_arrival_event=character_talk.event_name(outfit_state.CHILD_ARRIVAL),
-            adult_arrival_event=character_talk.event_name(outfit_state.ADULT_ARRIVAL))
+            child_arrival_event=character_talk.event_name(outfit_state.CHILD_SONG_ARRIVAL),
+            adult_arrival_event=character_talk.event_name(outfit_state.ADULT_SONG_ARRIVAL))
         lake['maps'][ocarina] = ocarina_flow
         resource.need(ocarina, len(ocarina_flow) + max(resource.get(ocarina) - len(stock_ocarina), SCENE_PARSE_HEADROOM))
     farore_well.add(village, lake, shared, resource, raw, scene_path, banc_path, api,

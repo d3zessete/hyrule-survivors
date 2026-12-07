@@ -1,7 +1,6 @@
 """Bring the owned horse to the lake after the destination has loaded."""
 
 import io
-import math
 
 import carpenter_flags as flags
 import lake_epona_shore as shore
@@ -28,15 +27,6 @@ AGE_SEQUENCES = (SAVE_LOAD, SCENE_LOAD)
 SONG_FLOW = 'Event/EventFlow/Dm_SY_Ocarina_EponaSong.bfevfl.zs'
 
 
-def arrival_transform(config, stone, api, *, adult=False):
-    offset = config['epona']['adult_right_offset_m' if adult else 'right_offset_m']
-    position = api.local_offset([stone['position'][0], config['ground_y'], stone['position'][2]],
-                                stone['rotation'], [offset, .03, 0.])
-    # Keep the new heading independent of the side of the stone we park on.
-    yaw = math.degrees(stone['rotation'][1]) + config['epona']['turn_degrees']
-    return position, (yaw + 180.) % 360. - 180.
-
-
 def ranch_expression(stock_expressions):
     expressions = {entry['Hash']: entry['Values'] for entry in stock_expressions}
     ranch = expressions[flags.name_hash(RANCH_UNLOCK)]
@@ -44,27 +34,12 @@ def ranch_expression(stock_expressions):
     return [*map(tuple, ranch), *map(tuple, earned), (5,), (3,)]
 
 
-def summon_at_stone(graph, position, yaw, following, *, horse_actor=ADULT):
-    from evfl.common import ActorIdentifier
-
-    # Use the same named instance and participation sequence as
-    # Dm_SY_BancChangeArrive.WaitingEpona_WarpIfClose.
-    horse = graph.actor(horse_actor)
-    horse.identifier = ActorIdentifier(horse_actor, horse_actor + '_Owned')
-    horse.params.data['EventMemberCreateMethod'] = 3
-    park = graph.action('ParkOwnedEpona', horse_actor, 'EventWarpToTargetPosAndRot',
-                        {'IsWaitEnd': True, 'Position': position, 'YAngle': yaw, 'ClothWarpMode': -1}, following)
-    participate = graph.action('BindOwnedEpona', horse_actor, 'EventTriggerParticipateEvent', {}, park)
-    # Let the loading fade finish even if the native horse request finds no valid spawn.
-    ready = following
-    for attempt in reversed(range(12)):
-        nearby = graph.switch(f'CheckOwnedEpona{attempt}', 'GameSystemActor',
-                              'EventQueryIsOwnedHorseInCurrentScene', {0: participate, 1: ready})
-        ready = graph.action(f'WaitForOwnedEpona{attempt}', 'GameSystemActor', 'EventWait',
-                             {'IsWaitEnd': True, 'Frames': 15}, nearby)
+def summon_at_arrival(graph, following):
+    # The crossing gives the stock call room to find its own approach. Do
+    # not bind or warp the horse to a fixed point during the arrival fade.
     caller = {'CallerActorName': 'Player_Event', 'CallerInstanceName': ''}
     summon = graph.action('SummonOwnedEpona', 'GameSystemActor', 'EventCreateAndCallOwnedHorse',
-                          dict(caller, IsWaitEnd=False), ready)
+                          dict(caller, IsWaitEnd=False), following)
     allow_prepare = graph.action('WaitForEponaPreparation', 'GameSystemActor', 'EventWait',
                                  {'IsWaitEnd': True, 'Frames': 15}, summon)
     prepare = graph.action('PrepareOwnedEpona', 'GameSystemActor',
@@ -73,6 +48,17 @@ def summon_at_stone(graph, position, yaw, following, *, horse_actor=ADULT):
                          {0: prepare, 1: following})
     return graph.switch('CanSummonEponaHere', 'GameSystemActor', 'EventQueryIsCurrentSceneEnableRide',
                         {0: owned, 1: following})
+
+
+def song_arrival(graph, reveal):
+    settle = graph.action('SettleScarecrowArrivalCamera', 'GameSystemActor', 'EventWait',
+                          {'IsWaitEnd': True, 'Frames': 6}, reveal)
+    follow = graph.action('FollowScarecrowArrivalPlayer', 'EventCamera', 'EventChangeTemporarilyToPlayerCamera',
+                          {'IsWaitEnd': False, 'EnableControle': False}, settle)
+    camera = graph.action('ResetScarecrowArrivalCamera', 'EventCamera',
+                          'EventTriggerSendReserveCameraResetMessageToPlayerCamera',
+                          {'CameraResetPolicy': 1, 'CameraResetInterpolateCountScale': 0.}, follow)
+    return summon_at_arrival(graph, camera)
 
 
 def select_owned_epona_for_era(stock, on_load_banc, load_impl, change_banc, *, from_save):
@@ -276,8 +262,6 @@ def add(village, lake, config, shared, resource, raw, scene_path, banc_path, api
 
     maps, report = lake['maps'], lake['report']
     stone = report['fairy_waystone']
-    position, yaw = arrival_transform(config, stone, api)
-    adult_position, _ = arrival_transform(config, stone, api, adult=True)
 
     child_static_path = scene_path(travel.CHILD, 'Static')
     child_static = api.byml.loads(maps[child_static_path])
@@ -318,23 +302,21 @@ def add(village, lake, config, shared, resource, raw, scene_path, banc_path, api
     maps[SONG_FLOW] = patch_eponas_song(original_song)
     resource.need(SONG_FLOW, len(maps[SONG_FLOW]) + max(resource.get(SONG_FLOW) - len(original_song), 8192))
 
-    for actor, dress, horse in ((outfit_state.CHILD_ARRIVAL, outfit_state.dress_child, PONY),
-                               (outfit_state.ADULT_ARRIVAL, outfit_state.dress_adult, ADULT)):
-        parking = adult_position if horse == ADULT else position
-
-        def before_reveal(event, reveal):
-            return summon_at_stone(event, parking, yaw, reveal, horse_actor=horse)
-
+    for actor, dress, before_reveal in (
+            (outfit_state.CHILD_ARRIVAL, outfit_state.dress_child, summon_at_arrival),
+            (outfit_state.ADULT_ARRIVAL, outfit_state.dress_adult, summon_at_arrival),
+            (outfit_state.CHILD_SONG_ARRIVAL, outfit_state.dress_child, song_arrival),
+            (outfit_state.ADULT_SONG_ARRIVAL, outfit_state.dress_adult, song_arrival)):
         arrival_path = flow_path(actor)
         arrival = outfit_state.arrival_flow(actor, dress, before_reveal=before_reveal)
         maps[arrival_path] = village['maps'][arrival_path] = arrival
         resource.need(arrival_path, len(arrival) + 65536)
-    stone['epona'] = dict(position=position, adult_position=adult_position, yaw=yaw,
+    stone['epona'] = dict(arrival_mode='native_owned_horse_call',
                           source_scene=child_static_path, source_hash=ranch_hash,
-                          earned_flag=EARNED, right_offset_m=config['epona']['right_offset_m'],
-                          adult_right_offset_m=config['epona']['adult_right_offset_m'],
+                          earned_flag=EARNED,
                           child_mount_sender=RIDE_SENDER, child_rider_project=rider.CHILD_PROJECT,
                           child_event=outfit_state.CHILD_ARRIVAL, adult_event=outfit_state.ADULT_ARRIVAL,
+                          child_song_event=outfit_state.CHILD_SONG_ARRIVAL, adult_song_event=outfit_state.ADULT_SONG_ARRIVAL,
                           child_water_recovery_depth_m=young_epona_water.DEPTH_M,
                           child_water_retreat=dict(step_m=retreat.RETREAT_STEP_M, stop_below_m=retreat.SHALLOW_M,
                                                    max_distance_m=retreat.MAX_RETREAT_M),
