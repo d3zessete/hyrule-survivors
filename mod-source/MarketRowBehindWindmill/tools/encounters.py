@@ -615,15 +615,17 @@ def add(village, lake, shared, resource, raw, scene_path, api, config):
         bubbles.append(dict(hash=int(bubble['Hash']), room=temple.POISON_ROOM, position=bubble['Translate']))
 
     def place_meg(label, room, position, yaw, *, speaks_on_defeat=False):
-        meg = place(forest, label, PRIVATE[MEG], position, yaw, Dynamic={
+        # Both ages share this scene. Gate every custom placement, including the defeat speaker's trigger.
+        meg = place(forest, label, PRIVATE[MEG], position, yaw, Presence=age(True), Dynamic={
             'DefaultDungeonRoomIndex': room, 'Drop__DropTable': 'None', 'IsStartForceBattle': True})
-        anchor = place(forest, label + 'Home', 'DestinationAnchor', position, Name='PoeSistersMoveToAnchor')
+        anchor = place(forest, label + 'Home', 'DestinationAnchor', position,
+                       Name='PoeSistersMoveToAnchor', Presence=age(True))
         links(meg, anchor)
         nodes = [(PRIVATE[MEG], meg)]
         module = MEG_LOGIC
-        report = dict(room=room, hash=int(meg['Hash']), position=position)
+        report = dict(room=room, hash=int(meg['Hash']), position=position, age='child')
         if speaks_on_defeat:
-            request = place(forest, label + 'Defeat', 'EventRequestActor', position, Dynamic={
+            request = place(forest, label + 'Defeat', 'EventRequestActor', position, Presence=age(True), Dynamic={
                 'DefaultDungeonRoomIndex': room, 'RequestEventName': MEG_EVENT})
             nodes.append((MEG_REQUEST, request))
             module = MEG_DEFEAT_LOGIC
