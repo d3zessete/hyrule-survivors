@@ -464,7 +464,7 @@
     },
     "NeedRemainingPlan": {
       "en": "We've still got one more job to do.\nKeep an eye out for those plans.",
-      "pt": "Ainda falta mais um serviço pra gente fazer.\nFica de olho nesses projetos.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Um dos projetos só uma\ncriança alcança; o outro, só um adulto."
+      "pt": "Ainda falta mais um serviço pra gente fazer.\nFica de olho nesses projetos.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Minha avó dizia: o que\no adulto não acha, a criança tropeça em cima."
     },
     "NeedRupees": {
       "en": "Sorry, but you don't have that much money on\nyou.",
@@ -3104,11 +3104,11 @@
     },
     "NeedPlan": {
       "en": "Bring me a blueprint and I can get to work.",
-      "pt": "Me traz um projeto e eu começo a trabalhar.{t:0.4:}Não sabe por onde começar? Com o Vento de\nFarore, vai no selo da floresta aqui da praça\ne imagina folhas sussurrando nele.{t:0.4:}Ele te leva pra casa macabra no meio da\nfloresta. Lá tem o que abre destinos novos\npro Vento de Farore. Os projetos tão por lá."
+      "pt": "Me traz um projeto e eu começo a trabalhar.{t:0.4:}Não sabe por onde começar? Com o Vento de\nFarore, vai no selo da floresta aqui da praça\ne imagina folhas sussurrando nele.{t:0.4:}Ele te leva pra casa macabra no meio da\nfloresta. Lá tem o que abre destinos novos\npro Vento de Farore. Os projetos tão por lá.{t:0.4:}Sabe que eu quase entrei lá quando era moleque?\nUm garoto da floresta jurou que lá dentro tinha\nbaú que gente grande nunca consegue achar."
     },
     "NeedRemainingPlan": {
       "en": "There's one more blueprint out there.\nI'd like to get my hands on it.",
-      "pt": "Ainda tem mais um projeto por aí.\nEu adoraria pôr as mãos nele.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Um dos projetos só uma\ncriança alcança; o outro, só um adulto."
+      "pt": "Ainda tem mais um projeto por aí.\nEu adoraria pôr as mãos nele.{t:0.4:}Já procurou em todo lugar aonde o Vento\nde Farore te leva? Tem canto apertado demais\npra adulto e canto alto demais pra criança."
     },
     "NeedRupees": {
       "en": "Sorry, but you don't have that much money on\nyou.",
