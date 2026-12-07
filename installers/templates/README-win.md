@@ -15,8 +15,9 @@ Double-click **Install for Longshot.cmd**.
   finishes, select the generated `HyruleSurvivors` folder in
   **Longshot Launcher → Mods → Add mods → Add a folder**.
 
-Allow about **5 minutes** to build the mod. Extracting from a `.nup` takes
-about **10 extra minutes** and needs **25 GB free** on the output drive.
+Allow about **5 minutes** to build the mod. If RomFS extraction from a `.nup`
+is needed, allow about **5 extra minutes** and **25 GB of temporary free space**
+on the output drive.
 
 ## Older versions and tools
 

@@ -134,8 +134,8 @@ try {
 
     Write-SetupSection 'Hyrule Survivors | Longshot 4 Setup'
     Write-Host 'Close the game and Longshot Launcher before installing.'
-    Write-SetupDetail 'Mod build' "Approx. $script:SetupBuildMinutes minutes"
-    Write-SetupDetail 'RomFS extraction' "Approx. $script:SetupExtractionMinutes extra minutes if needed (25 GB free)"
+    Write-SetupDetail 'Mod build' "Approx. $script:SetupBuildMinutes minutes to build the mod"
+    Write-SetupDetail 'RomFS extraction' "If needed, allow approx. $script:SetupExtractionMinutes extra minutes and 25 GB of temporary free space."
     Write-Host 'Times vary by drive speed. First-time Python setup may take additional time.'
     $automatic = $null
     while ($true) {

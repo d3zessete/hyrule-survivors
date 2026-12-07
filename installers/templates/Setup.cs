@@ -82,7 +82,8 @@ internal sealed class Setup : Form
         title.ForeColor = Ink;
         header.Controls.Add(title);
         header.Controls.Add(Caption("THE VILLAGE AND THE TEMPLE  /  WINDOWS SETUP"));
-        header.Controls.Add(Caption("Approx. 5 minutes to build. Allow approx. 10 extra minutes and 25 GB free for RomFS extraction."));
+        header.Controls.Add(Caption("Approx. 5 minutes to build the mod." + Environment.NewLine
+            + "If RomFS extraction is needed, allow approx. 5 extra minutes and 25 GB of temporary free space."));
         header.Margin = new Padding(2, 0, 0, 12);
         root.Controls.Add(header, 0, 0);
 
@@ -340,9 +341,30 @@ internal sealed class Setup : Form
         return new Button { Text = label, AutoSize = true, MinimumSize = new Size(86, 28), Margin = new Padding(4, 3, 2, 3) };
     }
 
+    private sealed class PrimaryActionButton : Button
+    {
+        private static readonly Color DisabledAccent = Color.FromArgb(78, 105, 93);
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            if (Enabled)
+            {
+                base.OnPaint(e);
+                return;
+            }
+
+            // WinForms substitutes a system text color for disabled buttons. Keep this label readable
+            // over a muted green background without making the action clickable.
+            e.Graphics.Clear(DisabledAccent);
+            TextRenderer.DrawText(e.Graphics, Text, Font, ClientRectangle, Color.White,
+                TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter |
+                TextFormatFlags.SingleLine | TextFormatFlags.HidePrefix);
+        }
+    }
+
     private static Button Primary(string label)
     {
-        var button = Secondary(label);
+        var button = new PrimaryActionButton { Text = label, AutoSize = true, Margin = new Padding(4, 3, 2, 3) };
         StylePrimary(button);
         return button;
     }

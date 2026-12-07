@@ -1,6 +1,6 @@
 # The interactive Longshot 4 setup only. The older install-win.ps1 does not use this file.
 
-$script:SetupExtractionMinutes = 10
+$script:SetupExtractionMinutes = 5
 $script:SetupBuildMinutes = 5
 
 function Write-SetupSection {
@@ -242,7 +242,7 @@ function Read-SetupMode {
     Write-SetupSection 'Manual setup'
     Write-Host 'Do you already have an extracted RomFS folder?'
     Write-Host "  [1] Use an existing RomFS folder (approx. $script:SetupBuildMinutes minutes to build)"
-    Write-Host "  [2] Extract RomFS from a .nup (approx. $script:SetupExtractionMinutes extra minutes, 25 GB free)"
+    Write-Host "  [2] Extract RomFS from a .nup (approx. $script:SetupExtractionMinutes extra minutes and 25 GB of temporary free space)"
     Write-Host '  [B] Back to setup modes'
     Write-Host '  [Q] Exit setup'
     while ($true) {
