@@ -17,6 +17,8 @@ import traceback
 HERE = Path(__file__).resolve().parent
 PACKAGE_NAME = 'HylianSurvivors'
 LONGSHOT_PACKAGE_NAME = 'HyruleSurvivors'
+LONGSHOT_MANUAL_PACKAGE_NAME = 'HyruleSurvivors-mod'
+LONGSHOT_OUTPUT_NAMES = (LONGSHOT_PACKAGE_NAME, LONGSHOT_MANUAL_PACKAGE_NAME)
 LONGSHOT_MOD_ID = 'local/hyrulesurvivors'
 LEGACY_PACKAGES = ('MarketRowBehindWindmill-adult', 'LakeHyliaHousing-adult')
 REGISTRY_FILES = (
@@ -331,7 +333,7 @@ def main():
     destination = parser.add_mutually_exclusive_group()
     destination.add_argument('--mods', type=Path, help=f'Mods folder where {PACKAGE_NAME} will be installed')
     destination.add_argument('--output-dir', type=Path, help=f'Existing folder in which to create {PACKAGE_NAME} only')
-    parser.add_argument('--output-name', choices=(PACKAGE_NAME, LONGSHOT_PACKAGE_NAME), default=PACKAGE_NAME,
+    parser.add_argument('--output-name', choices=(PACKAGE_NAME, *LONGSHOT_OUTPUT_NAMES), default=PACKAGE_NAME,
                         help='Folder name for --output-dir')
     parser.add_argument('--extract-dir', type=Path, help='New temporary folder beside the standalone mod, for --nup')
     parser.add_argument('--longshot-profile', type=Path, help='Also install the result into this Longshot profile')
@@ -442,7 +444,7 @@ def run_installer(parser, args, progress=None):
         if progress:
             progress.show('build', 'Verifying and saving mod files')
         check_package(package)
-        describe_package(package, longshot=(profile is not None or args.output_name == LONGSHOT_PACKAGE_NAME))
+        describe_package(package, longshot=(profile is not None or args.output_name in LONGSHOT_OUTPUT_NAMES))
         install(package, mods, keep_previous=args.mods is None, standalone=standalone, output_name=args.output_name)
     if progress:
         progress.complete('build', 'Mod built and verified')

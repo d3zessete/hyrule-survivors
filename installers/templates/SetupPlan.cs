@@ -23,7 +23,7 @@ internal sealed class SetupChoice
 
 internal sealed class AutomaticLayout
 {
-    internal string Image;
+    internal string Image, Output;
     internal readonly List<SetupChoice> Versions = new List<SetupChoice>();
     internal readonly List<SetupChoice> Profiles = new List<SetupChoice>();
     internal readonly List<string> Missing = new List<string>();
@@ -31,12 +31,18 @@ internal sealed class AutomaticLayout
 
 internal sealed class BuildPlan
 {
+    internal const string ManualFolderName = "HyruleSurvivors-mod";
     internal SetupMode Mode;
     internal string Source, Builder, Output, Profile, ScratchRomfs;
 
+    private string OutputName
+    {
+        get { return Mode == SetupMode.Legacy ? "HylianSurvivors" : Mode == SetupMode.Manual ? ManualFolderName : "HyruleSurvivors"; }
+    }
+
     internal string ModFolder
     {
-        get { return Path.Combine(Output, Mode == SetupMode.Legacy ? "HylianSurvivors" : "HyruleSurvivors"); }
+        get { return Path.Combine(Output, OutputName); }
     }
 
     internal string ProfileModsFolder
@@ -69,7 +75,7 @@ internal sealed class BuildPlan
         yield return "--output-dir";
         yield return Output;
         yield return "--output-name";
-        yield return "HyruleSurvivors";
+        yield return OutputName;
         if (Builder != null)
         {
             yield return "--longshot-builder";
@@ -140,9 +146,47 @@ internal static class SetupPaths
     {
         executableFolder = Path.GetFullPath(Path.Combine(executableFolder, "."));
         var parent = Directory.GetParent(executableFolder);
-        if (!Directory.Exists(Path.Combine(executableFolder, "LongshotLauncher-data")) && parent != null &&
-            Directory.Exists(Path.Combine(parent.FullName, "LongshotLauncher-data"))) return parent.FullName;
+        if (PortableData(executableFolder) == null && parent != null && PortableData(parent.FullName) != null)
+            return parent.FullName;
         return executableFolder;
+    }
+
+    internal static string ManualModFolder(string selection)
+    {
+        string folder = Clean(selection);
+        if (folder == null) return null;
+        folder = Path.GetFullPath(Path.Combine(folder, "."));
+        return String.Equals(Path.GetFileName(folder), BuildPlan.ManualFolderName, StringComparison.OrdinalIgnoreCase)
+            ? Path.Combine(Path.GetDirectoryName(folder), BuildPlan.ManualFolderName)
+            : Path.Combine(folder, BuildPlan.ManualFolderName);
+    }
+
+    private static string PortableData(string folder)
+    {
+        if (!Directory.Exists(folder)) return null;
+        folder = Path.GetFullPath(Path.Combine(folder, "."));
+        string name = Path.GetFileName(folder);
+        var candidates = new List<string>();
+        if (String.Equals(name, "data", StringComparison.OrdinalIgnoreCase) ||
+            String.Equals(name, "LongshotLauncher-data", StringComparison.OrdinalIgnoreCase)) candidates.Add(folder);
+        candidates.Add(Path.Combine(folder, "LongshotLauncher-data"));
+        candidates.Add(Path.Combine(folder, "data"));
+        candidates.Add(Path.Combine(folder, "Longshot", "data"));
+        candidates.Add(Path.Combine(folder, "Longshot", "LongshotLauncher-data"));
+        return candidates.FirstOrDefault(p => Directory.Exists(Path.Combine(p, "versions")) &&
+                                              Directory.Exists(Path.Combine(p, "profiles")));
+    }
+
+    private static IEnumerable<string> PortableGameFolders(string data)
+    {
+        if (data == null) yield break;
+        string host = Path.GetDirectoryName(data);
+        if (host == null) yield break;
+        yield return host;
+        if (!String.Equals(Path.GetFileName(data), "data", StringComparison.OrdinalIgnoreCase) ||
+            !String.Equals(Path.GetFileName(host), "Longshot", StringComparison.OrdinalIgnoreCase)) yield break;
+        string parent = Path.GetDirectoryName(host);
+        if (parent != null) yield return parent;
     }
 
     internal static bool Contains(string folder, string path)
@@ -210,25 +254,32 @@ internal static class SetupPaths
 
     internal static AutomaticLayout Scan(string root, string executableFolder)
     {
-        var found = new AutomaticLayout();
-        string data = Path.Combine(root, "LongshotLauncher-data");
+        root = Path.GetFullPath(Path.Combine(root, "."));
+        string data = PortableData(root);
+        var found = new AutomaticLayout { Output = String.Equals(root, data, StringComparison.OrdinalIgnoreCase)
+            ? Path.GetDirectoryName(data) : root };
+        var nearby = PortableGameFolders(data).ToArray();
         var search = new List<string>();
-        if (Contains(root, executableFolder)) search.Add(executableFolder);
-        search.Add(root);
-        search.AddRange(Children(root, true));
+        if (Contains(found.Output, executableFolder) || nearby.Contains(executableFolder, StringComparer.OrdinalIgnoreCase))
+            search.Add(executableFolder);
+        search.Add(found.Output);
+        search.AddRange(nearby);
+        search.Add(Path.GetDirectoryName(found.Output));
+        var roots = search.Where(p => p != null).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+        search.AddRange(roots.SelectMany(p => Children(p, true)));
         found.Image = search.Distinct(StringComparer.OrdinalIgnoreCase).Select(p => FindImage(p, false))
             .FirstOrDefault(p => p != null);
-        if (found.Image == null) found.Missing.Add("No readable *ocarina*.nup found in the selected folder or one level below.");
-        if (!Directory.Exists(data))
+        if (found.Image == null) found.Missing.Add("No readable *ocarina*.nup found in the nearby folders or their immediate subfolders.");
+        if (data == null)
         {
-            found.Missing.Add("LongshotLauncher-data was not found in the selected folder.");
+            found.Missing.Add("No Longshot data folder with profiles and versions was found. Choose the folder above Longshot\\data, the Longshot folder itself, or the older LongshotLauncher-data layout.");
             return found;
         }
 
         foreach (string folder in Children(Path.Combine(data, "versions"), true))
         {
             string builder = Path.Combine(folder, "Longshot.exe");
-            if (!File.Exists(builder) || !Directory.Exists(Path.Combine(folder, "builds"))) continue;
+            if (!File.Exists(builder)) continue;
             found.Versions.Add(Choice(folder, Value(ReadJson(Path.Combine(folder, "version.json")), "version"), builder, false));
         }
         foreach (string folder in Children(Path.Combine(data, "profiles"), true))
@@ -240,7 +291,7 @@ internal static class SetupPaths
         }
         found.Versions.Sort((a, b) => b.Modified.CompareTo(a.Modified));
         found.Profiles.Sort((a, b) => b.Modified.CompareTo(a.Modified));
-        if (found.Versions.Count == 0) found.Missing.Add("No installed Longshot version with Longshot.exe and a builds folder was found.");
+        if (found.Versions.Count == 0) found.Missing.Add("No installed Longshot version with Longshot.exe was found.");
         if (found.Profiles.Count == 0) found.Missing.Add("No usable Longshot profile was found. Create or select one in the Launcher first.");
         return found;
     }
@@ -272,7 +323,8 @@ internal static class SetupPaths
         if (File.Exists(selection) && Path.GetExtension(selection).Equals(".exe", StringComparison.OrdinalIgnoreCase)) return selection;
         if (!Directory.Exists(selection)) return null;
         foreach (var root in new[] { selection, Path.Combine(selection, "LongshotLauncher-data"),
-                                      Path.Combine(selection, "Longshot", "data") })
+                                      Path.Combine(selection, "Longshot", "data"), PortableData(selection) }
+                                  .Where(p => p != null).Distinct(StringComparer.OrdinalIgnoreCase))
         {
             var versions = Children(Path.Combine(root, "versions"), true)
                 .OrderByDescending(p => Directory.GetLastWriteTimeUtc(p));
@@ -308,7 +360,8 @@ internal static class SetupPaths
         string library = DefaultLibrary(executableFolder);
         return new[] { Environment.GetEnvironmentVariable("LONGSHOT_LAUNCHER_HOME"),
                        String.IsNullOrEmpty(local) ? null : Path.Combine(local, "LongshotLauncher"),
-                       Path.Combine(library, "LongshotLauncher-data"), Path.Combine(library, "Longshot", "data") }
+                       Path.Combine(library, "LongshotLauncher-data"), Path.Combine(library, "Longshot", "data"),
+                       PortableData(library) }
             .Select(Clean).Where(p => p != null).Distinct(StringComparer.OrdinalIgnoreCase);
     }
 
@@ -316,7 +369,8 @@ internal static class SetupPaths
     {
         string library = DefaultLibrary(executableFolder);
         Func<string, string> trySource = p => image ? FindImage(p, false) : FindRomfs(p);
-        foreach (string folder in new[] { executableFolder, library }.Distinct(StringComparer.OrdinalIgnoreCase))
+        foreach (string folder in new[] { executableFolder, library }.Concat(PortableGameFolders(PortableData(library)))
+                                                                     .Distinct(StringComparer.OrdinalIgnoreCase))
         {
             string match = trySource(folder);
             if (match != null) return match;

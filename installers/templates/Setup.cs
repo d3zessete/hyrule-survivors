@@ -15,6 +15,7 @@ internal sealed class Setup : Form
     private readonly string executableFolder = AppDomain.CurrentDomain.BaseDirectory;
     private readonly TabControl modes = new TabControl { Dock = DockStyle.Fill, Padding = new Point(18, 8), AccessibleName = "Setup mode" };
     private readonly TextBox automaticRoot = PathBox("Longshot library folder");
+    private readonly Timer automaticScanTimer = new Timer { Interval = 300 };
     private readonly TextBox automaticImage = PathBox("Detected game image", true);
     private readonly ComboBox versions = ChoiceBox("Longshot version");
     private readonly ComboBox profiles = ChoiceBox("Longshot profile");
@@ -123,24 +124,26 @@ internal sealed class Setup : Form
             if (modes.SelectedIndex == 1 && String.IsNullOrWhiteSpace(manualSource.Text)) DetectManualSource(false);
             UpdateActions();
         };
+        automaticScanTimer.Tick += (sender, e) => ScanAutomatic();
+        FormClosed += (sender, e) => automaticScanTimer.Dispose();
 
         string library = SetupPaths.DefaultLibrary(executableFolder);
         automaticRoot.Text = library;
-        manualOutput.Text = library;
+        manualOutput.Text = SetupPaths.ManualModFolder(library);
         ResetStatus("Ready to set up", "Close the game and Longshot Launcher. Choose a setup mode to begin.");
         Shown += (sender, e) => ScanAutomatic();
     }
 
     private TabPage AutomaticPage()
     {
-        var page = new TabPage("Automatic") { BackColor = Color.White };
+        var page = new TabPage("Automatic (Longshot 4)") { BackColor = Color.White };
         var fields = PageFields(page);
         AddSection(fields, "Find and install",
             "Use the portable Longshot 4 layout. Setup finds your game image and installs the mod into the selected profile.");
-        var example = Caption("Example  D:\\Games\\Longshot\\" + Environment.NewLine
-            + "  Setup.exe and Ocarina of Time.nup" + Environment.NewLine
-            + "  LongshotLauncher-data\\versions\\<id>\\   (Longshot.exe and builds\\)" + Environment.NewLine
-            + "  LongshotLauncher-data\\profiles\\<id>\\profile.json");
+        var example = Caption("Example  D:\\Games\\OoT Longshot\\" + Environment.NewLine
+            + "  Longshot\\data\\   (profiles and versions)" + Environment.NewLine
+            + "  Put Setup.exe and the Ocarina .nup here or in Longshot\\." + Environment.NewLine
+            + "  Older LongshotLauncher-data folders also work.");
         example.Font = new Font(FontFamily.GenericMonospace, 9);
         example.BackColor = Paper;
         example.Padding = new Padding(8, 6, 8, 6);
@@ -148,7 +151,7 @@ internal sealed class Setup : Form
 
         var browse = Secondary("Browse…");
         var scan = Secondary("Scan");
-        AddField(fields, "Folder containing LongshotLauncher-data", automaticRoot, browse, scan);
+        AddField(fields, "Portable Longshot folder or its parent", automaticRoot, browse, scan);
         AddField(fields, "Detected Ocarina game image", automaticImage);
         AddField(fields, "Longshot version", versions);
         AddField(fields, "Destination profile", profiles);
@@ -156,18 +159,20 @@ internal sealed class Setup : Form
 
         browse.Click += (sender, e) =>
         {
-            if (BrowseFolder(automaticRoot, "Choose the folder containing LongshotLauncher-data", false))
+            if (BrowseFolder(automaticRoot, "Choose the portable Longshot folder or its parent", false))
                 ScanAutomatic();
         };
         scan.Click += (sender, e) => ScanAutomatic();
         automaticRoot.TextChanged += (sender, e) =>
         {
+            automaticScanTimer.Stop();
             automatic = null;
             automaticImage.Clear();
             versions.Items.Clear();
             profiles.Items.Clear();
-            automaticStatus.Text = "Select Scan to check this folder.";
+            automaticStatus.Text = "Checking the selected folder…";
             UpdateActions();
+            if (!busy && !completed) automaticScanTimer.Start();
         };
         versions.SelectedIndexChanged += (sender, e) => UpdateAutomaticSelection();
         profiles.SelectedIndexChanged += (sender, e) => UpdateAutomaticSelection();
@@ -188,9 +193,9 @@ internal sealed class Setup : Form
         var sourceBrowse = Secondary("Browse folder…");
         AddField(fields, "Game source path", manualSource, sourceBrowse, imagePicker);
         AddField(fields, "Longshot builder (for .nup only)", manualBuilder, builderPicker, builderDetect);
-        AddFullRow(fields, Caption(@"Portable builder location  LongshotLauncher-data\versions\<id>\Longshot.exe"));
+        AddFullRow(fields, Caption(@"Portable builder  Longshot\data\versions\<id>\Longshot.exe (or under LongshotLauncher-data)"));
         var outputBrowse = Secondary("Browse…");
-        AddField(fields, "Build the mod in this folder", manualOutput, outputBrowse);
+        AddField(fields, "Mod folder that will be created", manualOutput, outputBrowse);
 
         sourceKind.SelectedIndexChanged += (sender, e) =>
         {
@@ -231,14 +236,19 @@ internal sealed class Setup : Form
             if (detected != null) manualBuilder.Text = detected;
             else ResetStatus("Builder not found", "Open the version folder in Longshot Launcher > Versions, then choose that folder here.");
         };
-        outputBrowse.Click += (sender, e) => BrowseFolder(manualOutput, "Choose where to build HyruleSurvivors", true);
+        outputBrowse.Click += (sender, e) =>
+        {
+            if (BrowseFolder(manualOutput, "Choose the parent folder for HyruleSurvivors-mod", true, true))
+                manualOutput.Text = SetupPaths.ManualModFolder(manualOutput.Text);
+        };
+        manualOutput.Leave += (sender, e) => manualOutput.Text = SetupPaths.ManualModFolder(manualOutput.Text) ?? manualOutput.Text;
         ShowSourceTools();
         return page;
     }
 
     private TabPage LegacyPage()
     {
-        var page = new TabPage("Older versions") { BackColor = Color.White };
+        var page = new TabPage("Other programs (not Longshot)") { BackColor = Color.White };
         var fields = PageFields(page);
         AddSection(fields, "Install into a mods folder",
             "Use this for older Longshot versions or other tools that load RomFS overlays directly.");
@@ -347,11 +357,12 @@ internal sealed class Setup : Form
         button.UseVisualStyleBackColor = false;
     }
 
-    private bool BrowseFolder(TextBox field, string description, bool create)
+    private bool BrowseFolder(TextBox field, string description, bool create, bool parentOfManualMod = false)
     {
         using (var picker = new FolderBrowserDialog { Description = description, ShowNewFolderButton = create })
         {
             string current = SetupPaths.Clean(field.Text);
+            if (parentOfManualMod && current != null) current = Path.GetDirectoryName(SetupPaths.ManualModFolder(current));
             if (File.Exists(current)) current = Path.GetDirectoryName(current);
             if (Directory.Exists(current)) picker.SelectedPath = current;
             if (picker.ShowDialog(this) != DialogResult.OK) return false;
@@ -375,6 +386,8 @@ internal sealed class Setup : Form
 
     private void ScanAutomatic()
     {
+        automaticScanTimer.Stop();
+        if (busy || completed) return;
         string root = SetupPaths.Clean(automaticRoot.Text);
         if (!Directory.Exists(root))
         {
@@ -453,7 +466,7 @@ internal sealed class Setup : Form
                 plan.Source = automatic.Image;
                 plan.Builder = ((SetupChoice)versions.SelectedItem).Builder;
                 plan.Profile = ((SetupChoice)profiles.SelectedItem).Folder;
-                plan.Output = SetupPaths.Clean(automaticRoot.Text);
+                plan.Output = automatic.Output;
                 break;
             case SetupMode.Manual:
                 bool nup = sourceKind.SelectedIndex == 1;
@@ -464,7 +477,8 @@ internal sealed class Setup : Form
                     plan.Builder = SetupPaths.FindBuilder(SetupPaths.Clean(manualBuilder.Text));
                     if (plan.Builder == null) throw new InvalidOperationException("Choose the Longshot version folder that contains Longshot.exe.");
                 }
-                plan.Output = SetupPaths.Clean(manualOutput.Text);
+                string manualFolder = SetupPaths.ManualModFolder(manualOutput.Text);
+                plan.Output = manualFolder == null ? null : Path.GetDirectoryName(manualFolder);
                 break;
             case SetupMode.Legacy:
                 plan.Source = SourceFrom(legacyRomfs.Text, false);

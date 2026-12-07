@@ -142,9 +142,14 @@ try {
         $installMode = Read-InstallMode
         if (!$installMode) { Write-Host 'Setup cancelled. No files were built.'; exit 0 }
         if ($installMode -eq 'manual') {
-            $manual = Read-ManualPlan -Output $output -Installer $installerRoot -ExplicitBuilder $LongshotBuilder
+            $manualOutput = $output
+            if ((Split-Path -Leaf $manualOutput) -eq 'HyruleSurvivors-mod') {
+                $manualOutput = Split-Path -Parent $manualOutput
+            }
+            $manual = Read-ManualPlan -Output $manualOutput -Installer $installerRoot -ExplicitBuilder $LongshotBuilder
             if ($manual -eq 'back') { continue }
             if (!$manual) { Write-Host 'Setup cancelled. No files were built.'; exit 0 }
+            $output = $manualOutput
             $sourceArgs = $manual.Source
             $builder = $manual.Builder
             break
@@ -159,7 +164,8 @@ try {
         break
     }
 
-    $mod = Join-Path $output 'HyruleSurvivors'
+    $modName = if ($automatic) { 'HyruleSurvivors' } else { 'HyruleSurvivors-mod' }
+    $mod = Join-Path $output $modName
     Write-SetupSection 'Build summary'
     Write-SetupDetail 'Game source' $sourceArgs[1]
     Write-SetupDetail 'Output folder' $mod
@@ -198,7 +204,7 @@ try {
     Invoke-Python -Exe $isolated -Arguments @('-I', '-m', 'pip', '--isolated', 'install',
         '--only-binary=:all:', '--no-input', '--disable-pip-version-check', '--quiet', '-r', $requirements)
     Write-Progress -Id 70 -Activity 'Preparing the build tools' -Completed
-    $buildArgs = @('-I', '-X', 'utf8', '-B', (Join-Path $PSScriptRoot 'install.py'), '--output-dir', $output, '--output-name', 'HyruleSurvivors')
+    $buildArgs = @('-I', '-X', 'utf8', '-B', (Join-Path $PSScriptRoot 'install.py'), '--output-dir', $output, '--output-name', $modName)
     Invoke-SetupBuild -Python $isolated -Arguments ($buildArgs + $sourceArgs) -Log (Join-Path $scratch 'build.log') -OutputFolder $output
     Write-SetupSection 'Setup complete'
     Write-SetupDetail 'Mod folder' $mod
@@ -206,7 +212,7 @@ try {
     if ($automatic) {
         Write-Host 'The mod is enabled. Open Longshot Launcher and play with the selected profile.' -ForegroundColor Green
     } else {
-        Write-Host 'In Longshot Launcher, choose Mods > Add mods > Add a folder and select HyruleSurvivors.'
+        Write-Host "In Longshot Launcher, choose Mods > Add mods > Add a folder and select $modName."
         Write-Host 'Disable any older copy in the same profile to avoid loading both.'
     }
     if ($OpenOutput) {

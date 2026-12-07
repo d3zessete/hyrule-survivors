@@ -34,6 +34,35 @@ function Get-ChildFolders {
         Sort-Object Name
 }
 
+function Find-PortableLongshotData {
+    param([string]$Folder)
+    $item = Get-SetupItem $Folder
+    if (!$item -or !$item.PSIsContainer) { return }
+    $candidates = @()
+    if ($item.Name -in @('LongshotLauncher-data', 'data')) { $candidates += $item.FullName }
+    foreach ($layout in @('LongshotLauncher-data', 'data', 'Longshot/data', 'Longshot/LongshotLauncher-data')) {
+        $candidates += Join-Path $item.FullName $layout
+    }
+    foreach ($candidate in $candidates) {
+        if ((Test-Path -LiteralPath (Join-Path $candidate 'versions') -PathType Container) -and
+            (Test-Path -LiteralPath (Join-Path $candidate 'profiles') -PathType Container)) {
+            return $candidate
+        }
+    }
+}
+
+function Get-PortableLongshotGameFolders {
+    param([string]$DataFolder)
+    if (!$DataFolder) { return }
+    $launcher = Split-Path -Parent $DataFolder
+    if (!$launcher) { return }
+    $launcher
+    if ((Split-Path -Leaf $DataFolder) -eq 'data' -and (Split-Path -Leaf $launcher) -eq 'Longshot') {
+        $outer = Split-Path -Parent $launcher
+        if ($outer) { $outer }
+    }
+}
+
 function Get-SetupFolders {
     param([string]$Output, [string]$Installer)
     $nearby = @($Output, $Installer, (Split-Path -Parent $Installer))
@@ -250,21 +279,16 @@ function Write-AutomaticLayoutHelp {
     param([string]$Parent)
     Write-SetupSection 'Automatic setup layout'
     Write-SetupDetail 'Folder searched' $Parent
-    Write-Host 'Place the extracted installer next to LongshotLauncher-data.'
-    Write-Host 'Keep the Ocarina .nup beside them, inside the installer, or one folder below the same parent.'
+    Write-Host 'Place the extracted installer and your Ocarina .nup in either of the two folders below.'
+    Write-Host 'Setup also checks the parent folder and one level of subfolders for the .nup.'
     Write-Host ''
     Write-Host 'Example folder structure'
-    Write-Host '  D:\Games\Longshot\'
-    Write-Host '    HyruleSurvivors-install\'
-    Write-Host '      Install for Longshot.cmd'
-    Write-Host '    Ocarina of Time.nup'
-    Write-Host '    LongshotLauncher-data\'
-    Write-Host '      versions\e97c620a8c38ef51\'
-    Write-Host '        Longshot.exe'
-    Write-Host '        builds\'
-    Write-Host '      profiles\p-ce899f9a\'
-    Write-Host '        profile.json'
-    Write-Host '        mods\  (can be created for you)'
+    Write-Host '  D:\Games\OoT Longshot\    (installer and .nup can go here)'
+    Write-Host '    Longshot\              (or here)'
+    Write-Host '      data\'
+    Write-Host '        versions\<id>\Longshot.exe'
+    Write-Host '        profiles\<id>\profile.json'
+    Write-Host 'Older LongshotLauncher-data folders also work.'
     Write-Host ''
     Write-Host 'Move the files and try Automatic again, or choose Manual for a different layout.'
 }
@@ -294,22 +318,26 @@ function Select-AutomaticFolder {
 function Read-AutomaticPlan {
     param([string]$Installer)
     $parent = Split-Path -Parent $Installer
-    $dataFolder = Join-Path $parent 'LongshotLauncher-data'
-    $siblings = @(Get-ChildFolders $parent | Select-Object -ExpandProperty FullName)
-    $image = Find-GameImage @(@($Installer, $parent) + $siblings | Select-Object -Unique)
-    $hasData = Test-Path -LiteralPath $dataFolder -PathType Container
-    if (!$image -or !$hasData) {
+    $outer = if ($parent) { Split-Path -Parent $parent }
+    $dataFolder = Find-PortableLongshotData $parent
+    if (!$dataFolder -and $outer -and (Split-Path -Leaf $parent) -eq 'Longshot') {
+        $dataFolder = Find-PortableLongshotData $outer
+    }
+    $roots = @(@($Installer, $parent) + @(Get-PortableLongshotGameFolders $dataFolder) + @($outer) |
+        Where-Object { $_ } | Select-Object -Unique)
+    $subfolders = @(foreach ($root in $roots) { Get-ChildFolders $root | Select-Object -ExpandProperty FullName })
+    $image = Find-GameImage @($roots + $subfolders | Select-Object -Unique)
+    if (!$image -or !$dataFolder) {
         Write-Host ''
-        if (!$image) { Write-Host 'No readable *ocarina*.nup was found in the expected folders.' -ForegroundColor Yellow }
-        if (!$hasData) { Write-Host 'LongshotLauncher-data was not found beside the installer.' -ForegroundColor Yellow }
+        if (!$image) { Write-Host 'No readable *ocarina*.nup was found in the nearby folders or their immediate subfolders.' -ForegroundColor Yellow }
+        if (!$dataFolder) { Write-Host 'No Longshot data folder with profiles and versions was found near the installer.' -ForegroundColor Yellow }
         Write-AutomaticLayoutHelp $parent
         return
     }
     $versions = @(foreach ($versionFolder in (Get-ChildFolders (Join-Path $dataFolder 'versions') |
             Sort-Object LastWriteTime -Descending)) {
         $exe = Join-Path $versionFolder.FullName 'Longshot.exe'
-        if ((Test-Path -LiteralPath (Join-Path $versionFolder.FullName 'builds') -PathType Container) -and
-            (Test-Path -LiteralPath $exe -PathType Leaf)) {
+        if (Test-Path -LiteralPath $exe -PathType Leaf) {
             $record = Read-SetupJson (Join-Path $versionFolder.FullName 'version.json')
             $tag = Get-SetupJsonString $record 'version'
             $label = if ($tag) { "$tag  ($($versionFolder.Name))" } else { $versionFolder.Name }
@@ -317,8 +345,8 @@ function Read-AutomaticPlan {
         }
     })
     if (!$versions.Count) {
-        Write-Host "No installed version with both Longshot.exe and a builds folder was found under $dataFolder\versions."
-        Write-Host 'Install and build Longshot 4 once in the Launcher, then try again, or use Manual.'
+        Write-Host "No installed version with Longshot.exe was found under $dataFolder\versions."
+        Write-Host 'Install a Longshot 4 version in the Launcher, then try again, or use Manual.'
         return
     }
     $selectedVersion = Select-AutomaticFolder -Candidates $versions -Prompt 'Select a Longshot version'
